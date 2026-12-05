@@ -1,9 +1,9 @@
 {
   "beta": {
-    "version": "92.04.08.50",
-    "code": 40850,
-    "url": "https://github.com/AeroCam-Group/AeroCam-Releases/releases/download/beta-92.04.08.50/AeroCam-Beta-92.04.08.50.apk",
-    "sha256": "8b23c0d8d04c933828f1d62fd6eae51f7929bbdb1421daea068b33b7219d203c",
+    "version": "92.04.08.51",
+    "code": 40851,
+    "url": "https://github.com/AeroCam-Group/AeroCam-Releases/releases/download/beta-92.04.08.51/AeroCam-Beta-92.04.08.51.apk",
+    "sha256": "39f26de5fd567f2433d36908fad4756cd831605de018728cb2c4d288cbb3587f",
     "notes": "",
     "published": "2026-12-05",
     "ended": false
