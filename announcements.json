@@ -36,24 +36,6 @@
       ],
       "maxVersion": 40002,
       "link": "https://play.google.com/store/apps/details?id=com.arfamigo.aerocam"
-    },
-    {
-      "id": "2026-12-07-dev-test",
-      "date": "2026-12-07",
-      "title": {
-        "en": "Developer announcements are here",
-        "zh-TW": "開發者公告上線了",
-        "ja": "開発者からのお知らせを始めました"
-      },
-      "body": {
-        "en": "From now on, we will post news about AeroCam here, such as new features, known issues and tips. You can read past announcements anytime in Settings → Support → Developer announcements.",
-        "zh-TW": "之後 AeroCam 的新功能、已知問題和使用小技巧，都會在這裡通知大家。看過的公告可以隨時到「設定 → 支援 → 開發者公告」再看一次。",
-        "ja": "今後、AeroCam の新機能や既知の問題、使い方のヒントなどをここでお知らせします。過去のお知らせは「設定 → サポート → 開発者からのお知らせ」でいつでも確認できます。"
-      },
-      "apps": [
-        "dev"
-      ],
-      "link": "https://github.com/AeroCam-Group/AeroCam-Releases"
     }
   ]
 }
