@@ -1,7 +1,7 @@
 {
   "announcements": [
     {
-      "id": "dev-preview2-2026-12-09-store-whats-new-0.1.3",
+      "id": "2026-12-09-store-whats-new-0.1.3",
       "date": "2026-12-09",
       "title": {
         "en": "What's new in AeroCam 0.1.3",
@@ -32,11 +32,13 @@
         "in": "Terima kasih sudah memperbarui! Yang baru di versi ini:\n• Penampil foto: tekan lama foto untuk memunculkan kaca pembesar 100% di bawah jari, untuk memeriksa fokus. Ketuk dua kali untuk memperbesar ke 100%.\n• Histogram (Detail): ketuk untuk beralih antara RGB bertumpuk dan merah, hijau, biru terpisah.\n• Peringatan highlight: ketuk \"Highlights\" di atas histogram, bagian foto yang terlalu terang akan berkedip. Pilih Strict (255) atau Early (250) di Pengaturan › Tampilan dan bahasa › \"Highlight warning level\".\n• Laporkan masalah (Pengaturan › Dukungan): membuka email yang sudah berisi info ponsel dan kamera. Cukup jelaskan apa yang terjadi, lalu ketuk kirim.\n• Periksa pembaruan (Pengaturan › Dukungan): memberi tahu apakah ada versi lebih baru di Google Play.\n• Beranda: jika belum menambahkan kamera, kartu status menampilkan \"Ketuk ＋ di kanan atas untuk menambah kamera\"."
       },
       "apps": [
-        "dev"
-      ]
+        "store"
+      ],
+      "minVersion": 40004,
+      "maxVersion": 40004
     },
     {
-      "id": "dev-preview2-2026-12-09-store-update-0.1.3",
+      "id": "2026-12-09-store-update-0.1.3",
       "date": "2026-12-09",
       "title": {
         "en": "Please update to AeroCam 0.1.3",
@@ -67,45 +69,9 @@
         "in": "Versi 0.1.3 sudah tersedia di Google Play. Pengaturan › Dukungan kini punya \"Laporkan masalah\": aplikasi membuka email yang sudah berisi info ponsel dan kamera, jadi Anda cukup menjelaskan apa yang terjadi. \"Periksa pembaruan\" memberi tahu apakah ada versi lebih baru di Google Play. Jika belum menambahkan kamera, layar beranda kini menunjukkan cara menambahkannya. Penampil foto juga menambahkan kaca pembesar 100% untuk memeriksa fokus (tekan lama), ketuk dua kali untuk memperbesar ke 100%, dan peringatan bagian yang terlalu terang. Harap perbarui ke versi terbaru."
       },
       "apps": [
-        "dev"
-      ],
-      "link": "https://play.google.com/store/apps/details?id=com.arfamigo.aerocam"
-    },
-    {
-      "id": "2026-12-07-store-update-0.1.2",
-      "date": "2026-12-07",
-      "title": {
-        "en": "Please update to AeroCam 0.1.2",
-        "zh-TW": "請更新到 AeroCam 0.1.2",
-        "zh-CN": "请更新到 AeroCam 0.1.2",
-        "ja": "AeroCam 0.1.2 に更新してください",
-        "ko": "AeroCam 0.1.2로 업데이트해 주세요",
-        "de": "Bitte auf AeroCam 0.1.2 aktualisieren",
-        "fr": "Veuillez mettre à jour vers AeroCam 0.1.2",
-        "es": "Actualiza a AeroCam 0.1.2",
-        "vi": "Vui lòng cập nhật lên AeroCam 0.1.2",
-        "th": "โปรดอัปเดตเป็น AeroCam 0.1.2",
-        "id": "Harap perbarui ke AeroCam 0.1.2",
-        "in": "Harap perbarui ke AeroCam 0.1.2"
-      },
-      "body": {
-        "en": "Version 0.1.2 is now on Google Play. It fixes the photo location and usage statistics questions appearing again and again, and changing the app language not taking effect. Please update to the latest version.",
-        "zh-TW": "Google Play 上已經有 0.1.2 版。這一版修正了「照片位置」和「使用統計」的詢問一直重複出現，以及切換 App 語言沒有作用的問題。請更新到最新版。",
-        "zh-CN": "Google Play 上已经有 0.1.2 版。这一版修复了“照片位置”和“使用统计”的询问反复出现，以及切换 App 语言不生效的问题。请更新到最新版。",
-        "ja": "Google Play で 0.1.2 を公開しました。「写真の位置情報」と「利用統計」の確認が何度も表示される問題と、アプリの言語を切り替えても反映されない問題を修正しています。最新版に更新してください。",
-        "ko": "Google Play에서 0.1.2 버전을 받을 수 있습니다. '사진 위치'와 '사용 통계' 확인 창이 계속 다시 나타나는 문제와 앱 언어 변경이 적용되지 않는 문제를 수정했습니다. 최신 버전으로 업데이트해 주세요.",
-        "de": "Version 0.1.2 ist jetzt bei Google Play verfügbar. Sie behebt, dass die Fragen zum Fotostandort und zur Nutzungsstatistik immer wieder erscheinen und dass das Ändern der App-Sprache nicht wirkt. Bitte aktualisiere auf die neueste Version.",
-        "fr": "La version 0.1.2 est disponible sur Google Play. Elle corrige l'affichage répété des questions sur la position des photos et les statistiques d'utilisation, ainsi que le changement de langue de l'application qui ne fonctionnait pas. Veuillez installer la dernière version.",
-        "es": "La versión 0.1.2 ya está disponible en Google Play. Corrige que las preguntas sobre la ubicación de las fotos y las estadísticas de uso aparecieran una y otra vez, y que el cambio de idioma de la app no funcionara. Actualiza a la última versión.",
-        "vi": "Phiên bản 0.1.2 đã có trên Google Play. Bản này sửa lỗi câu hỏi về vị trí ảnh và thống kê sử dụng cứ hiện lại nhiều lần, và lỗi đổi ngôn ngữ ứng dụng không có tác dụng. Vui lòng cập nhật lên phiên bản mới nhất.",
-        "th": "เวอร์ชัน 0.1.2 พร้อมให้ดาวน์โหลดบน Google Play แล้ว เวอร์ชันนี้แก้ปัญหาคำถามเรื่องตำแหน่งรูปภาพและสถิติการใช้งานที่แสดงซ้ำหลายครั้ง และปัญหาการเปลี่ยนภาษาของแอปที่ไม่มีผล โปรดอัปเดตเป็นเวอร์ชันล่าสุด",
-        "id": "Versi 0.1.2 sudah tersedia di Google Play. Versi ini memperbaiki pertanyaan lokasi foto dan statistik penggunaan yang terus muncul berulang kali, serta perubahan bahasa aplikasi yang tidak berfungsi. Harap perbarui ke versi terbaru.",
-        "in": "Versi 0.1.2 sudah tersedia di Google Play. Versi ini memperbaiki pertanyaan lokasi foto dan statistik penggunaan yang terus muncul berulang kali, serta perubahan bahasa aplikasi yang tidak berfungsi. Harap perbarui ke versi terbaru."
-      },
-      "apps": [
         "store"
       ],
-      "maxVersion": 40002,
+      "maxVersion": 40003,
       "link": "https://play.google.com/store/apps/details?id=com.arfamigo.aerocam"
     }
   ]
