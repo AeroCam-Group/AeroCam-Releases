@@ -1,6 +1,77 @@
 {
   "announcements": [
     {
+      "id": "dev-preview-2026-12-09-store-whats-new-0.1.3",
+      "date": "2026-12-09",
+      "title": {
+        "en": "What's new in AeroCam 0.1.3",
+        "zh-TW": "AeroCam 0.1.3 更新內容",
+        "zh-CN": "AeroCam 0.1.3 更新内容",
+        "ja": "AeroCam 0.1.3 の新機能",
+        "ko": "AeroCam 0.1.3 업데이트 내용",
+        "de": "Neu in AeroCam 0.1.3",
+        "fr": "Nouveautés d'AeroCam 0.1.3",
+        "es": "Novedades de AeroCam 0.1.3",
+        "vi": "Có gì mới trong AeroCam 0.1.3",
+        "th": "มีอะไรใหม่ใน AeroCam 0.1.3",
+        "id": "Yang baru di AeroCam 0.1.3",
+        "in": "Yang baru di AeroCam 0.1.3"
+      },
+      "body": {
+        "en": "Thanks for updating! New in this version:\n• Report a problem (Settings › Support): opens an email with your phone and camera details already filled in. Just describe what happened and tap send.\n• Check for updates (Settings › Support): tells you whether a newer version is on Google Play.\n• Home: when no camera has been added yet, the status card shows \"Tap ＋ at the top right to add a camera\".",
+        "zh-TW": "感謝更新！這一版新增：\n・回報問題（設定 › 支援）：會打開一封寫好手機和相機資訊的信，你只要說明發生了什麼事，再按寄出。\n・檢查更新（設定 › 支援）：告訴你 Google Play 上有沒有更新的版本。\n・首頁：還沒新增相機時，狀態卡會提示「按右上角 ＋ 新增相機」。",
+        "zh-CN": "感谢更新！这一版新增：\n・反馈问题（设置 › 支持）：会打开一封已填好手机和相机信息的邮件，你只需说明发生了什么，再点发送。\n・检查更新（设置 › 支持）：告诉你 Google Play 上有没有更新的版本。\n・首页：还没添加相机时，状态卡会提示“点右上角 ＋ 添加相机”。",
+        "ja": "アップデートありがとうございます。このバージョンの新機能：\n・問題を報告（設定 › サポート）：スマートフォンとカメラの情報が入力済みのメールが開きます。何が起きたかを書いて送信するだけです。\n・アップデートを確認（設定 › サポート）：Google Play に新しいバージョンがあるか分かります。\n・ホーム：カメラをまだ追加していないときは、状態カードに「右上の ＋ でカメラを追加」と表示します。",
+        "ko": "업데이트해 주셔서 감사합니다! 이번 버전의 새 기능:\n• 문제 신고(설정 › 지원): 휴대폰과 카메라 정보가 미리 입력된 메일이 열립니다. 무슨 일이 있었는지 적고 보내기만 누르면 됩니다.\n• 업데이트 확인(설정 › 지원): Google Play에 새 버전이 있는지 알려 줍니다.\n• 홈: 아직 카메라를 추가하지 않았다면 상태 카드에 '오른쪽 위 ＋를 눌러 카메라 추가'가 표시됩니다.",
+        "de": "Danke fürs Aktualisieren! Neu in dieser Version:\n• Problem melden (Einstellungen › Support): öffnet eine E-Mail, in der die Angaben zu Smartphone und Kamera schon ausgefüllt sind. Beschreibe einfach, was passiert ist, und tippe auf Senden.\n• Nach Updates suchen (Einstellungen › Support): zeigt, ob bei Google Play eine neuere Version bereitsteht.\n• Startbildschirm: Solange noch keine Kamera hinzugefügt ist, zeigt die Statuskarte „Tippe oben rechts auf ＋, um eine Kamera hinzuzufügen“.",
+        "fr": "Merci d'avoir mis à jour ! Nouveautés de cette version :\n• Signaler un problème (Paramètres › Assistance) : ouvre un e-mail avec les informations du téléphone et de l'appareil photo déjà remplies. Décrivez simplement ce qui s'est passé, puis envoyez.\n• Vérifier les mises à jour (Paramètres › Assistance) : indique si une version plus récente est disponible sur Google Play.\n• Accueil : tant qu'aucun appareil photo n'est ajouté, la carte d'état indique « Touchez ＋ en haut à droite pour ajouter un appareil ».",
+        "es": "¡Gracias por actualizar! Novedades de esta versión:\n• Informar de un problema (Ajustes › Soporte): abre un correo con los datos del teléfono y de la cámara ya rellenados. Solo cuenta qué pasó y toca enviar.\n• Buscar actualizaciones (Ajustes › Soporte): te dice si hay una versión más nueva en Google Play.\n• Inicio: si aún no has añadido una cámara, la tarjeta de estado muestra «Toca ＋ arriba a la derecha para añadir una cámara».",
+        "vi": "Cảm ơn bạn đã cập nhật! Phiên bản này có thêm:\n• Báo lỗi (Cài đặt › Hỗ trợ): mở một email đã điền sẵn thông tin điện thoại và máy ảnh. Bạn chỉ cần mô tả chuyện gì đã xảy ra rồi bấm gửi.\n• Kiểm tra cập nhật (Cài đặt › Hỗ trợ): cho biết Google Play có phiên bản mới hơn hay không.\n• Màn hình chính: khi chưa thêm máy ảnh, thẻ trạng thái sẽ hiện \"Nhấn ＋ ở góc trên bên phải để thêm máy ảnh\".",
+        "th": "ขอบคุณที่อัปเดต! เวอร์ชันนี้มีสิ่งใหม่:\n• แจ้งปัญหา (ตั้งค่า › ช่วยเหลือ): เปิดอีเมลที่กรอกข้อมูลโทรศัพท์และกล้องไว้แล้ว เพียงอธิบายว่าเกิดอะไรขึ้นแล้วกดส่ง\n• ตรวจสอบอัปเดต (ตั้งค่า › ช่วยเหลือ): บอกว่ามีเวอร์ชันใหม่กว่าบน Google Play หรือไม่\n• หน้าแรก: เมื่อยังไม่ได้เพิ่มกล้อง การ์ดสถานะจะแสดง \"แตะ ＋ ที่มุมขวาบนเพื่อเพิ่มกล้อง\"",
+        "id": "Terima kasih sudah memperbarui! Yang baru di versi ini:\n• Laporkan masalah (Pengaturan › Dukungan): membuka email yang sudah berisi info ponsel dan kamera. Cukup jelaskan apa yang terjadi, lalu ketuk kirim.\n• Periksa pembaruan (Pengaturan › Dukungan): memberi tahu apakah ada versi lebih baru di Google Play.\n• Beranda: jika belum menambahkan kamera, kartu status menampilkan \"Ketuk ＋ di kanan atas untuk menambah kamera\".",
+        "in": "Terima kasih sudah memperbarui! Yang baru di versi ini:\n• Laporkan masalah (Pengaturan › Dukungan): membuka email yang sudah berisi info ponsel dan kamera. Cukup jelaskan apa yang terjadi, lalu ketuk kirim.\n• Periksa pembaruan (Pengaturan › Dukungan): memberi tahu apakah ada versi lebih baru di Google Play.\n• Beranda: jika belum menambahkan kamera, kartu status menampilkan \"Ketuk ＋ di kanan atas untuk menambah kamera\"."
+      },
+      "apps": [
+        "dev"
+      ]
+    },
+    {
+      "id": "dev-preview-2026-12-09-store-update-0.1.3",
+      "date": "2026-12-09",
+      "title": {
+        "en": "Please update to AeroCam 0.1.3",
+        "zh-TW": "請更新到 AeroCam 0.1.3",
+        "zh-CN": "请更新到 AeroCam 0.1.3",
+        "ja": "AeroCam 0.1.3 に更新してください",
+        "ko": "AeroCam 0.1.3으로 업데이트해 주세요",
+        "de": "Bitte auf AeroCam 0.1.3 aktualisieren",
+        "fr": "Veuillez mettre à jour vers AeroCam 0.1.3",
+        "es": "Actualiza a AeroCam 0.1.3",
+        "vi": "Vui lòng cập nhật lên AeroCam 0.1.3",
+        "th": "โปรดอัปเดตเป็น AeroCam 0.1.3",
+        "id": "Harap perbarui ke AeroCam 0.1.3",
+        "in": "Harap perbarui ke AeroCam 0.1.3"
+      },
+      "body": {
+        "en": "Version 0.1.3 is now on Google Play. Settings › Support now has \"Report a problem\": it opens an email with your phone and camera details already filled in, so you only need to describe what happened. \"Check for updates\" tells you whether a newer version is on Google Play. When no camera has been added yet, the home screen now shows how to add one. Please update to the latest version.",
+        "zh-TW": "Google Play 上已經有 0.1.3 版。「設定 › 支援」新增「回報問題」：會打開一封寫好手機和相機資訊的信，你只要說明發生了什麼事。「檢查更新」會告訴你 Google Play 上有沒有更新的版本。還沒新增相機時，首頁也會提示怎麼新增。請更新到最新版。",
+        "zh-CN": "Google Play 上已经有 0.1.3 版。“设置 › 支持”新增“反馈问题”：会打开一封已填好手机和相机信息的邮件，你只需说明发生了什么。“检查更新”会告诉你 Google Play 上有没有更新的版本。还没添加相机时，首页也会提示如何添加。请更新到最新版。",
+        "ja": "Google Play で 0.1.3 を公開しました。「設定 › サポート」に「問題を報告」を追加しました。スマートフォンとカメラの情報が入力済みのメールが開くので、何が起きたかを書くだけで送れます。「アップデートを確認」で Google Play に新しいバージョンがあるか分かります。カメラをまだ追加していないときは、ホーム画面に追加方法を表示します。最新版に更新してください。",
+        "ko": "Google Play에서 0.1.3 버전을 받을 수 있습니다. '설정 › 지원'에 '문제 신고'가 추가되었습니다. 휴대폰과 카메라 정보가 미리 입력된 메일이 열리므로 무슨 일이 있었는지만 적으면 됩니다. '업데이트 확인'으로 Google Play에 새 버전이 있는지 알 수 있습니다. 아직 카메라를 추가하지 않았다면 홈 화면에서 추가 방법을 안내합니다. 최신 버전으로 업데이트해 주세요.",
+        "de": "Version 0.1.3 ist jetzt bei Google Play verfügbar. Unter Einstellungen › Support gibt es jetzt „Problem melden“: Es öffnet eine E-Mail, in der die Angaben zu Smartphone und Kamera schon ausgefüllt sind – du musst nur beschreiben, was passiert ist. „Nach Updates suchen“ zeigt, ob bei Google Play eine neuere Version bereitsteht. Solange noch keine Kamera hinzugefügt ist, zeigt der Startbildschirm, wie das geht. Bitte aktualisiere auf die neueste Version.",
+        "fr": "La version 0.1.3 est disponible sur Google Play. Paramètres › Assistance propose désormais « Signaler un problème » : un e-mail s'ouvre avec les informations du téléphone et de l'appareil photo déjà remplies, il suffit de décrire ce qui s'est passé. « Vérifier les mises à jour » indique si une version plus récente est disponible sur Google Play. Tant qu'aucun appareil photo n'est ajouté, l'écran d'accueil explique comment en ajouter un. Veuillez installer la dernière version.",
+        "es": "La versión 0.1.3 ya está disponible en Google Play. En Ajustes › Soporte ahora está «Informar de un problema»: abre un correo con los datos del teléfono y de la cámara ya rellenados, así que solo tienes que contar qué pasó. «Buscar actualizaciones» te dice si hay una versión más nueva en Google Play. Si aún no has añadido una cámara, la pantalla de inicio te indica cómo hacerlo. Actualiza a la última versión.",
+        "vi": "Phiên bản 0.1.3 đã có trên Google Play. Mục Cài đặt › Hỗ trợ có thêm \"Báo lỗi\": ứng dụng mở một email đã điền sẵn thông tin điện thoại và máy ảnh, bạn chỉ cần mô tả chuyện gì đã xảy ra. \"Kiểm tra cập nhật\" cho biết Google Play có phiên bản mới hơn hay không. Khi chưa thêm máy ảnh, màn hình chính sẽ hướng dẫn cách thêm. Vui lòng cập nhật lên phiên bản mới nhất.",
+        "th": "เวอร์ชัน 0.1.3 พร้อมให้ดาวน์โหลดบน Google Play แล้ว ใน ตั้งค่า › ช่วยเหลือ มี \"แจ้งปัญหา\" เพิ่มเข้ามา ซึ่งจะเปิดอีเมลที่กรอกข้อมูลโทรศัพท์และกล้องไว้แล้ว คุณเพียงอธิบายว่าเกิดอะไรขึ้น \"ตรวจสอบอัปเดต\" จะบอกว่ามีเวอร์ชันใหม่กว่าบน Google Play หรือไม่ และเมื่อยังไม่ได้เพิ่มกล้อง หน้าแรกจะแนะนำวิธีเพิ่มกล้อง โปรดอัปเดตเป็นเวอร์ชันล่าสุด",
+        "id": "Versi 0.1.3 sudah tersedia di Google Play. Pengaturan › Dukungan kini punya \"Laporkan masalah\": aplikasi membuka email yang sudah berisi info ponsel dan kamera, jadi Anda cukup menjelaskan apa yang terjadi. \"Periksa pembaruan\" memberi tahu apakah ada versi lebih baru di Google Play. Jika belum menambahkan kamera, layar beranda kini menunjukkan cara menambahkannya. Harap perbarui ke versi terbaru.",
+        "in": "Versi 0.1.3 sudah tersedia di Google Play. Pengaturan › Dukungan kini punya \"Laporkan masalah\": aplikasi membuka email yang sudah berisi info ponsel dan kamera, jadi Anda cukup menjelaskan apa yang terjadi. \"Periksa pembaruan\" memberi tahu apakah ada versi lebih baru di Google Play. Jika belum menambahkan kamera, layar beranda kini menunjukkan cara menambahkannya. Harap perbarui ke versi terbaru."
+      },
+      "apps": [
+        "dev"
+      ],
+      "link": "https://play.google.com/store/apps/details?id=com.arfamigo.aerocam"
+    },
+    {
       "id": "2026-12-07-store-update-0.1.2",
       "date": "2026-12-07",
       "title": {
