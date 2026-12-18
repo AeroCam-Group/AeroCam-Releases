@@ -1,6 +1,77 @@
 {
   "announcements": [
     {
+      "id": "2026-12-19-dev-preview-usb-brands-help",
+      "date": "2026-12-19",
+      "apps": [
+        "dev"
+      ],
+      "title": {
+        "en": "Help AeroCam support your camera",
+        "zh-TW": "幫忙讓 AeroCam 支援你的相機",
+        "zh-CN": "帮忙让 AeroCam 支持你的相机",
+        "ja": "お使いのカメラの対応にご協力ください",
+        "ko": "AeroCam이 내 카메라를 지원하도록 도와주세요",
+        "de": "Hilf AeroCam, deine Kamera zu unterstützen",
+        "fr": "Aidez AeroCam à prendre en charge votre appareil",
+        "es": "Ayuda a AeroCam a ser compatible con tu cámara",
+        "vi": "Giúp AeroCam hỗ trợ máy ảnh của bạn",
+        "th": "ช่วยให้ AeroCam รองรับกล้องของคุณ",
+        "id": "Bantu AeroCam mendukung kamera Anda",
+        "in": "Bantu AeroCam mendukung kamera Anda"
+      },
+      "body": {
+        "en": "AeroCam now works over USB with cameras of other brands: view thumbnails, download originals or JPEGs, and back up the card. Nikon, FUJIFILM X-T50 and Sony α6400 have been tested; other models should work too, but haven't been tried yet.\nIf you have a camera of another brand, you can help (only if you want to):\n1. Connect the camera with a USB cable that carries data, turn it on and choose MTP or PTP in its USB menu.\n2. Open Settings › Support › \"Check a USB camera\" and tap \"Start\".\n3. Tap \"Report a problem\" and send the email.\nThe result only says what the camera can do. It contains no photos, full serial number, name, location or Wi‑Fi details, and nothing is sent until you send the email yourself. One report is enough for us to support that camera.",
+        "zh-TW": "AeroCam 現在可以用 USB 連接其他廠牌的相機：看縮圖、下載原檔或 JPEG、備份記憶卡。已實測 Nikon、富士 X‑T50 和 Sony α6400；其他機型應該也能用，只是還沒有人試過。\n如果你有其他廠牌的相機，歡迎幫忙（不想也沒關係）：\n1. 用可以傳資料的 USB 線接上相機、開機，在相機的 USB 選單選 MTP 或 PTP。\n2. 打開「設定 › 支援 › 檢查 USB 相機」，按「開始檢查」。\n3. 按「回報問題」，把信寄出。\n結果只記錄相機能做什麼，不含照片、完整序號、姓名、位置或 Wi‑Fi 資料，要等你自己寄出信件才會送出。回傳一次，我們就能做那台相機的支援。",
+        "zh-CN": "AeroCam 现在可以用 USB 连接其他品牌的相机：查看缩略图、下载原文件或 JPEG、备份存储卡。已实测 Nikon、富士 X‑T50 和索尼 α6400；其他机型应该也能用，只是还没有人试过。\n如果你有其他品牌的相机，欢迎帮忙（不想也没关系）：\n1. 用能传数据的 USB 线连接相机并开机，在相机的 USB 菜单选择 MTP 或 PTP。\n2. 打开“设置 › 支持 › Check a USB camera”，点“Start”。\n3. 点“反馈问题”，把邮件发出。\n结果只记录相机能做什么，不含照片、完整序列号、姓名、位置或 Wi‑Fi 信息，要等你自己发送邮件才会送出。发回一次，我们就能做那台相机的支持。",
+        "ja": "AeroCam は他社のカメラとも USB でつながるようになりました：サムネイルの表示、元ファイルや JPEG のダウンロード、カードのバックアップができます。Nikon、富士フイルム X‑T50、ソニー α6400 で確認済みです。ほかの機種も動くはずですが、まだ試されていません。\n他社のカメラをお持ちなら、よろしければご協力ください（任意です）：\n1. データ通信できる USB ケーブルでカメラをつなぎ、電源を入れ、カメラの USB メニューで MTP または PTP を選びます。\n2. 「設定 › サポート › USB カメラを確認」を開き、「確認を開始」を押します。\n3. 「問題を報告」を押して、メールを送信します。\n結果に残るのはカメラができることだけで、写真、完全なシリアル番号、名前、位置、Wi‑Fi の情報は含まれません。ご自身でメールを送るまで何も送信されません。1 回の報告で、そのカメラに対応できます。",
+        "ko": "이제 AeroCam은 다른 브랜드 카메라와도 USB로 연결됩니다: 썸네일 보기, 원본이나 JPEG 내려받기, 메모리 카드 백업. Nikon, 후지필름 X‑T50, 소니 α6400에서 확인했고, 다른 기종도 될 것으로 보이지만 아직 시험해 보지 않았습니다.\n다른 브랜드 카메라가 있다면 도와주세요(원하실 때만):\n1. 데이터 전송이 되는 USB 케이블로 카메라를 연결해 켜고, 카메라 USB 메뉴에서 MTP 또는 PTP를 고릅니다.\n2. '설정 › 지원 › Check a USB camera'를 열고 'Start'를 누릅니다.\n3. '문제 신고'를 눌러 메일을 보냅니다.\n결과에는 카메라가 할 수 있는 일만 담기며 사진, 전체 일련번호, 이름, 위치, Wi‑Fi 정보는 들어가지 않습니다. 직접 메일을 보내기 전에는 아무것도 전송되지 않습니다. 한 번만 보내 주시면 그 카메라를 지원할 수 있습니다.",
+        "de": "AeroCam funktioniert jetzt per USB auch mit Kameras anderer Marken: Vorschaubilder ansehen, Originale oder JPEGs laden und die Karte sichern. Getestet sind Nikon, FUJIFILM X-T50 und Sony α6400; andere Modelle sollten auch gehen, wurden aber noch nicht ausprobiert.\nWenn du eine Kamera einer anderen Marke hast, kannst du helfen (nur wenn du möchtest):\n1. Kamera mit einem USB-Kabel verbinden, das Daten überträgt, einschalten und im USB-Menü der Kamera MTP oder PTP wählen.\n2. Einstellungen › Support › „Check a USB camera“ öffnen und „Start“ tippen.\n3. „Problem melden“ tippen und die E-Mail senden.\nDas Ergebnis sagt nur, was die Kamera kann. Es enthält keine Fotos, keine vollständige Seriennummer, keinen Namen, keinen Ort und keine WLAN-Daten, und nichts wird gesendet, bevor du die E-Mail selbst abschickst. Ein Bericht reicht, damit wir diese Kamera unterstützen können.",
+        "fr": "AeroCam fonctionne maintenant en USB avec des appareils d'autres marques : voir les miniatures, télécharger les originaux ou des JPEG, sauvegarder la carte. Testé avec Nikon, FUJIFILM X-T50 et Sony α6400 ; les autres modèles devraient fonctionner aussi, mais n'ont pas encore été essayés.\nSi vous avez un appareil d'une autre marque, vous pouvez nous aider (seulement si vous le souhaitez) :\n1. Branchez l'appareil avec un câble USB qui transmet les données, allumez-le et choisissez MTP ou PTP dans son menu USB.\n2. Ouvrez Paramètres › Assistance › « Check a USB camera » et touchez « Start ».\n3. Touchez « Signaler un problème » et envoyez l'e-mail.\nLe résultat indique seulement ce que l'appareil sait faire. Il ne contient ni photos, ni numéro de série complet, ni nom, ni position, ni données Wi‑Fi, et rien n'est envoyé tant que vous n'envoyez pas l'e-mail vous-même. Un seul rapport suffit pour prendre en charge cet appareil.",
+        "es": "AeroCam ahora funciona por USB con cámaras de otras marcas: ver miniaturas, descargar originales o JPEG y respaldar la tarjeta. Se probó con Nikon, FUJIFILM X-T50 y Sony α6400; otros modelos deberían funcionar, pero aún no se han probado.\nSi tienes una cámara de otra marca, puedes ayudar (solo si quieres):\n1. Conecta la cámara con un cable USB que transmita datos, enciéndela y elige MTP o PTP en su menú USB.\n2. Abre Ajustes › Soporte › «Check a USB camera» y toca «Start».\n3. Toca «Informar de un problema» y envía el correo.\nEl resultado solo dice lo que puede hacer la cámara. No incluye fotos, número de serie completo, nombre, ubicación ni datos de Wi‑Fi, y no se envía nada hasta que tú mismo envíes el correo. Con un solo informe podemos dar soporte a esa cámara.",
+        "vi": "AeroCam giờ kết nối được qua USB với máy ảnh hãng khác: xem ảnh thu nhỏ, tải ảnh gốc hoặc JPEG, sao lưu thẻ nhớ. Đã thử với Nikon, FUJIFILM X-T50 và Sony α6400; các máy khác cũng có thể dùng được nhưng chưa ai thử.\nNếu bạn có máy ảnh hãng khác, bạn có thể giúp (chỉ khi bạn muốn):\n1. Nối máy ảnh bằng cáp USB truyền được dữ liệu, bật máy và chọn MTP hoặc PTP trong menu USB của máy ảnh.\n2. Mở Cài đặt › Hỗ trợ › \"Check a USB camera\" và chạm \"Start\".\n3. Chạm \"Báo lỗi\" rồi gửi email.\nKết quả chỉ ghi máy ảnh làm được gì, không có ảnh, số sê-ri đầy đủ, tên, vị trí hay thông tin Wi‑Fi, và không gửi gì cho đến khi bạn tự gửi email. Chỉ cần một lần là chúng tôi có thể hỗ trợ máy ảnh đó.",
+        "th": "ตอนนี้ AeroCam เชื่อมต่อกล้องยี่ห้ออื่นผ่าน USB ได้แล้ว: ดูภาพย่อ ดาวน์โหลดไฟล์ต้นฉบับหรือ JPEG และสำรองการ์ด ทดสอบแล้วกับ Nikon, FUJIFILM X-T50 และ Sony α6400 รุ่นอื่นน่าจะใช้ได้เช่นกันแต่ยังไม่มีใครลอง\nถ้าคุณมีกล้องยี่ห้ออื่น ช่วยเราได้ (เฉพาะถ้าคุณต้องการ):\n1. ต่อกล้องด้วยสาย USB ที่ส่งข้อมูลได้ เปิดกล้อง แล้วเลือก MTP หรือ PTP ในเมนู USB ของกล้อง\n2. เปิด การตั้งค่า › ช่วยเหลือ › \"Check a USB camera\" แล้วแตะ \"Start\"\n3. แตะ \"แจ้งปัญหา\" แล้วส่งอีเมล\nผลลัพธ์บอกแค่ว่ากล้องทำอะไรได้ ไม่มีรูป หมายเลขซีเรียลเต็ม ชื่อ ตำแหน่ง หรือข้อมูล Wi‑Fi และจะไม่มีอะไรถูกส่งจนกว่าคุณจะส่งอีเมลเอง ส่งครั้งเดียวเราก็รองรับกล้องรุ่นนั้นได้",
+        "id": "AeroCam kini bisa terhubung lewat USB dengan kamera merek lain: melihat gambar mini, mengunduh file asli atau JPEG, dan mencadangkan kartu. Sudah diuji dengan Nikon, FUJIFILM X-T50, dan Sony α6400; model lain seharusnya juga bisa, tetapi belum pernah dicoba.\nJika Anda punya kamera merek lain, Anda bisa membantu (hanya jika Anda mau):\n1. Hubungkan kamera dengan kabel USB yang bisa mengirim data, nyalakan, lalu pilih MTP atau PTP di menu USB kamera.\n2. Buka Setelan › Dukungan › \"Check a USB camera\", lalu ketuk \"Start\".\n3. Ketuk \"Laporkan masalah\" dan kirim emailnya.\nHasilnya hanya berisi apa yang bisa dilakukan kamera, tanpa foto, nomor seri lengkap, nama, lokasi, atau data Wi‑Fi, dan tidak ada yang terkirim sampai Anda sendiri mengirim emailnya. Satu laporan cukup bagi kami untuk mendukung kamera itu.",
+        "in": "AeroCam kini bisa terhubung lewat USB dengan kamera merek lain: melihat gambar mini, mengunduh file asli atau JPEG, dan mencadangkan kartu. Sudah diuji dengan Nikon, FUJIFILM X-T50, dan Sony α6400; model lain seharusnya juga bisa, tetapi belum pernah dicoba.\nJika Anda punya kamera merek lain, Anda bisa membantu (hanya jika Anda mau):\n1. Hubungkan kamera dengan kabel USB yang bisa mengirim data, nyalakan, lalu pilih MTP atau PTP di menu USB kamera.\n2. Buka Setelan › Dukungan › \"Check a USB camera\", lalu ketuk \"Start\".\n3. Ketuk \"Laporkan masalah\" dan kirim emailnya.\nHasilnya hanya berisi apa yang bisa dilakukan kamera, tanpa foto, nomor seri lengkap, nama, lokasi, atau data Wi‑Fi, dan tidak ada yang terkirim sampai Anda sendiri mengirim emailnya. Satu laporan cukup bagi kami untuk mendukung kamera itu."
+      }
+    },
+    {
+      "id": "2026-12-19-dev-preview-update-0.1.4",
+      "date": "2026-12-19",
+      "apps": [
+        "dev"
+      ],
+      "link": "https://play.google.com/store/apps/details?id=com.arfamigo.aerocam",
+      "title": {
+        "en": "AeroCam 0.1.4: cameras of other brands over USB",
+        "zh-TW": "AeroCam 0.1.4：USB 支援其他廠牌相機",
+        "zh-CN": "AeroCam 0.1.4：USB 支持其他品牌相机",
+        "ja": "AeroCam 0.1.4：他社カメラの USB 接続に対応",
+        "ko": "AeroCam 0.1.4: 다른 브랜드 카메라 USB 지원",
+        "de": "AeroCam 0.1.4: Kameras anderer Marken per USB",
+        "fr": "AeroCam 0.1.4 : appareils d'autres marques en USB",
+        "es": "AeroCam 0.1.4: cámaras de otras marcas por USB",
+        "vi": "AeroCam 0.1.4: máy ảnh hãng khác qua USB",
+        "th": "AeroCam 0.1.4: รองรับกล้องยี่ห้ออื่นผ่าน USB",
+        "id": "AeroCam 0.1.4: kamera merek lain lewat USB",
+        "in": "AeroCam 0.1.4: kamera merek lain lewat USB"
+      },
+      "body": {
+        "en": "Version 0.1.4 is on Google Play. Besides Nikon, AeroCam can now view, download and back up photos from cameras of other brands over a USB cable (FUJIFILM and Sony have been tested). Please update to the latest version.",
+        "zh-TW": "Google Play 上已經有 0.1.4 版。除了 Nikon，現在也可以用 USB 線看、下載和備份其他廠牌相機的照片（已實測富士和 Sony）。請更新到最新版。",
+        "zh-CN": "Google Play 上已经有 0.1.4 版。除了 Nikon，现在也可以用 USB 线查看、下载和备份其他品牌相机的照片（已实测富士和索尼）。请更新到最新版。",
+        "ja": "Google Play でバージョン 0.1.4 を公開しました。Nikon に加えて、他社のカメラも USB ケーブルで写真の表示・ダウンロード・バックアップができるようになりました（富士フイルムとソニーで確認済み）。最新版にアップデートしてください。",
+        "ko": "Google Play에 0.1.4 버전이 나왔습니다. 이제 Nikon뿐 아니라 다른 브랜드 카메라의 사진도 USB 케이블로 보고, 내려받고, 백업할 수 있습니다(후지필름과 소니에서 확인). 최신 버전으로 업데이트해 주세요.",
+        "de": "Version 0.1.4 ist bei Google Play. Neben Nikon kann AeroCam jetzt auch Fotos von Kameras anderer Marken per USB-Kabel anzeigen, laden und sichern (mit FUJIFILM und Sony getestet). Bitte aktualisiere auf die neueste Version.",
+        "fr": "La version 0.1.4 est sur Google Play. En plus de Nikon, AeroCam peut maintenant afficher, télécharger et sauvegarder les photos d'appareils d'autres marques par câble USB (testé avec FUJIFILM et Sony). Merci de passer à la dernière version.",
+        "es": "La versión 0.1.4 ya está en Google Play. Además de Nikon, AeroCam ahora puede ver, descargar y respaldar fotos de cámaras de otras marcas por cable USB (probado con FUJIFILM y Sony). Actualiza a la última versión.",
+        "vi": "Phiên bản 0.1.4 đã có trên Google Play. Ngoài Nikon, AeroCam giờ có thể xem, tải về và sao lưu ảnh từ máy ảnh hãng khác qua cáp USB (đã thử với FUJIFILM và Sony). Hãy cập nhật lên phiên bản mới nhất.",
+        "th": "เวอร์ชัน 0.1.4 มีใน Google Play แล้ว นอกจาก Nikon ตอนนี้ AeroCam ดู ดาวน์โหลด และสำรองรูปจากกล้องยี่ห้ออื่นผ่านสาย USB ได้ด้วย (ทดสอบกับ FUJIFILM และ Sony แล้ว) โปรดอัปเดตเป็นเวอร์ชันล่าสุด",
+        "id": "Versi 0.1.4 sudah ada di Google Play. Selain Nikon, AeroCam kini bisa melihat, mengunduh, dan mencadangkan foto dari kamera merek lain lewat kabel USB (sudah diuji dengan FUJIFILM dan Sony). Silakan perbarui ke versi terbaru.",
+        "in": "Versi 0.1.4 sudah ada di Google Play. Selain Nikon, AeroCam kini bisa melihat, mengunduh, dan mencadangkan foto dari kamera merek lain lewat kabel USB (sudah diuji dengan FUJIFILM dan Sony). Silakan perbarui ke versi terbaru."
+      }
+    },
+    {
       "id": "2026-12-09-store-whats-new-0.1.3",
       "date": "2026-12-09",
       "title": {
