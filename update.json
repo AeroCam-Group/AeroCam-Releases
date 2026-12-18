@@ -2,11 +2,11 @@
   "beta": {
     "version": "92.04.08.51",
     "code": 40851,
-    "url": "https://github.com/AeroCam-Group/AeroCam-Releases/releases/download/beta-92.04.08.51/AeroCam-Beta-92.04.08.51.apk",
-    "sha256": "39f26de5fd567f2433d36908fad4756cd831605de018728cb2c4d288cbb3587f",
-    "notes": "",
+    "url": "",
+    "sha256": "",
+    "notes": "Beta ended 2026-12-19; AeroCam is on Google Play.",
     "published": "2026-12-05",
-    "ended": false
+    "ended": true
   },
   "revoked_keys": []
 }
