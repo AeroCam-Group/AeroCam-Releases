@@ -1,37 +1,16 @@
 [繁體中文](../README.md) | [English](README.en.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | **한국어** | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Tiếng Việt](README.vi.md) | [ไทย](README.th.md) | [Bahasa Indonesia](README.id.md)
 
-# AeroCam Beta
+# AeroCam
 
-AeroCam은 카메라의 사진을 Android 휴대폰으로 바로 전송하고, 휴대폰에서 카메라를 제어할 수 있게 해줍니다. 현재 Nikon Z 카메라를 지원합니다. 이 버전은 **AeroCam Beta 공개 테스트**로, Pro 및 Cine의 모든 기능을 무료로 체험해 볼 수 있습니다.
+AeroCam은 카메라 사진을 Android 휴대폰으로 바로 보내고, 휴대폰으로 카메라를 조작할 수 있는 앱입니다.
 
-## 다운로드 및 설치
+**공개 Beta 테스트는 2026-12-19에 종료되었습니다.** Beta APK와 테스트 키는 더 이상 제공되지 않습니다. Beta를 설치했다면 삭제하고 Google Play 버전을 설치해 주세요.
 
-1. [Releases](https://github.com/AeroCam-Group/AeroCam-Releases/releases/latest)에서 최신 Beta APK(`…-Beta-xx.xx.xx.apk`)를 다운로드합니다.
-2. 휴대폰에서 APK를 엽니다. 처음 설치할 때 Android에서 "출처를 알 수 없는 앱 설치" 허용을 요청하면 허용해 주세요.
-3. 새 버전이 출시되면 다운로드 후 그대로 설치하여 덮어쓰면 되며, 페어링 정보와 설정은 그대로 유지됩니다.
+## 다운로드
 
-Android 10 이상이 필요합니다.
+AeroCam은 **Google Play**에 있습니다: <https://play.google.com/store/apps/details?id=com.arfamigo.aerocam>
 
-## 테스트 키
-
-Beta는 기본적으로 **무료 버전**(블루투스 전송 및 USB를 통한 수동 원본 선택 다운로드)으로 시작됩니다. 테스트 키를 입력하면 **Pro 및 Cine의 모든 기능**이 잠금 해제됩니다.
-
-<!-- BETA-KEY -->
-**현재 테스트 키** (**2026-11-29**까지 유효, 당일 포함):
-
-```
-AZB1-Q0lORXxwdWJsaWMtMjAyNjExMTZ8MjAyNjExMTZ8MjAyNjExMjk.MEQCIAL-8ZHwVcWy9PYgEqto5R-DAejeLeXmrHeoOpxm0cYdAiA60edamiDEq_TiFA-oyzWbiqQtuhfRUwBlY-pqRF2a7A
-```
-<!-- /BETA-KEY -->
-
-**입력 방법**: AeroCam Beta → 설정 → 지원 → "테스트 키 입력"을 누른 뒤 전체 텍스트를 붙여넣습니다. 잠긴 기능을 탭해도 안내 대화상자에 "테스트 키 입력"이 표시됩니다.
-
-- 각 키는 14일간 유효하며 **매주 월요일에 새 키가 게시됩니다**. 만료되면 다시 돌아와 새 키를 복사하세요. 두 키는 항상 일주일간 겹쳐서 제공됩니다.
-- 키는 휴대폰 내부에서 확인되며 외부로 어떠한 데이터도 전송되지 않습니다.
-
-## Beta 종료 후
-
-정식 버전이 출시되면 Beta 업데이트가 중단됩니다. 마지막 키가 만료된 후에는 무료 버전으로 전환되므로, 그때 정식 버전을 설치해 주세요.
+소개 및 개인정보처리방침: <https://aerocam-group.github.io/AeroCam-Releases/>
 
 ## 사용 설명서
 

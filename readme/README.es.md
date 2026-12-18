@@ -1,37 +1,16 @@
 [繁體中文](../README.md) | [English](README.en.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | **Español** | [Tiếng Việt](README.vi.md) | [ไทย](README.th.md) | [Bahasa Indonesia](README.id.md)
 
-# AeroCam Beta
+# AeroCam
 
-AeroCam envía fotos desde tu cámara directamente a tu teléfono Android y te permite controlar la cámara desde el teléfono. Por ahora son compatibles las cámaras Nikon Z. Esta es la **prueba pública de AeroCam Beta**: todas las funciones Pro y Cine se pueden probar gratis.
+AeroCam envía las fotos de tu cámara directamente a tu teléfono Android y permite controlar la cámara desde el teléfono.
 
-## Descarga e instalación
+**La Beta pública terminó el 2026-12-19.** Ya no se ofrecen APK Beta ni claves de prueba. Si tienes la Beta instalada, desinstálala e instala AeroCam desde Google Play.
 
-1. Descarga el último APK Beta (`…-Beta-xx.xx.xx.apk`) desde [Releases](https://github.com/AeroCam-Group/AeroCam-Releases/releases/latest).
-2. Abre el APK en tu teléfono. La primera vez, Android te pedirá permitir «Instalar aplicaciones desconocidas» — permítelo.
-3. Cuando salga una nueva versión, simplemente descárgala e instálala encima de la anterior; el emparejamiento y los ajustes se conservan.
+## Descarga
 
-Requiere Android 10 o posterior.
+AeroCam está en **Google Play**: <https://play.google.com/store/apps/details?id=com.arfamigo.aerocam>
 
-## Clave de prueba
-
-La Beta comienza como la **versión gratuita** (transferencia por Bluetooth, y selección y descarga manual de originales por USB). Introduce la clave de prueba para desbloquear **todas las funciones Pro y Cine**.
-
-<!-- BETA-KEY -->
-**La clave de prueba actual** (válida hasta el **2026-11-29**, incluido):
-
-```
-AZB1-Q0lORXxwdWJsaWMtMjAyNjExMTZ8MjAyNjExMTZ8MjAyNjExMjk.MEQCIAL-8ZHwVcWy9PYgEqto5R-DAejeLeXmrHeoOpxm0cYdAiA60edamiDEq_TiFA-oyzWbiqQtuhfRUwBlY-pqRF2a7A
-```
-<!-- /BETA-KEY -->
-
-**Cómo introducirla**: AeroCam Beta → Ajustes → Soporte → «Introducir clave de prueba», y pega todo el texto. Al tocar una función bloqueada también aparece «Introducir clave de prueba» en su cuadro de diálogo.
-
-- Cada clave es válida durante 14 días y **se publica una nueva cada lunes**. Cuando la tuya caduque, vuelve aquí y copia la nueva; dos claves siempre se superponen durante una semana.
-- La clave se comprueba en tu teléfono; no se envía nada a ningún sitio.
-
-## Cuando termine la Beta
-
-Cuando se lance la versión completa, la Beta dejará de recibir actualizaciones. Después de que caduque la última clave volverá a la versión gratuita; instala entonces la versión completa.
+Presentación y política de privacidad: <https://aerocam-group.github.io/AeroCam-Releases/>
 
 ## Manual de usuario
 

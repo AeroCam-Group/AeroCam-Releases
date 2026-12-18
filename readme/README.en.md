@@ -1,37 +1,16 @@
 [繁體中文](../README.md) | **English** | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Tiếng Việt](README.vi.md) | [ไทย](README.th.md) | [Bahasa Indonesia](README.id.md)
 
-# AeroCam Beta
+# AeroCam
 
-AeroCam sends photos from your camera straight to your Android phone and lets you control the camera from the phone. Nikon Z cameras are supported for now. This is the **AeroCam Beta public test**: every Pro and Cine feature can be tried for free.
+AeroCam sends photos from your camera straight to your Android phone and lets you control the camera from the phone.
 
-## Download and install
+**The public Beta ended on 2026-12-19.** Beta APKs and test keys are no longer provided. If you have the Beta installed, please remove it and install AeroCam from Google Play.
 
-1. Download the latest Beta APK (`…-Beta-xx.xx.xx.apk`) from [Releases](https://github.com/AeroCam-Group/AeroCam-Releases/releases/latest).
-2. Open the APK on your phone. The first time, Android asks you to allow "Install unknown apps" — allow it.
-3. When a new version comes out, just download and install it over the old one; pairing and settings are kept.
+## Download
 
-Requires Android 10 or later.
+AeroCam is on **Google Play**: <https://play.google.com/store/apps/details?id=com.arfamigo.aerocam>
 
-## Test key
-
-The Beta starts as the **Free tier** (Bluetooth transfer, and picking and downloading originals by hand over USB). Enter the test key to unlock **every Pro and Cine feature**.
-
-<!-- BETA-KEY -->
-**The current test key** (valid until **2026-11-29**, inclusive):
-
-```
-AZB1-Q0lORXxwdWJsaWMtMjAyNjExMTZ8MjAyNjExMTZ8MjAyNjExMjk.MEQCIAL-8ZHwVcWy9PYgEqto5R-DAejeLeXmrHeoOpxm0cYdAiA60edamiDEq_TiFA-oyzWbiqQtuhfRUwBlY-pqRF2a7A
-```
-<!-- /BETA-KEY -->
-
-**How to enter it**: AeroCam Beta → Settings → Support → "Enter test key", then paste the whole text. Tapping a locked feature also shows "Enter test key" in its dialog.
-
-- Each key is valid for 14 days and **a new one is published every Monday**. When yours expires, come back and copy the new one; two keys always overlap by a week.
-- The key is checked on your phone; nothing is sent anywhere.
-
-## When the Beta ends
-
-When the full version is released, the Beta stops getting updates. After the last key expires it goes back to the Free tier; please install the full version then.
+About and privacy policy: <https://aerocam-group.github.io/AeroCam-Releases/>
 
 ## User manual
 

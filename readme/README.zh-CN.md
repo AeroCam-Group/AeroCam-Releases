@@ -1,37 +1,16 @@
 [繁體中文](../README.md) | [English](README.en.md) | [日本語](README.ja.md) | **简体中文** | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Tiếng Việt](README.vi.md) | [ไทย](README.th.md) | [Bahasa Indonesia](README.id.md)
 
-# AeroCam Beta
+# AeroCam
 
-AeroCam 可以将相机拍摄的照片直接发送到 Android 手机，也能通过手机遥控相机。目前支持 Nikon Z 系列。这里发布的是 **AeroCam Beta 公开测试版**：Pro 和 Cine 的全部功能均可免费试用。
+AeroCam 让相机的照片直接传到 Android 手机，也能用手机遥控相机。
 
-## 下载与安装
+**Beta 公开测试已于 2026-12-19 结束**，不再提供 Beta 的 APK 和测试密钥。已安装 Beta 的用户请卸载 Beta，改装 Google Play 版。
 
-1. 前往 [Releases](https://github.com/AeroCam-Group/AeroCam-Releases/releases/latest) 下载最新的 Beta APK（`…-Beta-xx.xx.xx.apk`）。
-2. 在手机上打开 APK。首次安装时，Android 会要求允许“安装未知应用”，请予以允许。
-3. 后续有新版本时，直接下载安装即可覆盖更新，配对信息和设置都会保留。
+## 下载
 
-需要 Android 10 或更高版本。
+AeroCam 已在 **Google Play** 上架： <https://play.google.com/store/apps/details?id=com.arfamigo.aerocam>
 
-## 测试密钥
-
-Beta 默认为**免费版**（蓝牙传输，以及通过 USB 手动挑选并下载原图）。输入测试密钥即可解锁 **Pro 和 Cine 的全部功能**。
-
-<!-- BETA-KEY -->
-**当前的测试密钥**（有效期至 **2026-11-29**，含当天）：
-
-```
-AZB1-Q0lORXxwdWJsaWMtMjAyNjExMTZ8MjAyNjExMTZ8MjAyNjExMjk.MEQCIAL-8ZHwVcWy9PYgEqto5R-DAejeLeXmrHeoOpxm0cYdAiA60edamiDEq_TiFA-oyzWbiqQtuhfRUwBlY-pqRF2a7A
-```
-<!-- /BETA-KEY -->
-
-**输入方式**：AeroCam Beta → 设置 → 支持 →“输入测试密钥”，然后粘贴整段文本。点击已锁定的功能时，弹出的对话框中也会显示“输入测试密钥”。
-
-- 每组密钥有效期为 14 天，**每周一发布新密钥**。过期后回到此处复制新密钥即可，前后两组密钥始终有一周的重叠期。
-- 密钥仅在手机本地验证，不会向任何地方发送数据。
-
-## 测试版结束后
-
-正式版发布后，Beta 将停止更新。最后一组密钥到期后会恢复为免费版，届时请安装正式版。
+介绍和隐私政策： <https://aerocam-group.github.io/AeroCam-Releases/>
 
 ## 使用手册
 

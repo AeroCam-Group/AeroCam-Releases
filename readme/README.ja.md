@@ -1,37 +1,16 @@
 [繁體中文](../README.md) | [English](README.en.md) | **日本語** | [简体中文](README.zh-CN.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Tiếng Việt](README.vi.md) | [ไทย](README.th.md) | [Bahasa Indonesia](README.id.md)
 
-# AeroCam Beta
+# AeroCam
 
-AeroCam はカメラの写真を Android スマートフォンへ直接転送し、スマートフォンからカメラを操作できるアプリです。現在は Nikon Z シリーズに対応しています。これは **AeroCam Beta 公開テスト版**で、Pro と Cine のすべての機能を無料でお試しいただけます。
+AeroCam はカメラの写真を Android スマホへ直接転送し、スマホからカメラを操作できるアプリです。
 
-## ダウンロードとインストール
+**公開 Beta テストは 2026-12-19 に終了しました。** Beta の APK とテストキーの配布は終了しています。Beta をお使いの方は Beta を削除し、Google Play 版をインストールしてください。
 
-1. [Releases](https://github.com/AeroCam-Group/AeroCam-Releases/releases/latest) から最新の Beta APK（`…-Beta-xx.xx.xx.apk`）をダウンロードします。
-2. スマートフォンで APK を開きます。初回インストール時に Android から「不明なアプリのインストール」の許可を求められた場合は許可してください。
-3. 新しいバージョンが公開されたら、そのままダウンロードしてインストールするだけで上書き更新され、ペアリング情報や設定は保持されます。
+## ダウンロード
 
-Android 10 以降が必要です。
+AeroCam は **Google Play** で公開中です： <https://play.google.com/store/apps/details?id=com.arfamigo.aerocam>
 
-## テストキー
-
-Beta は初期状態では**無料版**（Bluetooth 転送、および USB 経由での手動選択によるオリジナル画像のダウンロード）です。テストキーを入力すると、**Pro と Cine のすべての機能**がロック解除されます。
-
-<!-- BETA-KEY -->
-**現在のテストキー**（**2026-11-29** まで有効、当日を含む）：
-
-```
-AZB1-Q0lORXxwdWJsaWMtMjAyNjExMTZ8MjAyNjExMTZ8MjAyNjExMjk.MEQCIAL-8ZHwVcWy9PYgEqto5R-DAejeLeXmrHeoOpxm0cYdAiA60edamiDEq_TiFA-oyzWbiqQtuhfRUwBlY-pqRF2a7A
-```
-<!-- /BETA-KEY -->
-
-**入力方法**：AeroCam Beta → 設定 → サポート →「テストキーを入力」から、テキスト全体を貼り付けます。ロックされた機能をタップした際に表示されるダイアログにも「テストキーを入力」があります。
-
-- 各キーの有効期間は 14 日間で、**毎週月曜日に新しいキーが公開されます**。期限が切れたら、ここに戻って新しいキーをコピーしてください。新旧 2 つのキーは常に 1 週間重複しています。
-- キーの検証はスマートフォン上で行われ、外部にデータが送信されることはありません。
-
-## Beta テスト終了後
-
-正式版がリリースされると、Beta の更新は停止します。最後のキーの有効期限が切れると無料版に戻りますので、その際は正式版をインストールしてください。
+紹介とプライバシーポリシー： <https://aerocam-group.github.io/AeroCam-Releases/>
 
 ## ユーザーマニュアル
 

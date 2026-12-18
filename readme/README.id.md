@@ -1,37 +1,16 @@
 [繁體中文](../README.md) | [English](README.en.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Tiếng Việt](README.vi.md) | [ไทย](README.th.md) | **Bahasa Indonesia**
 
-# AeroCam Beta
+# AeroCam
 
-AeroCam mengirim foto dari kamera langsung ke ponsel Android Anda dan memungkinkan Anda mengontrol kamera dari ponsel. Saat ini kamera Nikon Z sudah didukung. Ini adalah **uji coba publik AeroCam Beta**: setiap fitur Pro dan Cine dapat dicoba secara gratis.
+AeroCam mengirim foto dari kamera langsung ke ponsel Android dan memungkinkan Anda mengendalikan kamera dari ponsel.
 
-## Unduh dan pasang
+**Beta publik berakhir pada 2026-12-19.** APK Beta dan kunci uji tidak lagi disediakan. Jika Anda memasang Beta, hapus lalu pasang AeroCam dari Google Play.
 
-1. Unduh APK Beta terbaru (`…-Beta-xx.xx.xx.apk`) dari [Releases](https://github.com/AeroCam-Group/AeroCam-Releases/releases/latest).
-2. Buka APK di ponsel Anda. Untuk pertama kalinya, Android akan meminta Anda mengizinkan "Instal aplikasi yang tidak dikenal" — izinkan.
-3. Saat versi baru keluar, cukup unduh dan pasang menimpa versi lama; pemasangan (pairing) dan pengaturan tetap tersimpan.
+## Unduh
 
-Memerlukan Android 10 atau yang lebih baru.
+AeroCam tersedia di **Google Play**: <https://play.google.com/store/apps/details?id=com.arfamigo.aerocam>
 
-## Kunci uji
-
-Beta dimulai sebagai **versi gratis** (transfer Bluetooth, serta memilih dan mengunduh file asli secara manual melalui USB). Masukkan kunci uji untuk membuka **semua fitur Pro dan Cine**.
-
-<!-- BETA-KEY -->
-**Kunci uji saat ini** (berlaku sampai **2026-11-29**, termasuk hari itu):
-
-```
-AZB1-Q0lORXxwdWJsaWMtMjAyNjExMTZ8MjAyNjExMTZ8MjAyNjExMjk.MEQCIAL-8ZHwVcWy9PYgEqto5R-DAejeLeXmrHeoOpxm0cYdAiA60edamiDEq_TiFA-oyzWbiqQtuhfRUwBlY-pqRF2a7A
-```
-<!-- /BETA-KEY -->
-
-**Cara memasukkannya**: AeroCam Beta → Pengaturan → Dukungan → "Masukkan kunci uji", lalu tempel seluruh teks. Mengetuk fitur yang terkunci juga akan menampilkan "Masukkan kunci uji" di dialognya.
-
-- Setiap kunci berlaku selama 14 hari dan **kunci baru diterbitkan setiap hari Senin**. Saat kunci Anda kedaluwarsa, kembalilah ke sini dan salin yang baru; dua kunci selalu tumpang tindih selama satu minggu.
-- Kunci diperiksa di ponsel Anda; tidak ada data yang dikirim ke mana pun.
-
-## Saat Beta berakhir
-
-Saat versi lengkap dirilis, Beta akan berhenti mendapatkan pembaruan. Setelah kunci terakhir kedaluwarsa, aplikasi akan kembali ke versi gratis; silakan pasang versi lengkap saat itu.
+Pengenalan dan kebijakan privasi: <https://aerocam-group.github.io/AeroCam-Releases/>
 
 ## Panduan pengguna
 

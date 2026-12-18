@@ -1,37 +1,16 @@
 [繁體中文](../README.md) | [English](README.en.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | **Français** | [Español](README.es.md) | [Tiếng Việt](README.vi.md) | [ไทย](README.th.md) | [Bahasa Indonesia](README.id.md)
 
-# AeroCam Beta
+# AeroCam
 
-AeroCam transfère les photos de votre appareil photo directement vers votre téléphone Android et vous permet de contrôler l'appareil photo depuis votre téléphone. Les appareils photo Nikon Z sont pris en charge pour le moment. Ceci est le **test public AeroCam Beta** : toutes les fonctionnalités Pro et Cine peuvent être essayées gratuitement.
+AeroCam envoie les photos de votre appareil directement sur votre téléphone Android et permet de piloter l'appareil depuis le téléphone.
 
-## Téléchargement et installation
+**La Beta publique s'est terminée le 2026-12-19.** Les APK Beta et les clés de test ne sont plus fournis. Si la Beta est installée, supprimez-la et installez AeroCam depuis Google Play.
 
-1. Téléchargez le dernier APK Beta (`…-Beta-xx.xx.xx.apk`) depuis [Releases](https://github.com/AeroCam-Group/AeroCam-Releases/releases/latest).
-2. Ouvrez l'APK sur votre téléphone. La première fois, Android vous demandera d'autoriser « Installer des applications inconnues » — autorisez-le.
-3. Lorsqu'une nouvelle version sort, téléchargez-la et installez-la simplement par-dessus l'ancienne ; l'appairage et les paramètres sont conservés.
+## Téléchargement
 
-Nécessite Android 10 ou version ultérieure.
+AeroCam est disponible sur **Google Play** : <https://play.google.com/store/apps/details?id=com.arfamigo.aerocam>
 
-## Clé de test
-
-La version Beta démarre en **version gratuite** (transfert Bluetooth, ainsi que sélection et téléchargement manuels des originaux via USB). Saisissez la clé de test pour débloquer **toutes les fonctionnalités Pro et Cine**.
-
-<!-- BETA-KEY -->
-**La clé de test actuelle** (valable jusqu'au **2026-11-29** inclus) :
-
-```
-AZB1-Q0lORXxwdWJsaWMtMjAyNjExMTZ8MjAyNjExMTZ8MjAyNjExMjk.MEQCIAL-8ZHwVcWy9PYgEqto5R-DAejeLeXmrHeoOpxm0cYdAiA60edamiDEq_TiFA-oyzWbiqQtuhfRUwBlY-pqRF2a7A
-```
-<!-- /BETA-KEY -->
-
-**Comment la saisir** : AeroCam Beta → Paramètres → Assistance → « Saisir une clé de test », puis collez l'intégralité du texte. Appuyer sur une fonctionnalité verrouillée affiche également « Saisir une clé de test » dans sa boîte de dialogue.
-
-- Chaque clé est valable 14 jours et **une nouvelle est publiée chaque lundi**. Lorsque la vôtre expire, revenez ici copier la nouvelle ; deux clés se chevauchent toujours d'une semaine.
-- La clé est vérifiée sur votre téléphone ; aucune donnée n'est envoyée où que ce soit.
-
-## À la fin de la Beta
-
-Lorsque la version complète sortira, la Beta cessera de recevoir des mises à jour. Après l'expiration de la dernière clé, elle reviendra à la version gratuite ; veuillez alors installer la version complète.
+Présentation et politique de confidentialité : <https://aerocam-group.github.io/AeroCam-Releases/>
 
 ## Manuel d'utilisation
 
