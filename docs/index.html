@@ -72,12 +72,12 @@ footer{border-top:1px solid #2C2C2A;color:#8C8B85;font-size:14px;padding:40px va
 </head>
 <body>
 <div id="app"></div>
-<noscript><p style="padding:24px">AeroCam: free Android app for Nikon cameras. Join the Google Play test: <a href="https://groups.google.com/g/aerocam-testers">groups.google.com/g/aerocam-testers</a></p></noscript>
+<noscript><p style="padding:24px">AeroCam: free Android app for Nikon cameras. Get it on Google Play: <a href="https://play.google.com/store/apps/details?id=com.arfamigo.aerocam">https://play.google.com/store/apps/details?id=com.arfamigo.aerocam</a></p></noscript>
 <script src="i18n.js"></script>
 <script>
 (function () {
   var T = window.AEROCAM_T;
-  var GH = 'https://groups.google.com/g/aerocam-testers';
+  var PLAY = 'https://play.google.com/store/apps/details?id=com.arfamigo.aerocam';
   var MAIL = 'aerocam.lab@gmail.com';
   var IMG = { roll: 'img/roll.jpg', remote: 'img/remote.jpg', np3: 'img/np3.jpg', qr: 'img/qr.jpg', home: 'img/home.jpg', cams: 'img/cameras.jpg' };
   var MODELS = {
@@ -130,7 +130,7 @@ footer{border-top:1px solid #2C2C2A;color:#8C8B85;font-size:14px;padding:40px va
 '<section id="top" class="wrap" style="padding-top:clamp(24px,5vw,48px);padding-bottom:clamp(48px,8vw,80px)"><div class="row" style="align-items:center">' +
   '<div class="col"><p class="kicker">' + esc(t.kicker) + '</p><h1>' + esc(t.heroTitle) + '</h1>' +
   '<p class="lead" style="margin-top:24px;font-size:clamp(17px,2.2vw,20px);max-width:36ch">' + esc(t.heroSub) + '</p>' +
-  '<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:32px"><a class="btn" href="' + GH + '">' + esc(t.ctaDownload) + '</a><a class="btn2" href="#features">' + esc(t.ctaMore) + '</a></div></div>' +
+  '<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:32px"><a class="btn" href="' + PLAY + '">' + esc(t.ctaDownload) + '</a><a class="btn2" href="#features">' + esc(t.ctaMore) + '</a></div></div>' +
   '<figure class="col" style="flex-basis:360px;margin:0"><img src="img/hero.jpg" alt="' + esc(t.heroAlt) + '" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px">' +
   '<figcaption class="small" style="margin-top:12px;font-size:14px">' + esc(t.heroCap) + '</figcaption></figure>' +
 '</div></section>' +
@@ -161,7 +161,7 @@ footer{border-top:1px solid #2C2C2A;color:#8C8B85;font-size:14px;padding:40px va
 
 '<section id="download" class="sec alt"><div class="wrap row">' +
   '<div class="col"><h2>' + esc(t.dTitle) + '</h2><p class="lead" style="margin-top:16px">' + esc(t.dP1) + '</p><p class="note" style="margin-top:16px">' + esc(t.dFree) + '</p>' +
-  '<a class="btn" style="margin-top:24px" href="' + GH + '">' + esc(t.dBtn) + '</a><p class="small" style="margin-top:20px">' + esc(t.dP2) + '</p></div>' +
+  '<a class="btn" style="margin-top:24px" href="' + PLAY + '">' + esc(t.dBtn) + '</a><p class="small" style="margin-top:20px">' + esc(t.dP2) + '</p></div>' +
   '<div class="col"><h3 style="font-size:20px;margin-bottom:12px">' + esc(t.dStepsTitle) + '</h3><ol>' + map(t.dSteps, function (s) { return '<li>' + esc(s) + '</li>'; }) + '</ol>' +
   '<h3 style="font-size:18px;margin:32px 0 8px">' + esc(t.langTitle) + '</h3><p class="lead" style="line-height:1.9;font-size:15px">' + map(LANGS, function (l, i) { return (i ? ' · ' : '') + l[1]; }) + '</p></div>' +
 '</div></section>' +
@@ -176,7 +176,7 @@ footer{border-top:1px solid #2C2C2A;color:#8C8B85;font-size:14px;padding:40px va
     map(t.kinds, function (k, i) { return '<button type="button" class="pill" data-kind="' + i + '" aria-pressed="' + (st.kind === i) + '">' + esc(k) + '</button>'; }) + '</div>' +
     '<label class="f">' + esc(bug ? t.kModel : t.kModelOpt) + '<input id="model" type="text" placeholder="Zf, D750, Z6III…" value="' + esc(st.model) + '"></label>' +
     (bug ? '<div class="grid" style="gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))">' +
-      '<label class="f">' + esc(t.kVersion) + '<input id="version" type="text" placeholder="92.04.08.19" value="' + esc(st.version) + '"></label>' +
+      '<label class="f">' + esc(t.kVersion) + '<input id="version" type="text" placeholder="0.1.6" value="' + esc(st.version) + '"></label>' +
       '<label class="f">' + esc(t.kPhone) + '<input id="phone" type="text" placeholder="Pixel 8, Android 15" value="' + esc(st.phone) + '"></label></div>' +
       '<label class="f">' + esc(t.kConn) + '<select id="conn">' + map(t.conns, function (c, i) { return '<option value="' + i + '"' + (i === st.conn ? ' selected' : '') + '>' + esc(c) + '</option>'; }) + '</select></label>' : '') +
     '<label class="f">' + esc(t.prompts[st.kind][0]) + '<textarea id="text" rows="5" placeholder="' + esc(t.prompts[st.kind][1]) + '">' + esc(st.text) + '</textarea></label>' +
