@@ -176,7 +176,7 @@ footer{border-top:1px solid #2C2C2A;color:#8C8B85;font-size:14px;padding:40px va
     map(t.kinds, function (k, i) { return '<button type="button" class="pill" data-kind="' + i + '" aria-pressed="' + (st.kind === i) + '">' + esc(k) + '</button>'; }) + '</div>' +
     '<label class="f">' + esc(bug ? t.kModel : t.kModelOpt) + '<input id="model" type="text" placeholder="Zf, D750, Z6III…" value="' + esc(st.model) + '"></label>' +
     (bug ? '<div class="grid" style="gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))">' +
-      '<label class="f">' + esc(t.kVersion) + '<input id="version" type="text" placeholder="92.04.08.19" value="' + esc(st.version) + '"></label>' +
+      '<label class="f">' + esc(t.kVersion) + '<input id="version" type="text" placeholder="0.1.6" value="' + esc(st.version) + '"></label>' +
       '<label class="f">' + esc(t.kPhone) + '<input id="phone" type="text" placeholder="Pixel 8, Android 15" value="' + esc(st.phone) + '"></label></div>' +
       '<label class="f">' + esc(t.kConn) + '<select id="conn">' + map(t.conns, function (c, i) { return '<option value="' + i + '"' + (i === st.conn ? ' selected' : '') + '>' + esc(c) + '</option>'; }) + '</select></label>' : '') +
     '<label class="f">' + esc(t.prompts[st.kind][0]) + '<textarea id="text" rows="5" placeholder="' + esc(t.prompts[st.kind][1]) + '">' + esc(st.text) + '</textarea></label>' +
