@@ -1,6 +1,97 @@
 {
   "announcements": [
     {
+      "id": "2026-12-23-dev-preview-update-0.1.6",
+      "date": "2026-12-23",
+      "title": {
+        "zh-TW": "請更新到 AeroCam 0.1.6",
+        "zh-CN": "请更新到 AeroCam 0.1.6",
+        "ja": "AeroCam 0.1.6 にアップデートしてください",
+        "en": "Please update to AeroCam 0.1.6",
+        "ko": "AeroCam 0.1.6으로 업데이트해 주세요",
+        "de": "Bitte auf AeroCam 0.1.6 aktualisieren",
+        "fr": "Mettez à jour vers AeroCam 0.1.6",
+        "es": "Actualiza a AeroCam 0.1.6",
+        "vi": "Hãy cập nhật lên AeroCam 0.1.6",
+        "th": "โปรดอัปเดตเป็น AeroCam 0.1.6",
+        "id": "Harap perbarui ke AeroCam 0.1.6",
+        "it": "Aggiorna ad AeroCam 0.1.6",
+        "pl": "Zaktualizuj AeroCam do wersji 0.1.6",
+        "fi": "Päivitä AeroCam versioon 0.1.6",
+        "pt-BR": "Atualize para o AeroCam 0.1.6",
+        "in": "Harap perbarui ke AeroCam 0.1.6",
+        "pt": "Atualize para o AeroCam 0.1.6"
+      },
+      "body": {
+        "zh-TW": "Google Play 上已經有 0.1.6 版。新增 6 種主題配色，首頁格子更容易分辨；拔掉 USB 線再插回去會自動開始接收，接收時更改設定也不會斷線。更新後，全部功能免費開放到 2027/02/28。請更新到最新版。",
+        "zh-CN": "Google Play 上已经有 0.1.6 版。新增 6 种主题配色，首页格子更容易分辨；拔掉 USB 线再插回去会自动开始接收，接收时更改设置也不会断线。更新后，全部功能免费开放到 2027/02/28。请更新到最新版。",
+        "ja": "Google Play でバージョン 0.1.6 を公開しました。6 種類のテーマカラーが加わり、ホームのタイルも見分けやすくなりました。USB ケーブルを挿し直すと受信が自動で始まり、受信中に設定を変えても接続は切れません。アップデート後は、すべての機能を 2027/02/28 まで無料で使えます。最新版にアップデートしてください。",
+        "en": "Version 0.1.6 is on Google Play. It adds 6 color themes and makes the Home tiles easier to tell apart. Receiving starts again when you plug the USB cable back in, and changing settings while receiving no longer drops the camera. Once you update, all features are free until 2027/02/28. Please update to the latest version.",
+        "ko": "Google Play에 0.1.6 버전이 나왔습니다. 테마 색상 6가지가 추가되고 홈 화면의 타일을 구분하기 쉬워졌습니다. USB 케이블을 다시 꽂으면 수신이 자동으로 시작되고, 수신 중에 설정을 바꿔도 연결이 끊기지 않습니다. 업데이트하면 모든 기능을 2027/02/28까지 무료로 사용할 수 있습니다. 최신 버전으로 업데이트해 주세요.",
+        "de": "Version 0.1.6 ist bei Google Play verfügbar. Neu sind 6 Farbdesigns, und die Kacheln auf der Startseite sind leichter zu unterscheiden. Der Empfang startet wieder, wenn du das USB-Kabel erneut einsteckst, und Änderungen an den Einstellungen trennen die Kamera nicht mehr. Nach dem Update sind alle Funktionen bis 28.02.2027 kostenlos. Bitte aktualisiere auf die neueste Version.",
+        "fr": "La version 0.1.6 est disponible sur Google Play. Elle ajoute 6 thèmes de couleur et rend les tuiles de l’accueil plus faciles à distinguer. La réception reprend quand vous rebranchez le câble USB, et modifier les réglages pendant la réception ne déconnecte plus l’appareil photo. Après la mise à jour, toutes les fonctions sont gratuites jusqu’au 28/02/2027. Installez la dernière version.",
+        "es": "La versión 0.1.6 ya está en Google Play. Añade 6 temas de color y los recuadros de la pantalla de inicio se distinguen mejor. La recepción vuelve a empezar al conectar de nuevo el cable USB, y cambiar los ajustes mientras se reciben fotos ya no desconecta la cámara. Al actualizar, todas las funciones son gratis hasta el 28/02/2027. Actualiza a la última versión.",
+        "vi": "Phiên bản 0.1.6 đã có trên Google Play. Bản này thêm 6 màu giao diện và giúp các ô ở trang chủ dễ phân biệt hơn. Việc nhận ảnh tự bắt đầu lại khi bạn cắm lại cáp USB, và đổi cài đặt trong lúc nhận không còn làm mất kết nối máy ảnh. Sau khi cập nhật, mọi tính năng đều miễn phí đến 28/02/2027. Hãy cập nhật lên phiên bản mới nhất.",
+        "th": "เวอร์ชัน 0.1.6 พร้อมให้ดาวน์โหลดบน Google Play แล้ว เพิ่มธีมสี 6 แบบ และช่องต่าง ๆ บนหน้าหลักแยกออกจากกันได้ง่ายขึ้น เมื่อเสียบสาย USB กลับเข้าไป การรับรูปจะเริ่มเองอีกครั้ง และการเปลี่ยนการตั้งค่าระหว่างรับรูปจะไม่ทำให้กล้องหลุดการเชื่อมต่ออีก หลังอัปเดต ทุกฟีเจอร์ใช้ฟรีถึง 28/02/2027 โปรดอัปเดตเป็นเวอร์ชันล่าสุด",
+        "id": "Versi 0.1.6 sudah ada di Google Play. Ada 6 tema warna baru dan kotak di beranda lebih mudah dibedakan. Penerimaan dimulai lagi saat kabel USB dicolokkan kembali, dan mengubah setelan saat menerima foto tidak lagi memutus kamera. Setelah diperbarui, semua fitur gratis sampai 28/02/2027. Silakan perbarui ke versi terbaru.",
+        "it": "La versione 0.1.6 è su Google Play. Aggiunge 6 temi di colore e rende più facili da distinguere i riquadri della schermata Home. La ricezione riparte quando ricolleghi il cavo USB, e cambiare le impostazioni durante la ricezione non scollega più la fotocamera. Dopo l’aggiornamento tutte le funzioni sono gratuite fino al 28/02/2027. Aggiorna all’ultima versione.",
+        "pl": "Wersja 0.1.6 jest już w Google Play. Dodaje 6 motywów kolorystycznych, a kafelki na ekranie głównym łatwiej odróżnić. Odbieranie rusza ponownie po podłączeniu kabla USB, a zmiana ustawień w trakcie odbierania nie rozłącza już aparatu. Po aktualizacji wszystkie funkcje są bezpłatne do 28.02.2027. Zaktualizuj do najnowszej wersji.",
+        "fi": "Versio 0.1.6 on Google Playssa. Siinä on 6 uutta väriteemaa, ja aloitusnäytön ruudut on helpompi erottaa. Vastaanotto alkaa uudelleen, kun USB-kaapeli kytketään takaisin, eikä asetusten muuttaminen vastaanoton aikana enää katkaise kameran yhteyttä. Päivityksen jälkeen kaikki toiminnot ovat maksuttomia 28.2.2027 asti. Päivitä uusimpaan versioon.",
+        "pt-BR": "A versão 0.1.6 já está no Google Play. Ela traz 6 temas de cores e deixa os blocos da tela inicial mais fáceis de distinguir. A recepção recomeça quando você reconecta o cabo USB, e mudar as configurações durante a recepção não desconecta mais a câmera. Depois de atualizar, todos os recursos são gratuitos até 28/02/2027. Atualize para a versão mais recente.",
+        "in": "Versi 0.1.6 sudah ada di Google Play. Ada 6 tema warna baru dan kotak di beranda lebih mudah dibedakan. Penerimaan dimulai lagi saat kabel USB dicolokkan kembali, dan mengubah setelan saat menerima foto tidak lagi memutus kamera. Setelah diperbarui, semua fitur gratis sampai 28/02/2027. Silakan perbarui ke versi terbaru.",
+        "pt": "A versão 0.1.6 já está no Google Play. Ela traz 6 temas de cores e deixa os blocos da tela inicial mais fáceis de distinguir. A recepção recomeça quando você reconecta o cabo USB, e mudar as configurações durante a recepção não desconecta mais a câmera. Depois de atualizar, todos os recursos são gratuitos até 28/02/2027. Atualize para a versão mais recente."
+      },
+      "apps": [
+        "dev"
+      ],
+      "link": "https://play.google.com/store/apps/details?id=com.arfamigo.aerocam"
+    },
+    {
+      "id": "2026-12-23-dev-preview-whats-new-0.1.6",
+      "date": "2026-12-23",
+      "title": {
+        "zh-TW": "AeroCam 0.1.6 更新內容",
+        "zh-CN": "AeroCam 0.1.6 更新内容",
+        "ja": "AeroCam 0.1.6 の変更点",
+        "en": "What's new in AeroCam 0.1.6",
+        "ko": "AeroCam 0.1.6의 새로운 내용",
+        "de": "Neu in AeroCam 0.1.6",
+        "fr": "Nouveautés d’AeroCam 0.1.6",
+        "es": "Novedades de AeroCam 0.1.6",
+        "vi": "Có gì mới trong AeroCam 0.1.6",
+        "th": "มีอะไรใหม่ใน AeroCam 0.1.6",
+        "id": "Yang baru di AeroCam 0.1.6",
+        "it": "Novità di AeroCam 0.1.6",
+        "pl": "Co nowego w AeroCam 0.1.6",
+        "fi": "Uutta AeroCam 0.1.6:ssa",
+        "pt-BR": "Novidades do AeroCam 0.1.6",
+        "in": "Yang baru di AeroCam 0.1.6",
+        "pt": "Novidades do AeroCam 0.1.6"
+      },
+      "body": {
+        "zh-TW": "感謝使用 AeroCam！這一版的改變：\n・新增 6 種主題配色，在「設定 → 外觀與語言」選擇。\n・首頁每一格有自己的顏色，更容易分辨；沒連線的圖示會變淡。\n・拔掉 USB 線再插回去，會自動開始接收。\n・接收時更改設定，相機不再斷線重連。\n・「支援」重新整理成「支援與關於」。\n・修正部分語言的按鈕被擠扁或按不到。\n・全部功能免費開放到 2027/02/28（台灣時間）。",
+        "zh-CN": "感谢使用 AeroCam！这一版的改变：\n・新增 6 种主题配色，在“设置 → 外观与语言”选择。\n・首页每一格有自己的颜色，更容易分辨；没连接的图标会变淡。\n・拔掉 USB 线再插回去，会自动开始接收。\n・接收时更改设置，相机不再断线重连。\n・“支持”重新整理成“支持与关于”。\n・修正部分语言的按钮被挤扁或按不到。\n・全部功能免费开放到 2027/02/28（台湾时间）。",
+        "ja": "AeroCam をご利用いただきありがとうございます。このバージョンの変更点：\n・6 種類のテーマカラーを追加しました。「設定 → 外観と言語」で選べます。\n・ホームのタイルごとに色を付け、見分けやすくしました。未接続のアイコンは薄く表示されます。\n・USB ケーブルを抜いて挿し直すと、受信が自動で始まります。\n・受信中に設定を変えても、カメラの接続が切れなくなりました。\n・「サポート」を「サポートと情報」に整理しました。\n・一部の言語でボタンがつぶれる、押せない問題を修正しました。\n・すべての機能を 2027/02/28（台湾時間）まで無料で使えます。",
+        "en": "Thanks for using AeroCam! Changes in this version:\n• 6 new color themes. Choose one in Settings → Appearance and language.\n• Each Home tile has its own color, so they are easier to tell apart. Icons are faded when not connected.\n• Receiving starts again when you unplug the USB cable and plug it back in.\n• Changing settings while receiving no longer drops the camera connection.\n• \"Support\" is now organized as \"Support & about\".\n• Fixed buttons that were squeezed or out of reach in some languages.\n• All features are free until 2027/02/28 (Taiwan time).",
+        "ko": "AeroCam을 사용해 주셔서 감사합니다! 이번 버전의 변경 사항:\n• 테마 색상 6가지를 추가했습니다. \"설정 → 화면 및 언어\"에서 선택할 수 있습니다.\n• 홈 화면의 타일마다 색이 있어 구분하기 쉽습니다. 연결되지 않은 아이콘은 흐리게 표시됩니다.\n• USB 케이블을 뺐다가 다시 꽂으면 수신이 자동으로 시작됩니다.\n• 수신 중에 설정을 바꿔도 카메라 연결이 끊기지 않습니다.\n• \"지원\"을 \"지원 및 정보\"로 정리했습니다.\n• 일부 언어에서 버튼이 찌그러지거나 눌리지 않던 문제를 수정했습니다.\n• 모든 기능을 2027/02/28(대만 시간)까지 무료로 사용할 수 있습니다.",
+        "de": "Danke, dass du AeroCam nutzt! Änderungen in dieser Version:\n• 6 neue Farbdesigns, auswählbar unter „Einstellungen → Optik & Sprache“.\n• Jede Kachel auf der Startseite hat ihre eigene Farbe und ist leichter zu erkennen. Ohne Verbindung ist das Symbol blasser.\n• Der Empfang startet wieder, wenn du das USB-Kabel abziehst und erneut einsteckst.\n• Änderungen an den Einstellungen während des Empfangs trennen die Kamera nicht mehr.\n• „Support“ heißt jetzt „Support und Info“ und ist übersichtlicher.\n• Gequetschte oder nicht erreichbare Schaltflächen in einigen Sprachen behoben.\n• Alle Funktionen sind bis 28.02.2027 (Taiwan-Zeit) kostenlos.",
+        "fr": "Merci d’utiliser AeroCam ! Changements de cette version :\n• 6 nouveaux thèmes de couleur, à choisir dans « Paramètres → Apparence et langue ».\n• Chaque tuile de l’accueil a sa propre couleur et se repère plus facilement. L’icône est estompée sans connexion.\n• La réception reprend quand vous débranchez puis rebranchez le câble USB.\n• Modifier les réglages pendant la réception ne déconnecte plus l’appareil photo.\n• La page d’assistance est réorganisée : « Assistance et infos ».\n• Correction de boutons écrasés ou inaccessibles dans certaines langues.\n• Toutes les fonctions sont gratuites jusqu’au 28/02/2027 (heure de Taïwan).",
+        "es": "¡Gracias por usar AeroCam! Cambios de esta versión:\n• 6 nuevos temas de color. Elígelos en «Ajustes → Apariencia e idioma».\n• Cada recuadro de la pantalla de inicio tiene su propio color y se distingue mejor. Sin conexión, el icono se ve atenuado.\n• La recepción vuelve a empezar al desconectar y conectar de nuevo el cable USB.\n• Cambiar los ajustes durante la recepción ya no desconecta la cámara.\n• La página de soporte se ha reorganizado como «Soporte e información».\n• Se han corregido botones aplastados o inaccesibles en algunos idiomas.\n• Todas las funciones son gratis hasta el 28/02/2027 (hora de Taiwán).",
+        "vi": "Cảm ơn bạn đã dùng AeroCam! Thay đổi trong phiên bản này:\n• Thêm 6 màu giao diện, chọn trong \"Cài đặt → Giao diện và ngôn ngữ\".\n• Mỗi ô ở trang chủ có màu riêng nên dễ phân biệt hơn. Biểu tượng mờ đi khi chưa kết nối.\n• Rút cáp USB rồi cắm lại, việc nhận ảnh sẽ tự bắt đầu.\n• Đổi cài đặt trong lúc nhận không còn làm mất kết nối máy ảnh.\n• Trang hỗ trợ được sắp xếp lại thành \"Hỗ trợ và giới thiệu\".\n• Sửa lỗi nút bị ép nhỏ hoặc không bấm được ở một số ngôn ngữ.\n• Mọi tính năng miễn phí đến 28/02/2027 (giờ Đài Loan).",
+        "th": "ขอบคุณที่ใช้ AeroCam! สิ่งที่เปลี่ยนในเวอร์ชันนี้:\n• เพิ่มธีมสี 6 แบบ เลือกได้ที่ \"ตั้งค่า → รูปลักษณ์และภาษา\"\n• แต่ละช่องบนหน้าหลักมีสีของตัวเอง แยกออกได้ง่ายขึ้น ไอคอนจะจางลงเมื่อไม่ได้เชื่อมต่อ\n• ถอดสาย USB แล้วเสียบกลับ การรับรูปจะเริ่มเอง\n• เปลี่ยนการตั้งค่าระหว่างรับรูปแล้วกล้องไม่หลุดการเชื่อมต่ออีก\n• จัดหน้าช่วยเหลือใหม่เป็น \"ช่วยเหลือและเกี่ยวกับ\"\n• แก้ปุ่มที่ถูกบีบหรือกดไม่ได้ในบางภาษา\n• ทุกฟีเจอร์ใช้ฟรีถึง 28/02/2027 (เวลาไต้หวัน)",
+        "id": "Terima kasih sudah memakai AeroCam! Perubahan di versi ini:\n• 6 tema warna baru, pilih di \"Pengaturan → Tampilan dan bahasa\".\n• Setiap kotak di beranda punya warna sendiri sehingga lebih mudah dibedakan. Ikon memudar saat tidak tersambung.\n• Penerimaan dimulai lagi saat kabel USB dicabut lalu dicolokkan kembali.\n• Mengubah setelan saat menerima foto tidak lagi memutus kamera.\n• Halaman dukungan ditata ulang menjadi \"Dukungan dan tentang\".\n• Memperbaiki tombol yang terjepit atau tidak bisa ditekan di beberapa bahasa.\n• Semua fitur gratis sampai 28/02/2027 (waktu Taiwan).",
+        "it": "Grazie per aver scelto AeroCam! Modifiche di questa versione:\n• 6 nuovi temi di colore, da scegliere in \"Impostazioni → Aspetto e lingua\".\n• Ogni riquadro della Home ha il suo colore ed è più facile da distinguere. Senza connessione l’icona è attenuata.\n• La ricezione riparte quando scolleghi e ricolleghi il cavo USB.\n• Cambiare le impostazioni durante la ricezione non scollega più la fotocamera.\n• La pagina di supporto è stata riordinata: \"Supporto e info\".\n• Corretti i pulsanti schiacciati o non raggiungibili in alcune lingue.\n• Tutte le funzioni sono gratuite fino al 28/02/2027 (ora di Taiwan).",
+        "pl": "Dziękujemy za korzystanie z AeroCam! Zmiany w tej wersji:\n• 6 nowych motywów kolorystycznych do wyboru w „Ustawienia → Wygląd i język”.\n• Każdy kafelek na ekranie głównym ma własny kolor i łatwiej go odróżnić. Bez połączenia ikona jest wyblakła.\n• Odbieranie rusza ponownie po odłączeniu i podłączeniu kabla USB.\n• Zmiana ustawień w trakcie odbierania nie rozłącza już aparatu.\n• Strona pomocy została uporządkowana jako „Pomoc i informacje”.\n• Naprawiono ściśnięte lub niedostępne przyciski w niektórych językach.\n• Wszystkie funkcje są bezpłatne do 28.02.2027 (czasu tajwańskiego).",
+        "fi": "Kiitos, että käytät AeroCamia! Tämän version muutokset:\n• 6 uutta väriteemaa. Valitse kohdassa ”Asetukset → Ulkoasu ja kieli”.\n• Jokaisella aloitusnäytön ruudulla on oma värinsä, joten ne on helpompi erottaa. Kuvake on himmeä, kun yhteyttä ei ole.\n• Vastaanotto alkaa uudelleen, kun irrotat USB-kaapelin ja kytket sen takaisin.\n• Asetusten muuttaminen vastaanoton aikana ei enää katkaise kameran yhteyttä.\n• Tukisivu on järjestetty uudelleen: ”Tuki ja tiedot”.\n• Korjattu painikkeet, jotka olivat litistyneet tai joita ei voinut painaa joillakin kielillä.\n• Kaikki toiminnot ovat maksuttomia 28.2.2027 asti (Taiwanin aikaa).",
+        "pt-BR": "Obrigado por usar o AeroCam! Mudanças desta versão:\n• 6 novos temas de cores. Escolha em \"Configurações → Aparência e idioma\".\n• Cada bloco da tela inicial tem sua própria cor e é mais fácil de distinguir. Sem conexão, o ícone fica esmaecido.\n• A recepção recomeça quando você desconecta e reconecta o cabo USB.\n• Mudar as configurações durante a recepção não desconecta mais a câmera.\n• A página de suporte foi reorganizada como \"Suporte e sobre\".\n• Corrigidos botões espremidos ou inacessíveis em alguns idiomas.\n• Todos os recursos são gratuitos até 28/02/2027 (horário de Taiwan).",
+        "in": "Terima kasih sudah memakai AeroCam! Perubahan di versi ini:\n• 6 tema warna baru, pilih di \"Pengaturan → Tampilan dan bahasa\".\n• Setiap kotak di beranda punya warna sendiri sehingga lebih mudah dibedakan. Ikon memudar saat tidak tersambung.\n• Penerimaan dimulai lagi saat kabel USB dicabut lalu dicolokkan kembali.\n• Mengubah setelan saat menerima foto tidak lagi memutus kamera.\n• Halaman dukungan ditata ulang menjadi \"Dukungan dan tentang\".\n• Memperbaiki tombol yang terjepit atau tidak bisa ditekan di beberapa bahasa.\n• Semua fitur gratis sampai 28/02/2027 (waktu Taiwan).",
+        "pt": "Obrigado por usar o AeroCam! Mudanças desta versão:\n• 6 novos temas de cores. Escolha em \"Configurações → Aparência e idioma\".\n• Cada bloco da tela inicial tem sua própria cor e é mais fácil de distinguir. Sem conexão, o ícone fica esmaecido.\n• A recepção recomeça quando você desconecta e reconecta o cabo USB.\n• Mudar as configurações durante a recepção não desconecta mais a câmera.\n• A página de suporte foi reorganizada como \"Suporte e sobre\".\n• Corrigidos botões espremidos ou inacessíveis em alguns idiomas.\n• Todos os recursos são gratuitos até 28/02/2027 (horário de Taiwan)."
+      },
+      "apps": [
+        "dev"
+      ]
+    },
+    {
       "id": "2026-12-22-store-update-0.1.5",
       "date": "2026-12-22",
       "title": {
