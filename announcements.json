@@ -1,7 +1,7 @@
 {
   "announcements": [
     {
-      "id": "2026-12-23-dev-preview-update-0.1.6",
+      "id": "2026-12-23-store-update-0.1.6",
       "date": "2026-12-23",
       "title": {
         "zh-TW": "請更新到 AeroCam 0.1.6",
@@ -42,12 +42,13 @@
         "pt": "A versão 0.1.6 já está no Google Play. Ela traz 6 temas de cores e deixa os blocos da tela inicial mais fáceis de distinguir. A recepção recomeça quando você reconecta o cabo USB, e mudar as configurações durante a recepção não desconecta mais a câmera. Depois de atualizar, todos os recursos são gratuitos até 28/02/2027. Atualize para a versão mais recente."
       },
       "apps": [
-        "dev"
+        "store"
       ],
+      "maxVersion": 40007,
       "link": "https://play.google.com/store/apps/details?id=com.arfamigo.aerocam"
     },
     {
-      "id": "2026-12-23-dev-preview-whats-new-0.1.6",
+      "id": "2026-12-23-store-whats-new-0.1.6",
       "date": "2026-12-23",
       "title": {
         "zh-TW": "AeroCam 0.1.6 更新內容",
@@ -88,102 +89,10 @@
         "pt": "Obrigado por usar o AeroCam! Mudanças desta versão:\n• 6 novos temas de cores. Escolha em \"Configurações → Aparência e idioma\".\n• Cada bloco da tela inicial tem sua própria cor e é mais fácil de distinguir. Sem conexão, o ícone fica esmaecido.\n• A recepção recomeça quando você desconecta e reconecta o cabo USB.\n• Mudar as configurações durante a recepção não desconecta mais a câmera.\n• A página de suporte foi reorganizada como \"Suporte e sobre\".\n• Corrigidos botões espremidos ou inacessíveis em alguns idiomas.\n• Todos os recursos são gratuitos até 28/02/2027 (horário de Taiwan)."
       },
       "apps": [
-        "dev"
-      ]
-    },
-    {
-      "id": "2026-12-22-store-update-0.1.5",
-      "date": "2026-12-22",
-      "title": {
-        "zh-TW": "請更新到 AeroCam 0.1.5",
-        "zh-CN": "请更新到 AeroCam 0.1.5",
-        "ja": "AeroCam 0.1.5 にアップデートしてください",
-        "en": "Please update to AeroCam 0.1.5",
-        "ko": "AeroCam 0.1.5로 업데이트해 주세요",
-        "de": "Bitte auf AeroCam 0.1.5 aktualisieren",
-        "fr": "Merci de passer à AeroCam 0.1.5",
-        "es": "Actualiza a AeroCam 0.1.5",
-        "vi": "Hãy cập nhật lên AeroCam 0.1.5",
-        "th": "โปรดอัปเดตเป็น AeroCam 0.1.5",
-        "id": "Harap perbarui ke AeroCam 0.1.5",
-        "it": "Aggiorna ad AeroCam 0.1.5",
-        "pl": "Zaktualizuj AeroCam do wersji 0.1.5",
-        "fi": "Päivitä AeroCam versioon 0.1.5",
-        "pt-BR": "Atualize para o AeroCam 0.1.5",
-        "in": "Harap perbarui ke AeroCam 0.1.5",
-        "pt": "Atualize para o AeroCam 0.1.5"
-      },
-      "body": {
-        "zh-TW": "Google Play 上已經有 0.1.5 版。更新後，全功能免費開放延長到 2027/02/28（0.1.4 以前的版本只到 2027/01/31）。這一版也修好了 Wi‑Fi 接收：手機已經有的照片會很快跳過，新照片不用再排隊；按「略過此檔」的照片不會再存進手機。請更新到最新版。",
-        "zh-CN": "Google Play 上已经有 0.1.5 版。更新后，全功能免费开放延长到 2027/02/28（0.1.4 及更早的版本只到 2027/01/31）。这一版也改进了 Wi‑Fi 接收：手机里已有的照片会很快跳过，新照片不用再排队；点“跳过此文件”的照片不会再存进手机。请更新到最新版。",
-        "ja": "Google Play でバージョン 0.1.5 を公開しました。アップデートすると、全機能の無料開放が 2027/02/28 まで延長されます（0.1.4 以前は 2027/01/31 まで）。Wi‑Fi 受信も改善しました。スマートフォンにある写真はすぐに飛ばすので、新しい写真を待たずに受信できます。「このファイルをスキップ」を押した写真は保存されません。最新版にアップデートしてください。",
-        "en": "Version 0.1.5 is on Google Play. Once you update, all features stay free until 2027/02/28 (0.1.4 and earlier: only until 2027/01/31). Receiving over Wi‑Fi is better too: photos already on your phone are passed over quickly, so new ones no longer wait in line, and photos you stop with \"Skip file\" are no longer saved. Please update to the latest version.",
-        "ko": "Google Play에 0.1.5 버전이 나왔습니다. 업데이트하면 모든 기능의 무료 개방이 2027/02/28까지 연장됩니다(0.1.4 이하 버전은 2027/01/31까지). Wi‑Fi 수신도 좋아졌습니다. 휴대폰에 이미 있는 사진은 빠르게 넘어가 새 사진이 기다리지 않으며, \"파일 건너뛰기\"를 누른 사진은 더 이상 저장되지 않습니다. 최신 버전으로 업데이트해 주세요.",
-        "de": "Version 0.1.5 ist bei Google Play. Nach dem Update bleiben alle Funktionen bis 28.02.2027 kostenlos (0.1.4 und älter: nur bis 31.01.2027). Auch der Empfang über WLAN ist besser: Fotos, die schon auf dem Handy sind, werden schnell übergangen, neue müssen nicht mehr warten. Fotos, die du mit „Überspringen“ abbrichst, werden nicht mehr gespeichert. Bitte aktualisiere auf die neueste Version.",
-        "fr": "La version 0.1.5 est sur Google Play. Après la mise à jour, toutes les fonctions restent gratuites jusqu'au 28/02/2027 (0.1.4 et versions antérieures : jusqu'au 31/01/2027 seulement). La réception Wi‑Fi est aussi améliorée : les photos déjà sur le téléphone passent vite, les nouvelles n'attendent plus, et les photos arrêtées avec « Ignorer ce fichier » ne sont plus enregistrées. Merci de passer à la dernière version.",
-        "es": "La versión 0.1.5 ya está en Google Play. Al actualizar, todas las funciones siguen siendo gratuitas hasta el 28/02/2027 (0.1.4 y anteriores: solo hasta el 31/01/2027). También mejora la recepción por Wi‑Fi: las fotos que ya están en el teléfono se pasan rápido, las nuevas no esperan, y las que detienes con «Omitir archivo» ya no se guardan. Actualiza a la última versión.",
-        "vi": "Phiên bản 0.1.5 đã có trên Google Play. Sau khi cập nhật, mọi tính năng vẫn miễn phí đến 28/02/2027 (bản 0.1.4 trở về trước chỉ đến 31/01/2027). Nhận ảnh qua Wi‑Fi cũng tốt hơn: ảnh đã có trong điện thoại được bỏ qua nhanh, ảnh mới không phải chờ; ảnh bạn dừng bằng \"Bỏ qua tệp\" không còn được lưu. Hãy cập nhật lên phiên bản mới nhất.",
-        "th": "เวอร์ชัน 0.1.5 มีใน Google Play แล้ว เมื่ออัปเดต ทุกฟีเจอร์จะใช้ฟรีต่อถึง 28/02/2027 (0.1.4 และเก่ากว่าใช้ได้ถึง 31/01/2027 เท่านั้น) การรับรูปผ่าน Wi‑Fi ก็ดีขึ้น: รูปที่มีในโทรศัพท์แล้วจะถูกข้ามอย่างรวดเร็ว รูปใหม่ไม่ต้องรอคิว และรูปที่กด \"ข้ามไฟล์นี้\" จะไม่ถูกบันทึกอีก โปรดอัปเดตเป็นเวอร์ชันล่าสุด",
-        "id": "Versi 0.1.5 sudah ada di Google Play. Setelah diperbarui, semua fitur tetap gratis sampai 28/02/2027 (0.1.4 dan sebelumnya hanya sampai 31/01/2027). Penerimaan lewat Wi‑Fi juga lebih baik: foto yang sudah ada di ponsel dilewati dengan cepat, foto baru tidak perlu antre, dan foto yang Anda hentikan dengan \"Lewati file\" tidak lagi disimpan. Silakan perbarui ke versi terbaru.",
-        "it": "La versione 0.1.5 è su Google Play. Dopo l'aggiornamento tutte le funzioni restano gratuite fino al 28/02/2027 (0.1.4 e precedenti: solo fino al 31/01/2027). Migliora anche la ricezione via Wi‑Fi: le foto già presenti sul telefono vengono superate in fretta, le nuove non aspettano più e quelle interrotte con \"Salta file\" non vengono più salvate. Aggiorna all'ultima versione.",
-        "pl": "Wersja 0.1.5 jest już w Google Play. Po aktualizacji wszystkie funkcje pozostaną bezpłatne do 28.02.2027 (w wersji 0.1.4 i starszych tylko do 31.01.2027). Lepiej działa też odbiór przez Wi‑Fi: zdjęcia, które są już w telefonie, są szybko pomijane, nowe nie czekają w kolejce, a zdjęcia zatrzymane przyciskiem „Pomiń plik” nie są już zapisywane. Zaktualizuj aplikację do najnowszej wersji.",
-        "fi": "Versio 0.1.5 on Google Playssa. Päivityksen jälkeen kaikki ominaisuudet ovat maksuttomia 28.2.2027 asti (0.1.4 ja vanhemmat vain 31.1.2027 asti). Myös vastaanotto Wi‑Fin kautta on parempi: puhelimessa jo olevat kuvat ohitetaan nopeasti, uudet eivät jää jonoon, eikä ”Ohita tiedosto” -painikkeella pysäytettyjä kuvia enää tallenneta. Päivitä uusimpaan versioon.",
-        "pt-BR": "A versão 0.1.5 já está no Google Play. Com a atualização, todos os recursos continuam gratuitos até 28/02/2027 (0.1.4 e anteriores: só até 31/01/2027). O recebimento por Wi‑Fi também melhorou: as fotos que já estão no celular passam rápido, as novas não ficam na fila, e as que você interrompe com \"Pular arquivo\" não são mais salvas. Atualize para a versão mais recente.",
-        "in": "Versi 0.1.5 sudah ada di Google Play. Setelah diperbarui, semua fitur tetap gratis sampai 28/02/2027 (0.1.4 dan sebelumnya hanya sampai 31/01/2027). Penerimaan lewat Wi‑Fi juga lebih baik: foto yang sudah ada di ponsel dilewati dengan cepat, foto baru tidak perlu antre, dan foto yang Anda hentikan dengan \"Lewati file\" tidak lagi disimpan. Silakan perbarui ke versi terbaru.",
-        "pt": "A versão 0.1.5 já está no Google Play. Com a atualização, todos os recursos continuam gratuitos até 28/02/2027 (0.1.4 e anteriores: só até 31/01/2027). O recebimento por Wi‑Fi também melhorou: as fotos que já estão no celular passam rápido, as novas não ficam na fila, e as que você interrompe com \"Pular arquivo\" não são mais salvas. Atualize para a versão mais recente."
-      },
-      "apps": [
         "store"
       ],
-      "maxVersion": 40006,
-      "link": "https://play.google.com/store/apps/details?id=com.arfamigo.aerocam"
-    },
-    {
-      "id": "2026-12-22-store-whats-new-0.1.5",
-      "date": "2026-12-22",
-      "title": {
-        "zh-TW": "AeroCam 0.1.5 更新內容",
-        "zh-CN": "AeroCam 0.1.5 更新内容",
-        "ja": "AeroCam 0.1.5 の更新内容",
-        "en": "What's new in AeroCam 0.1.5",
-        "ko": "AeroCam 0.1.5 업데이트 내용",
-        "de": "Neu in AeroCam 0.1.5",
-        "fr": "Nouveautés d'AeroCam 0.1.5",
-        "es": "Novedades de AeroCam 0.1.5",
-        "vi": "Có gì mới trong AeroCam 0.1.5",
-        "th": "มีอะไรใหม่ใน AeroCam 0.1.5",
-        "id": "Yang baru di AeroCam 0.1.5",
-        "it": "Novità di AeroCam 0.1.5",
-        "pl": "Co nowego w AeroCam 0.1.5",
-        "fi": "Uutta AeroCam 0.1.5:ssä",
-        "pt-BR": "Novidades do AeroCam 0.1.5",
-        "in": "Yang baru di AeroCam 0.1.5",
-        "pt": "Novidades do AeroCam 0.1.5"
-      },
-      "body": {
-        "zh-TW": "感謝更新！這一版的改變：\n・全功能免費開放延長到 2027/02/28（台灣時間）。\n・Wi‑Fi 接收更快輪到新照片：手機已經有的、你略過的照片，不用再等整張讀完。\n・按「略過此檔」的照片，相機重新連線後也不會再存進手機。\n・開著相機相簿時拍的照片，離開相簿後會自動補收。\n・手機開著熱點時接上 USB，不用再拔插才能連上。\n・下載中斷後續傳，會先確認是同一個檔案；換過記憶卡也不會接錯。\n・從相機刪除照片前，會多核對一次是不是同一張。\n・找不到相機時，會提示相機可能還連著另一支手機。\n・介面翻譯補齊，回報 USB 相機時不會帶出姓名、完整序號或密碼。",
-        "zh-CN": "感谢更新！这一版的变化：\n・全功能免费开放延长到 2027/02/28（台湾时间）。\n・Wi‑Fi 接收更快轮到新照片：手机里已有的、你跳过的照片，不用再等整张读完。\n・点“跳过此文件”的照片，相机重新连接后也不会再存进手机。\n・打开相机相册时拍的照片，离开相册后会自动补收。\n・手机开着热点时接上 USB，不用再拔插才能连上。\n・下载中断后续传，会先确认是同一个文件；换过存储卡也不会接错。\n・从相机删除照片前，会多核对一次是不是同一张。\n・找不到相机时，会提示相机可能还连着另一部手机。\n・界面翻译已补齐，反馈 USB 相机时不会带出姓名、完整序列号或密码。",
-        "ja": "アップデートありがとうございます。このバージョンの変更点：\n・全機能の無料開放を 2027/02/28（台湾時間）まで延長しました。\n・Wi‑Fi 受信で新しい写真がすぐ届きます。スマートフォンにある写真やスキップした写真を、最後まで読み込むのを待つ必要がなくなりました。\n・「このファイルをスキップ」を押した写真は、カメラが再接続しても保存されません。\n・カメラのアルバムを開いている間に撮った写真は、アルバムを閉じたあと自動で受信します。\n・テザリング中に USB をつないでも、抜き差しせずに接続できます。\n・中断したダウンロードの再開時に、同じファイルかを先に確認します。カードを交換しても別のファイルとつながりません。\n・カメラから写真を削除する前に、同じ写真かをもう一度確認します。\n・カメラが見つからないとき、別のスマートフォンに接続中の可能性があることを表示します。\n・画面の翻訳を補い、USB カメラの報告に名前、完全なシリアル番号、パスワードが含まれないようにしました。",
-        "en": "Thanks for updating! Changes in this version:\n• All features stay free until 2027/02/28 (Taiwan time).\n• New photos arrive sooner over Wi‑Fi: the app no longer reads photos you already have, or skipped, all the way through.\n• Photos you stop with \"Skip file\" are not saved, even after the camera reconnects.\n• Photos taken while the camera album is open are received automatically after you leave it.\n• Plugging in USB while the phone's hotspot is on now connects without unplugging and trying again.\n• When an interrupted download resumes, the app first checks it is the same file, even if you changed the card.\n• Before deleting a photo from the camera, the app checks once more that it is the right one.\n• If the camera can't be found, the app now mentions that it may still be connected to another phone.\n• Translations are complete, and USB camera reports leave out names, full serial numbers and passwords.",
-        "ko": "업데이트해 주셔서 감사합니다! 이번 버전의 변경 사항:\n• 모든 기능의 무료 개방을 2027/02/28(대만 시간)까지 연장했습니다.\n• Wi‑Fi로 새 사진이 더 빨리 도착합니다. 이미 있거나 건너뛴 사진을 끝까지 읽을 때까지 기다리지 않습니다.\n• \"파일 건너뛰기\"를 누른 사진은 카메라가 다시 연결되어도 저장되지 않습니다.\n• 카메라 앨범을 열어 둔 동안 찍은 사진은 앨범을 나가면 자동으로 받습니다.\n• 휴대폰 핫스팟이 켜진 상태에서 USB를 연결해도 다시 뽑았다 꽂을 필요가 없습니다.\n• 중단된 다운로드를 이어받을 때 같은 파일인지 먼저 확인합니다. 카드를 바꿔도 섞이지 않습니다.\n• 카메라에서 사진을 삭제하기 전에 같은 사진인지 한 번 더 확인합니다.\n• 카메라를 찾지 못하면 다른 휴대폰에 연결되어 있을 수 있다고 알려 줍니다.\n• 화면 번역을 보완했고, USB 카메라 보고에 이름, 전체 일련번호, 비밀번호가 포함되지 않습니다.",
-        "de": "Danke fürs Aktualisieren! Das ist neu:\n• Alle Funktionen bleiben bis 28.02.2027 (Taiwan-Zeit) kostenlos.\n• Neue Fotos kommen über WLAN schneller an: Bereits vorhandene oder übersprungene Fotos werden nicht mehr komplett gelesen.\n• Mit „Überspringen“ abgebrochene Fotos werden auch nach erneutem Verbinden der Kamera nicht gespeichert.\n• Fotos, die du bei geöffnetem Kamera-Album machst, werden nach dem Verlassen automatisch empfangen.\n• USB bei eingeschaltetem Hotspot anschließen klappt jetzt ohne erneutes Ein- und Ausstecken.\n• Beim Fortsetzen eines Downloads wird zuerst geprüft, ob es dieselbe Datei ist, auch nach einem Kartenwechsel.\n• Vor dem Löschen auf der Kamera wird noch einmal geprüft, ob es das richtige Foto ist.\n• Wird die Kamera nicht gefunden, weist die App darauf hin, dass sie noch mit einem anderen Handy verbunden sein könnte.\n• Die Übersetzungen sind vollständig, und Berichte zu USB-Kameras enthalten keine Namen, vollständigen Seriennummern oder Passwörter.",
-        "fr": "Merci pour la mise à jour ! Les changements :\n• Toutes les fonctions restent gratuites jusqu'au 28/02/2027 (heure de Taïwan).\n• Les nouvelles photos arrivent plus vite en Wi‑Fi : l'application ne lit plus en entier celles que vous avez déjà ou que vous avez ignorées.\n• Les photos arrêtées avec « Ignorer ce fichier » ne sont pas enregistrées, même après une reconnexion de l'appareil.\n• Les photos prises pendant que l'album de l'appareil est ouvert sont reçues automatiquement quand vous le quittez.\n• Brancher l'USB avec le point d'accès activé fonctionne sans débrancher puis rebrancher.\n• À la reprise d'un téléchargement, l'application vérifie d'abord qu'il s'agit du même fichier, même si la carte a changé.\n• Avant de supprimer une photo de l'appareil, l'application vérifie une fois de plus que c'est la bonne.\n• Si l'appareil est introuvable, l'application signale qu'il est peut-être encore connecté à un autre téléphone.\n• Les traductions sont complètes, et les rapports sur les appareils USB ne contiennent ni nom, ni numéro de série complet, ni mot de passe.",
-        "es": "¡Gracias por actualizar! Cambios de esta versión:\n• Todas las funciones siguen siendo gratuitas hasta el 28/02/2027 (hora de Taiwán).\n• Las fotos nuevas llegan antes por Wi‑Fi: la app ya no lee enteras las que ya tienes o has omitido.\n• Las fotos detenidas con «Omitir archivo» no se guardan, ni siquiera cuando la cámara vuelve a conectarse.\n• Las fotos hechas con el álbum de la cámara abierto se reciben automáticamente al salir de él.\n• Conectar el USB con el punto de acceso activado funciona sin tener que desconectar y volver a conectar.\n• Al reanudar una descarga, la app comprueba primero que sea el mismo archivo, aunque hayas cambiado la tarjeta.\n• Antes de borrar una foto de la cámara, la app comprueba una vez más que sea la correcta.\n• Si no se encuentra la cámara, la app avisa de que puede seguir conectada a otro teléfono.\n• Las traducciones están completas y los informes de cámaras USB no incluyen nombres, números de serie completos ni contraseñas.",
-        "vi": "Cảm ơn bạn đã cập nhật! Thay đổi trong phiên bản này:\n• Mọi tính năng miễn phí đến 28/02/2027 (giờ Đài Loan).\n• Ảnh mới đến nhanh hơn qua Wi‑Fi: ứng dụng không còn đọc hết những ảnh bạn đã có hoặc đã bỏ qua.\n• Ảnh dừng bằng \"Bỏ qua tệp\" không được lưu, kể cả khi máy ảnh kết nối lại.\n• Ảnh chụp khi đang mở album máy ảnh sẽ tự động được nhận sau khi bạn rời album.\n• Cắm USB khi điện thoại đang bật điểm phát sóng sẽ kết nối được mà không cần rút ra cắm lại.\n• Khi tải tiếp sau gián đoạn, ứng dụng kiểm tra trước xem có đúng tệp đó không, kể cả khi bạn đã đổi thẻ.\n• Trước khi xóa ảnh trên máy ảnh, ứng dụng kiểm tra thêm một lần xem có đúng ảnh không.\n• Nếu không tìm thấy máy ảnh, ứng dụng cho biết máy có thể vẫn đang kết nối với điện thoại khác.\n• Bản dịch đã đầy đủ, và báo cáo máy ảnh USB không chứa tên, số sê-ri đầy đủ hay mật khẩu.",
-        "th": "ขอบคุณที่อัปเดต! สิ่งที่เปลี่ยนในเวอร์ชันนี้:\n• ทุกฟีเจอร์ใช้ฟรีถึง 28/02/2027 (เวลาไต้หวัน)\n• รูปใหม่มาถึงเร็วขึ้นผ่าน Wi‑Fi: แอปไม่ต้องอ่านรูปที่มีอยู่แล้วหรือที่ข้ามไปจนจบไฟล์\n• รูปที่กด \"ข้ามไฟล์นี้\" จะไม่ถูกบันทึก แม้กล้องจะเชื่อมต่อใหม่\n• รูปที่ถ่ายขณะเปิดอัลบั้มของกล้อง จะถูกรับโดยอัตโนมัติหลังออกจากอัลบั้ม\n• เสียบ USB ขณะเปิดฮอตสปอตอยู่ เชื่อมต่อได้โดยไม่ต้องถอดแล้วเสียบใหม่\n• เมื่อดาวน์โหลดต่อหลังหยุดกลางคัน แอปจะตรวจก่อนว่าเป็นไฟล์เดียวกัน แม้เปลี่ยนการ์ดแล้ว\n• ก่อนลบรูปจากกล้อง แอปจะตรวจอีกครั้งว่าเป็นรูปที่ถูกต้อง\n• หากหากล้องไม่พบ แอปจะแจ้งว่ากล้องอาจยังเชื่อมต่อกับโทรศัพท์เครื่องอื่นอยู่\n• คำแปลครบถ้วนแล้ว และรายงานกล้อง USB จะไม่มีชื่อ หมายเลขเครื่องเต็ม หรือรหัสผ่าน",
-        "id": "Terima kasih sudah memperbarui! Perubahan di versi ini:\n• Semua fitur tetap gratis sampai 28/02/2027 (waktu Taiwan).\n• Foto baru lebih cepat tiba lewat Wi‑Fi: aplikasi tidak lagi membaca sampai habis foto yang sudah Anda miliki atau lewati.\n• Foto yang dihentikan dengan \"Lewati file\" tidak disimpan, bahkan setelah kamera tersambung lagi.\n• Foto yang diambil saat album kamera terbuka akan diterima otomatis setelah Anda keluar dari album.\n• Mencolokkan USB saat hotspot ponsel aktif kini langsung tersambung tanpa perlu cabut-pasang.\n• Saat melanjutkan unduhan yang terputus, aplikasi memeriksa dulu bahwa filenya sama, meski kartu sudah diganti.\n• Sebelum menghapus foto dari kamera, aplikasi memeriksa sekali lagi bahwa fotonya benar.\n• Jika kamera tidak ditemukan, aplikasi memberi tahu bahwa kamera mungkin masih terhubung ke ponsel lain.\n• Terjemahan sudah lengkap, dan laporan kamera USB tidak memuat nama, nomor seri lengkap, atau kata sandi.",
-        "it": "Grazie per aver aggiornato! Le novità di questa versione:\n• Tutte le funzioni restano gratuite fino al 28/02/2027 (ora di Taiwan).\n• Le nuove foto arrivano prima via Wi‑Fi: l'app non legge più per intero quelle che hai già o che hai saltato.\n• Le foto interrotte con \"Salta file\" non vengono salvate, nemmeno quando la fotocamera si ricollega.\n• Le foto scattate con l'album della fotocamera aperto vengono ricevute automaticamente quando lo chiudi.\n• Collegare l'USB con l'hotspot attivo ora funziona senza scollegare e ricollegare.\n• Quando riprende un download interrotto, l'app controlla prima che il file sia lo stesso, anche se hai cambiato scheda.\n• Prima di eliminare una foto dalla fotocamera, l'app controlla ancora una volta che sia quella giusta.\n• Se la fotocamera non viene trovata, l'app avvisa che potrebbe essere ancora collegata a un altro telefono.\n• Le traduzioni sono complete e le segnalazioni sulle fotocamere USB non contengono nomi, numeri di serie completi o password.",
-        "pl": "Dziękujemy za aktualizację! Zmiany w tej wersji:\n• Wszystkie funkcje pozostają bezpłatne do 28.02.2027 (czasu tajwańskiego).\n• Nowe zdjęcia szybciej docierają przez Wi‑Fi: aplikacja nie odczytuje już w całości zdjęć, które masz lub które zostały pominięte.\n• Zdjęcia zatrzymane przyciskiem „Pomiń plik” nie są zapisywane, nawet po ponownym połączeniu aparatu.\n• Zdjęcia zrobione przy otwartym albumie aparatu są odbierane automatycznie po wyjściu z albumu.\n• Podłączenie USB przy włączonym hotspocie działa bez odłączania i ponownego podłączania.\n• Przy wznawianiu pobierania aplikacja najpierw sprawdza, czy to ten sam plik, nawet po zmianie karty.\n• Przed usunięciem zdjęcia z aparatu aplikacja jeszcze raz sprawdza, czy to właściwe zdjęcie.\n• Gdy nie można znaleźć aparatu, aplikacja informuje, że może on być nadal połączony z innym telefonem.\n• Tłumaczenia są kompletne, a zgłoszenia dotyczące aparatów USB nie zawierają nazwisk, pełnych numerów seryjnych ani haseł.",
-        "fi": "Kiitos päivityksestä! Tämän version muutokset:\n• Kaikki ominaisuudet ovat maksuttomia 28.2.2027 asti (Taiwanin aikaa).\n• Uudet kuvat saapuvat nopeammin Wi‑Fin kautta: sovellus ei enää lue kokonaan kuvia, jotka sinulla jo on tai jotka ohitit.\n• ”Ohita tiedosto” -painikkeella pysäytettyjä kuvia ei tallenneta, vaikka kamera yhdistyisi uudelleen.\n• Kameran albumin ollessa auki otetut kuvat vastaanotetaan automaattisesti, kun poistut albumista.\n• USB:n kytkeminen puhelimen yhteyspisteen ollessa päällä toimii nyt ilman uudelleen kytkemistä.\n• Kun keskeytynyt lataus jatkuu, sovellus tarkistaa ensin, että tiedosto on sama, vaikka kortti olisi vaihdettu.\n• Ennen kuvan poistamista kamerasta sovellus tarkistaa vielä kerran, että kuva on oikea.\n• Jos kameraa ei löydy, sovellus kertoo, että se voi olla yhä yhteydessä toiseen puhelimeen.\n• Käännökset ovat valmiit, eivätkä USB-kameroiden raportit sisällä nimiä, täydellisiä sarjanumeroita tai salasanoja.",
-        "pt-BR": "Obrigado por atualizar! Mudanças desta versão:\n• Todos os recursos continuam gratuitos até 28/02/2027 (horário de Taiwan).\n• As fotos novas chegam mais rápido por Wi‑Fi: o app não lê mais por inteiro as que você já tem ou pulou.\n• As fotos interrompidas com \"Pular arquivo\" não são salvas, mesmo quando a câmera se reconecta.\n• As fotos tiradas com o álbum da câmera aberto são recebidas automaticamente quando você sai dele.\n• Conectar o USB com o ponto de acesso ligado agora funciona sem desconectar e conectar de novo.\n• Ao retomar um download interrompido, o app verifica primeiro se é o mesmo arquivo, mesmo que o cartão tenha sido trocado.\n• Antes de excluir uma foto da câmera, o app verifica mais uma vez se é a foto certa.\n• Se a câmera não for encontrada, o app avisa que ela pode ainda estar conectada a outro celular.\n• As traduções estão completas, e os relatórios de câmeras USB não incluem nomes, números de série completos nem senhas.",
-        "in": "Terima kasih sudah memperbarui! Perubahan di versi ini:\n• Semua fitur tetap gratis sampai 28/02/2027 (waktu Taiwan).\n• Foto baru lebih cepat tiba lewat Wi‑Fi: aplikasi tidak lagi membaca sampai habis foto yang sudah Anda miliki atau lewati.\n• Foto yang dihentikan dengan \"Lewati file\" tidak disimpan, bahkan setelah kamera tersambung lagi.\n• Foto yang diambil saat album kamera terbuka akan diterima otomatis setelah Anda keluar dari album.\n• Mencolokkan USB saat hotspot ponsel aktif kini langsung tersambung tanpa perlu cabut-pasang.\n• Saat melanjutkan unduhan yang terputus, aplikasi memeriksa dulu bahwa filenya sama, meski kartu sudah diganti.\n• Sebelum menghapus foto dari kamera, aplikasi memeriksa sekali lagi bahwa fotonya benar.\n• Jika kamera tidak ditemukan, aplikasi memberi tahu bahwa kamera mungkin masih terhubung ke ponsel lain.\n• Terjemahan sudah lengkap, dan laporan kamera USB tidak memuat nama, nomor seri lengkap, atau kata sandi.",
-        "pt": "Obrigado por atualizar! Mudanças desta versão:\n• Todos os recursos continuam gratuitos até 28/02/2027 (horário de Taiwan).\n• As fotos novas chegam mais rápido por Wi‑Fi: o app não lê mais por inteiro as que você já tem ou pulou.\n• As fotos interrompidas com \"Pular arquivo\" não são salvas, mesmo quando a câmera se reconecta.\n• As fotos tiradas com o álbum da câmera aberto são recebidas automaticamente quando você sai dele.\n• Conectar o USB com o ponto de acesso ligado agora funciona sem desconectar e conectar de novo.\n• Ao retomar um download interrompido, o app verifica primeiro se é o mesmo arquivo, mesmo que o cartão tenha sido trocado.\n• Antes de excluir uma foto da câmera, o app verifica mais uma vez se é a foto certa.\n• Se a câmera não for encontrada, o app avisa que ela pode ainda estar conectada a outro celular.\n• As traduções estão completas, e os relatórios de câmeras USB não incluem nomes, números de série completos nem senhas."
-      },
-      "apps": [
-        "store"
-      ],
-      "minVersion": 40007,
-      "maxVersion": 40007
+      "minVersion": 40009,
+      "maxVersion": 40009
     }
   ]
 }
