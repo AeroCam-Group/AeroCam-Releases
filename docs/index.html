@@ -149,12 +149,14 @@ footer{border-top:1px solid #2C2C2A;color:#8C8B85;font-size:14px;padding:40px va
 '</div></section>' +
 
 '<section id="cameras" class="sec alt"><div class="wrap"><h2>' + esc(t.cTitle) + '</h2><p class="lead" style="margin:16px 0 40px;max-width:62ch">' + esc(t.cSub) + '</p>' +
-  '<div class="tested"><p class="kicker" style="margin-bottom:6px">' + esc(t.cTested) + '</p><p style="font-size:22px;font-weight:600">Zf · D750</p></div>' +
+  '<div class="tested"><p class="kicker" style="margin-bottom:6px">' + esc(t.cTested) + '</p><p style="font-size:22px;font-weight:600">Zf · D750</p><p class="small" style="margin-top:8px">' + esc(t.usbTested) + ': FUJIFILM X‑T50 · Sony α6400</p></div>' +
   '<p style="color:var(--dim);font-weight:600;font-size:15px;letter-spacing:.04em;margin-bottom:16px">' + esc(t.cUntested) + '</p>' +
   '<div class="grid" style="gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))">' +
   map([[0, MODELS.newer], [1, MODELS.earlier], [2, MODELS.bt + t.btNote], [3, MODELS.wifi]], function (g) {
     return '<div class="cams"><h3>' + esc(t.g[g[0]][0]) + '</h3><p class="small" style="font-size:14px;margin-bottom:16px">' + esc(t.g[g[0]][1]) + '</p><p style="line-height:1.8;font-size:16px">' + esc(g[1]) + '</p></div>';
-  }) + '</div><p class="small" style="margin-top:28px">' + esc(t.cUsb) + '</p></div></section>' +
+  }) + '</div><p class="small" style="margin-top:28px">' + esc(t.cUsb) + '</p>' +
+  '<div id="usb" class="card" style="background:var(--bg);margin-top:36px"><div class="grid" style="gap:24px 48px"><div><h3 style="font-size:22px">' + esc(t.usbTitle) + '</h3><p class="lead" style="margin-top:12px;font-size:16px">' + esc(t.usbText) + '</p></div>' +
+  '<div><h3 style="font-size:18px;margin-bottom:12px">' + esc(t.usbHelp) + '</h3><ol>' + map(t.usbSteps, function (s) { return '<li>' + esc(s) + '</li>'; }) + '</ol></div></div></div></div></section>' +
 
 '<section id="more" class="sec wrap"><h2 style="font-size:clamp(26px,4.5vw,34px)">' + esc(t.mTitle) + '</h2><p class="lead" style="margin:12px 0 36px;max-width:60ch">' + esc(t.mSub) + '</p>' +
   '<div class="grid" style="gap:24px 48px">' + map(t.m, function (g) { return '<div class="more"><h3>' + esc(g[0]) + '</h3><ul>' + map(g[1], function (i) { return '<li>' + esc(i) + '</li>'; }) + '</ul></div>'; }) + '</div></section>' +
