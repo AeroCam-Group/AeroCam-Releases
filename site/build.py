@@ -122,7 +122,7 @@ for l in NAMES:
     page(l, 'guides/', t['guidesTitle'], t['guideDesc'], 'guides', crumb(l, 'guides/', (t['guides'], '')) + head(t['guidesTitle'], t['guidesLead']) + '<div class="finder slim" id="finder"></div>' +
          ''.join(f'<section class="sec"><h2>{n}</h2><div class="cards">' + ''.join(card(l, g, up, str(i + 1) if k == 0 else '') for i, g in enumerate(gs)) + '</div></section>' for k, (n, gs) in enumerate(GROUPS[l])), FIND)
     ti, lead, fs = FEATURES[l]
-    body = crumb(l, 'features/', (t['features'], '')) + head(ti, lead) + '<div class="jump" style="margin-bottom:36px">' + ''.join(f'<a class="chip" href="#{f[0]}">{f[1]}</a>' for f in fs) + '</div>'
+    body = crumb(l, 'features/', (t['features'], '')) + head(ti, lead) + '<div class="jump tabs">' + ''.join(f'<a class="chip" href="#{f[0]}">{f[1]}</a>' for f in fs) + '</div>'
     for i, n, d, pts, img, gs in fs:
         pic = f'<img class="phone" src="{up}img/{img}" alt="{n}" width="720" height="1606" loading="lazy">' if img else ''
         body += f'<section class="feat{"" if img else " one"}" id="{i}"><div><h2>{n}</h2><p class="muted">{d}</p><ul class="list">' + ''.join(f'<li>{x}</li>' for x in pts) + '</ul><p class="more">' + ''.join(f'<a href="{up}{l}/guides/{g}/">{html.escape(title_of(l, g)[0])}</a>' for g in gs) + f'</p></div>{pic}</section>'
