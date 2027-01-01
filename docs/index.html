@@ -9,10 +9,11 @@
 <meta property="og:description" content="Free Android app for Nikon Z cameras and older DSLRs. Auto-transfer, remote shooting, shooting with no memory card.">
 <meta property="og:image" content="img/hero.jpg">
 <meta name="theme-color" content="#111110">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111110'/%3E%3Ccircle cx='16' cy='17' r='7' fill='none' stroke='%23F2B705' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="site.css">
 <style>
 :root{--bg:#111110;--panel:#1A1A18;--line:#33332F;--line2:#3A3A36;--text:#F0EFEC;--muted:#C9C8C2;--dim:#9C9B95;--accent:#F2B705;--note-bg:#2A2410;--note:#F5D77A;--pad:clamp(20px,5vw,32px);--sec:clamp(56px,8vw,96px)}
 *{box-sizing:border-box}
@@ -68,12 +69,19 @@ label.f{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--mu
 .pill{min-height:44px;min-width:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line2);background:var(--panel);color:var(--muted);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
 .pill[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#111110}
 footer{border-top:1px solid #2C2C2A;color:#8C8B85;font-size:14px;padding:40px var(--pad) 56px;max-width:1200px;margin:0 auto}
+.sec.wrap{padding-left:var(--pad);padding-right:var(--pad)}
+.hero{position:relative;padding-bottom:36px}.hero .phone{position:absolute;right:-6px;bottom:0;width:34%;max-width:190px;box-shadow:0 18px 50px rgba(0,0,0,.55)}
+.news{display:grid;gap:20px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}.news h3{font-size:18px;color:var(--accent);margin-bottom:10px;font-family:Inter,sans-serif}
+.qr{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-top:24px}.qr img{width:150px;height:150px;border-radius:12px}.qr p{flex:1 1 170px}
+.more-link{margin-top:28px}.teaser{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
 </style>
 </head>
 <body>
 <div id="app"></div>
 <noscript><p style="padding:24px">AeroCam: free Android app for Nikon cameras. Get it on Google Play: <a href="https://play.google.com/store/apps/details?id=com.arfamigo.aerocam">https://play.google.com/store/apps/details?id=com.arfamigo.aerocam</a></p></noscript>
 <script src="i18n.js"></script>
+<script src="home-extra.js"></script>
+<script src="finder.js"></script>
 <script>
 (function () {
   var T = window.AEROCAM_T;
@@ -86,6 +94,9 @@ footer{border-top:1px solid #2C2C2A;color:#8C8B85;font-size:14px;padding:40px va
     bt: 'D850 · D500 · D7500 · D5600',
     wifi: 'Df · D7200 · D7100 · D5500 · D5300 · D3300'
   };
+  // The pages besides this one (features, cameras, guides, comparison) exist in these languages so far.
+  var X = window.AEROCAM_X;
+  var SCAN = { en: 'Scan with your phone to open Google Play.', 'zh-TW': '用手機掃描，直接到 Google Play 下載。', 'zh-CN': '用手机扫描，直接到 Google Play 下载。', ja: 'スマホで読み取ると Google Play が開きます。', ko: '휴대폰으로 스캔하면 Google Play가 열립니다.', de: 'Mit dem Handy scannen, um Google Play zu öffnen.', fr: 'Scannez avec votre téléphone pour ouvrir Google Play.', es: 'Escanea con el móvil para abrir Google Play.', vi: 'Quét bằng điện thoại để mở Google Play.', th: 'สแกนด้วยมือถือเพื่อเปิด Google Play', id: 'Pindai dengan ponsel untuk membuka Google Play.' };
   var LANGS = [['en', 'English'], ['zh-TW', '繁體中文'], ['zh-CN', '简体中文'], ['ja', '日本語'], ['ko', '한국어'], ['de', 'Deutsch'], ['fr', 'Français'], ['es', 'Español'], ['vi', 'Tiếng Việt'], ['th', 'ไทย'], ['id', 'Bahasa Indonesia']];
 
   function pickLang() {
@@ -115,13 +126,13 @@ footer{border-top:1px solid #2C2C2A;color:#8C8B85;font-size:14px;padding:40px va
   }
 
   function render() {
-    var t = tr(), bug = st.kind === 0, m = mail(t);
+    var t = tr(), bug = st.kind === 0, m = mail(t), x = X[st.lang], news = X.news[st.lang] || X.news.en, dir = st.lang + '/';
     document.documentElement.lang = st.lang;
     var html =
 '<div class="wrap"><header>' +
-  '<a class="logo" href="#top">Aero<span style="color:var(--accent)">Cam</span></a>' +
+  '<a class="logo" href="#top"><img src="img/logo.png" alt="" width="44" height="44"><b>Aero<span>Cam</span></b></a>' +
   '<nav aria-label="Main">' +
-    '<a href="#features">' + esc(t.navFeatures) + '</a><a href="#cameras">' + esc(t.navCameras) + '</a><a href="#faq">FAQ</a>' +
+    (x ? map(x.nav, function (n) { return '<a href="' + dir + n[1] + '">' + esc(n[0]) + '</a>'; }) : '<a href="#features">' + esc(t.navFeatures) + '</a><a href="#cameras">' + esc(t.navCameras) + '</a>') + '<a href="#faq">FAQ</a>' +
     '<a href="#contact">' + esc(t.navContact) + '</a><a class="dl" href="#download">' + esc(t.navDownload) + '</a>' +
     '<label class="lang"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>' +
     '<span class="sr">Language</span><select id="lang">' + map(LANGS, function (l) { return '<option value="' + l[0] + '"' + (l[0] === st.lang ? ' selected' : '') + '>' + l[1] + '</option>'; }) + '</select></label>' +
@@ -131,9 +142,17 @@ footer{border-top:1px solid #2C2C2A;color:#8C8B85;font-size:14px;padding:40px va
   '<div class="col"><p class="kicker">' + esc(t.kicker) + '</p><h1>' + esc(t.heroTitle) + '</h1>' +
   '<p class="lead" style="margin-top:24px;font-size:clamp(17px,2.2vw,20px);max-width:36ch">' + esc(t.heroSub) + '</p>' +
   '<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:32px"><a class="btn" href="' + PLAY + '">' + esc(t.ctaDownload) + '</a><a class="btn2" href="#features">' + esc(t.ctaMore) + '</a></div></div>' +
-  '<figure class="col" style="flex-basis:360px;margin:0"><img src="img/hero.jpg" alt="' + esc(t.heroAlt) + '" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px">' +
+  '<figure class="col" style="flex-basis:360px;margin:0"><div class="hero"><img src="img/hero.jpg" alt="' + esc(t.heroAlt) + '" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px"><img class="phone" src="img/roll.jpg" alt="' + esc(x ? x.t.shot : 'AeroCam') + '" width="720" height="1606"></div>' +
   '<figcaption class="small" style="margin-top:12px;font-size:14px">' + esc(t.heroCap) + '</figcaption></figure>' +
 '</div></section>' +
+
+'<section id="news" class="sec alt" style="padding:clamp(40px,6vw,64px) 0"><div class="wrap"><h2 style="font-size:clamp(24px,4vw,32px);margin-bottom:28px">' + esc(news.title) + '</h2><div class="news">' +
+  map(news.groups, function (g) { return '<div><h3>' + esc(g[0]) + '</h3><ul>' + map(g[1], function (i) { return '<li>' + esc(i) + '</li>'; }) + '</ul></div>'; }) +
+  '</div><p class="small" style="margin-top:24px">' + esc(news.note) + '</p></div></section>' +
+
+(x ? '<section id="guides" class="sec wrap"><h2>' + esc(x.t.guides) + '</h2><p class="lead" style="margin:16px 0 32px">' + esc(x.t.guidesSub) + '</p><div class="cards">' +
+  map(x.guides, function (g) { return '<a class="gcard" href="' + dir + 'guides/' + g[0] + '/"><b>' + esc(g[1]) + '</b><span>' + esc(g[2]) + '</span></a>'; }) +
+  '</div><p class="more-link"><a class="btn2" href="' + dir + 'guides/">' + esc(x.t.allGuides) + '</a></p></section>' : '') +
 
 '<section id="nocard" class="sec alt"><div class="wrap row" style="align-items:center">' +
   '<div class="col"><p class="kicker">' + esc(t.ncKicker) + '</p><h2>' + esc(t.ncTitle) + '</h2>' +
@@ -146,24 +165,27 @@ footer{border-top:1px solid #2C2C2A;color:#8C8B85;font-size:14px;padding:40px va
 
 '<section id="features" class="sec wrap"><h2>' + esc(t.fTitle) + '</h2><p class="lead" style="margin:16px 0 48px;max-width:60ch">' + esc(t.fSub) + '</p><div class="grid">' +
   map(t.f, function (f) { return '<article class="card"><h3>' + esc(f[0]) + '</h3><p class="lead" style="font-size:16px">' + esc(f[1]) + '</p><img class="phone" src="' + IMG[f[2]] + '" alt="' + esc(f[0]) + '" loading="lazy"></article>'; }) +
-'</div></section>' +
+'</div>' + (x ? '<p class="more-link"><a class="btn2" href="' + dir + 'features/">' + esc(x.t.allFeatures) + '</a></p>' : '') + '</section>' +
 
 '<section id="cameras" class="sec alt"><div class="wrap"><h2>' + esc(t.cTitle) + '</h2><p class="lead" style="margin:16px 0 40px;max-width:62ch">' + esc(t.cSub) + '</p>' +
+  (x ? '<div class="finder" id="finder" style="background:var(--bg)"></div><p class="more-link"><a class="btn2" href="' + dir + 'cameras/">' + esc(x.t.allCams) + '</a></p>' :
   '<div class="tested"><p class="kicker" style="margin-bottom:6px">' + esc(t.cTested) + '</p><p style="font-size:22px;font-weight:600">Zf · D750</p><p class="small" style="margin-top:8px">' + esc(t.usbTested) + ': FUJIFILM X‑T50 · Sony α6400</p></div>' +
   '<p style="color:var(--dim);font-weight:600;font-size:15px;letter-spacing:.04em;margin-bottom:16px">' + esc(t.cUntested) + '</p>' +
   '<div class="grid" style="gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))">' +
   map([[0, MODELS.newer], [1, MODELS.earlier], [2, MODELS.bt + t.btNote], [3, MODELS.wifi]], function (g) {
     return '<div class="cams"><h3>' + esc(t.g[g[0]][0]) + '</h3><p class="small" style="font-size:14px;margin-bottom:16px">' + esc(t.g[g[0]][1]) + '</p><p style="line-height:1.8;font-size:16px">' + esc(g[1]) + '</p></div>';
-  }) + '</div><p class="small" style="margin-top:28px">' + esc(t.cUsb) + '</p>' +
+  }) + '</div>') + '<p class="small" style="margin-top:28px">' + esc(t.cUsb) + '</p>' +
   '<div id="usb" class="card" style="background:var(--bg);margin-top:36px"><div class="grid" style="gap:24px 48px"><div><h3 style="font-size:22px">' + esc(t.usbTitle) + '</h3><p class="lead" style="margin-top:12px;font-size:16px">' + esc(t.usbText) + '</p></div>' +
   '<div><h3 style="font-size:18px;margin-bottom:12px">' + esc(t.usbHelp) + '</h3><ol>' + map(t.usbSteps, function (s) { return '<li>' + esc(s) + '</li>'; }) + '</ol></div></div></div></div></section>' +
+
+(x ? '<section id="compare" class="wrap" style="padding-top:var(--sec)"><div class="card teaser" style="flex-direction:row"><div><h2 style="font-size:clamp(23px,3.6vw,30px)">' + esc(x.t.compare) + '</h2><p class="lead" style="margin-top:8px">' + esc(x.t.compareSub) + '</p></div><a class="btn2" href="' + dir + 'snapbridge/">' + esc(x.t.compareBtn) + '</a></div></section>' : '') +
 
 '<section id="more" class="sec wrap"><h2 style="font-size:clamp(26px,4.5vw,34px)">' + esc(t.mTitle) + '</h2><p class="lead" style="margin:12px 0 36px;max-width:60ch">' + esc(t.mSub) + '</p>' +
   '<div class="grid" style="gap:24px 48px">' + map(t.m, function (g) { return '<div class="more"><h3>' + esc(g[0]) + '</h3><ul>' + map(g[1], function (i) { return '<li>' + esc(i) + '</li>'; }) + '</ul></div>'; }) + '</div></section>' +
 
 '<section id="download" class="sec alt"><div class="wrap row">' +
   '<div class="col"><h2>' + esc(t.dTitle) + '</h2><p class="lead" style="margin-top:16px">' + esc(t.dP1) + '</p><p class="note" style="margin-top:16px">' + esc(t.dFree) + '</p>' +
-  '<a class="btn" style="margin-top:24px" href="' + PLAY + '">' + esc(t.dBtn) + '</a><p class="small" style="margin-top:20px">' + esc(t.dP2) + '</p></div>' +
+  '<a class="btn" style="margin-top:24px" href="' + PLAY + '">' + esc(t.dBtn) + '</a><div class="qr"><img src="img/play-qr.svg" alt="QR code: Google Play"><p class="lead">' + esc(SCAN[st.lang] || SCAN.en) + '</p></div><p class="small" style="margin-top:20px">' + esc(t.dP2) + '</p></div>' +
   '<div class="col"><h3 style="font-size:20px;margin-bottom:12px">' + esc(t.dStepsTitle) + '</h3><ol>' + map(t.dSteps, function (s) { return '<li>' + esc(s) + '</li>'; }) + '</ol>' +
   '<h3 style="font-size:18px;margin:32px 0 8px">' + esc(t.langTitle) + '</h3><p class="lead" style="line-height:1.9;font-size:15px">' + map(LANGS, function (l, i) { return (i ? ' · ' : '') + l[1]; }) + '</p></div>' +
 '</div></section>' +
@@ -178,7 +200,7 @@ footer{border-top:1px solid #2C2C2A;color:#8C8B85;font-size:14px;padding:40px va
     map(t.kinds, function (k, i) { return '<button type="button" class="pill" data-kind="' + i + '" aria-pressed="' + (st.kind === i) + '">' + esc(k) + '</button>'; }) + '</div>' +
     '<label class="f">' + esc(bug ? t.kModel : t.kModelOpt) + '<input id="model" type="text" placeholder="Zf, D750, Z6III…" value="' + esc(st.model) + '"></label>' +
     (bug ? '<div class="grid" style="gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))">' +
-      '<label class="f">' + esc(t.kVersion) + '<input id="version" type="text" placeholder="0.1.6" value="' + esc(st.version) + '"></label>' +
+      '<label class="f">' + esc(t.kVersion) + '<input id="version" type="text" placeholder="0.1.7" value="' + esc(st.version) + '"></label>' +
       '<label class="f">' + esc(t.kPhone) + '<input id="phone" type="text" placeholder="Pixel 8, Android 15" value="' + esc(st.phone) + '"></label></div>' +
       '<label class="f">' + esc(t.kConn) + '<select id="conn">' + map(t.conns, function (c, i) { return '<option value="' + i + '"' + (i === st.conn ? ' selected' : '') + '>' + esc(c) + '</option>'; }) + '</select></label>' : '') +
     '<label class="f">' + esc(t.prompts[st.kind][0]) + '<textarea id="text" rows="5" placeholder="' + esc(t.prompts[st.kind][1]) + '">' + esc(st.text) + '</textarea></label>' +
@@ -193,6 +215,7 @@ footer{border-top:1px solid #2C2C2A;color:#8C8B85;font-size:14px;padding:40px va
 
 '<footer><p>' + esc(t.footer) + '</p></footer>';
     document.getElementById('app').innerHTML = html;
+    if (x) window.AeroCamFinder(document.getElementById('finder'), st.lang, '');
   }
 
   // Typing updates state and the mail link only, so the field keeps focus.
@@ -227,6 +250,10 @@ footer{border-top:1px solid #2C2C2A;color:#8C8B85;font-size:14px;padding:40px va
   app.addEventListener('submit', function (e) { e.preventDefault(); });
 
   render();
+  // The page is drawn by script, so a link to a section (?lang=en#contact) has to be followed here.
+  function follow() { var sec = location.hash.length > 1 && document.getElementById(location.hash.slice(1)); if (sec) sec.scrollIntoView({ behavior: 'instant' }); }
+  follow();
+  window.addEventListener('load', follow);
 })();
 </script>
 </body>
