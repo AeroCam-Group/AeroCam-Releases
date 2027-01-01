@@ -107,7 +107,12 @@ for l in NAMES:
                 f = ('guide_zh_' if l == 'zh-TW' else 'guide_') + f + '.webp'; w, h = size(os.path.join(DOCS, 'img/guide', f))
                 im += f'<a href="{up}img/guide/{f}"><img src="{up}img/guide/{f}" alt="" width="{w}" height="{h}" loading="lazy"></a>'
             li += f'<li><p>{html.escape(A[l][s[0]])}</p>' + (f'<div class="shots">{im}</div>' if im else '') + '</li>\n'
-        body = crumb(l, p, (t['guides'], 'guides/'), (html.escape(app(l, tab)), '')) + head(html.escape(ti), html.escape(de)) + f'<section class="sec read"><ol class="steps">{li}</ol></section><section class="sec read"><h2>{html.escape(A[l]["guide_checks_title"])}</h2><ul class="list">' + ''.join(f'<li>{html.escape(A[l][c])}</li>' for c in checks) + '</ul></section>' + related(l, slug, up)
+        nx = ''
+        if slug in AFTER[l]:
+            a, b, g = AFTER[l][slug]
+            nx = f'<section class="sec read stack"><h2>{a}</h2><p class="muted">{tx(l, b)}</p>' + (f'<p><a class="btn" href="{up}{l}/guides/{g}/">{html.escape(CONN_T[l][g][0])}</a></p>' if g else '') + '</section>'
+        if slug == 'usb': nx = f'<p class="note read">{USB_OLD[l]}</p>'
+        body = crumb(l, p, (t['guides'], 'guides/'), (html.escape(app(l, tab)), '')) + head(html.escape(ti), html.escape(de)) + f'<section class="sec read"><ol class="steps">{li}</ol></section>{nx}<section class="sec read"><h2>{html.escape(A[l]["guide_checks_title"])}</h2><ul class="list">' + ''.join(f'<li>{html.escape(A[l][c])}</li>' for c in checks) + '</ul></section>' + related(l, slug, up)
         page(l, p, ti, de, 'guides', body)
     for slug, tt in TOPICS:
         p = f'guides/{slug}/'; up = '../../../'; ti, de, bs = tt[l]
@@ -128,18 +133,19 @@ for l in NAMES:
     colon = '：' if l == 'zh-TW' else ': '
     body = crumb(l, 'cameras/', (t['cameras'], '')) + head(c['title'], c['lead']) + f'<div class="finder slim" id="finder"></div><p class="small read" id="all" style="margin-top:36px">{c["honest"]} <a href="{up}help/?lang={l}#contact">{c["contactBtn"]}</a></p>'
     for g, ms in CAMS:
-        n, way, others, rem, gd, _ = c['g'][g]
+        n, way, others, rem, gd = c['g'][g][:5]
         body += f'<section class="sec"><h2>{n}</h2><p>{" · ".join(m + (" ✓" if m in TESTED else "") for m in ms.split())}</p><p class="small" style="margin-top:8px">{c["way"]}<a href="{up}{l}/guides/{gd}/">{way}</a><br>{c["others"]}{colon}{others}<br>{c["remote"]}{colon}{rem}</p></section>'
     body += f'<section class="sec"><h2>{c["other"]}</h2><p class="muted read">{c["otherT"]}</p><p class="muted read" style="margin-top:12px">{tx(l, c["check"])}</p></section>'
     page(l, 'cameras/', c['title'], c['lead'], 'cameras', body, FIND)
 
 # What the home page needs: the camera finder's data, the guide cards and the new sections' texts.
 X = {'models': [[m, g, m in TESTED, m in NEXT] for g, ms in CAMS for m in ms.split()]}
+X['others'] = OTHERS
 X['news'] = json.load(open(os.path.join(HERE, 'whats-new.json'), encoding='utf-8'))
 for l in NAMES:
     c = CAM_T[l]
-    X[l] = {'cam': {k: c[k] for k in ('label', 'search', 'which', 'none', 'tested', 'untested', 'way', 'open', 'all', 'unsure', 'ask', 'kinds', 'next')},
-            'g': {g: {'way': v[1], 'guide': v[4], 'steps': v[5]} for g, v in c['g'].items()},
+    X[l] = {'cam': {k: c[k] for k in ('label', 'search', 'which', 'none', 'tested', 'untested', 'way', 'open', 'all', 'unsure', 'ask', 'kinds', 'next', 'mean', 'notthese', 'iphone', 'otherTitle', 'otherTested', 'otherSome', 'otherOnly', 'otherSteps', 'otherHelp')},
+            'g': {g: {'way': v[1], 'guide': v[4], 'steps': v[5], 'answer': v[6] if len(v) > 6 else ''} for g, v in c['g'].items()},
             't': {**HOME_T[l], **{k: UI[l][k] for k in ('features', 'cameras', 'guides', 'help', 'menu', 'find', 'updates', 'compare')}}}
 open(os.path.join(DOCS, 'home-extra.js'), 'w', encoding='utf-8').write('// Made by site/build.py\nwindow.AEROCAM_X = ' + json.dumps(X, ensure_ascii=False, separators=(',', ':')) + ';\n')
 open(os.path.join(DOCS, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{BASE}{u}</loc></url>\n' for u in ['', 'help/', 'updates/', 'privacy.html'] + [f'{l}/{p}' for l, p in pages]) + '</urlset>\n')

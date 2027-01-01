@@ -26,15 +26,15 @@ CONN=[
 ]
 CONN_T={
 'zh-TW':{
- 'bluetooth':('用藍牙配對 Nikon 相機','第一次用，先做這個。配對後會同步時間和位置，也會自動收到縮小的 JPEG。'),
- 'camera-wifi':('一鍵連上相機的 Wi‑Fi','手機用藍牙叫醒相機的 Wi‑Fi，再自己連過去，不用每次進相機選單。'),
+ 'bluetooth':('用藍牙配對 Nikon 相機','第 1 步，共 2 步。這一步完成後會先收到縮小的 JPEG，下一步連上 Wi‑Fi 才會收原檔。'),
+ 'camera-wifi':('一鍵連上相機的 Wi‑Fi','第 2 步，共 2 步。手機用藍牙叫醒相機的 Wi‑Fi，再自己連過去，就能收原檔。'),
  'hotspot':('用手機熱點傳照片','在外面沒有 Wi‑Fi 時用。設定一次，之後相機開機就會自己連上手機。'),
  'same-wifi':('用家裡或工作室的 Wi‑Fi','手機和相機連同一台路由器，適合在室內長時間拍攝。'),
  'usb':('用 USB 線連接相機','步驟最少，適合傳影片和備份整張記憶卡。'),
  'ftp':('用相機內建的 FTP 傳送','相機自己把照片送到手機。適合相機的網路選單裡有 FTP 伺服器選項的機型。')},
 'en':{
- 'bluetooth':('Pair a Nikon camera over Bluetooth','Start here. Once paired, the camera gets the time and location from your phone, and small JPEGs arrive by themselves.'),
- 'camera-wifi':('Join the camera’s Wi‑Fi with one tap','Your phone wakes the camera’s Wi‑Fi over Bluetooth and joins it, with no trip through the camera’s menus.'),
+ 'bluetooth':('Pair a Nikon camera over Bluetooth','Step 1 of 2. After this you get small JPEGs. Originals arrive once you connect Wi‑Fi in the next step.'),
+ 'camera-wifi':('Join the camera’s Wi‑Fi with one tap','Step 2 of 2. Your phone wakes the camera’s Wi‑Fi over Bluetooth and joins it, so originals can arrive.'),
  'hotspot':('Transfer over your phone’s hotspot','For when there’s no Wi‑Fi around. Set it up once and the camera joins your phone whenever it’s switched on.'),
  'same-wifi':('Use your home or studio Wi‑Fi','Phone and camera share one router. Good for long sessions indoors.'),
  'usb':('Connect with a USB cable','The fewest steps. Best for videos and for backing up a whole card.'),
@@ -174,6 +174,7 @@ FEATURES={
 }
 COMPARE={
 'zh-TW':('AeroCam 和 SnapBridge，怎麼選？','SnapBridge 是 Nikon 官方的免費 App。兩個可以都裝，這裡列出實際差別。',[
+ ('note','兩個可以都裝，同一台相機一次只用一個 App。換用 AeroCam 的藍牙前，要先在 SnapBridge 刪除相機，再到手機的藍牙設定取消配對。之後想換回去，需要重新配對。'),
  ('table',['','SnapBridge','AeroCam'],[
   ['邊拍邊傳','自動下載 JPEG 或 HEIF，尺寸約 200 萬像素；部分相機可以選 800 萬。不會自動下載 RAW 和影片。','用 Wi‑Fi 或 USB 自動接收原檔，JPEG 和 RAW 都可以。用藍牙時收縮小的 JPEG。'],
   ['挑照片下載','可以下載原檔。能不能下載 RAW 看機型。','可以下載 JPEG 和 RAW 原檔。'],
@@ -185,8 +186,9 @@ COMPARE={
  ('p',f'SnapBridge 的內容根據 Nikon 官方說明：<a href="{NIKON}downloading_pictures_as_they_are_taken_10.html">自動下載</a>、<a href="{NIKON}downloading_selected_pictures_12.html">選片下載</a>、<a href="{NIKON}remote_photography_with_live_view_17.html">遠端拍攝</a>、<a href="{NIKON}compatible_cameras_44.html">支援機型</a>。2027 年 1 月 2 日查閱，功能依機型和版本不同。'),
  ('h','SnapBridge 比較適合'),('ul',['你用 iPhone。','主要想自動收小圖，也願意手動挑原檔。','要更新相機韌體，或使用 Nikon Imaging Cloud。']),
  ('h','AeroCam 比較適合'),('ul',['想邊拍邊把原檔收到手機，包含 RAW。','想用手機當監看螢幕，或需要更多拍攝工具。','偶爾會忘記帶記憶卡。']),
- ('h','兩個都裝可以嗎？'),('p','可以。同一台相機一次只用一個 App 連線。從 SnapBridge 換過來時，請先在 SnapBridge 刪除相機，再到手機的藍牙設定取消配對。')]),
+ ]),
 'en':('AeroCam or SnapBridge?','SnapBridge is Nikon’s own free app. You can have both, and here is how they differ.',[
+ ('note','You can install both, but use one app at a time with each camera. Before pairing with AeroCam, delete the camera in SnapBridge and unpair it in the phone’s Bluetooth settings. To go back, you’ll need to pair again.'),
  ('table',['','SnapBridge','AeroCam'],[
   ['Transfer as you shoot','Auto-downloads JPEG or HEIF at about 2 megapixels, or 8 on some cameras. RAW and video aren’t auto-downloaded.','Receives originals over Wi‑Fi or USB, both JPEG and RAW. Over Bluetooth you get small JPEGs.'],
   ['Pick and download','Originals are available. RAW depends on the camera.','JPEG and RAW originals.'],
@@ -198,7 +200,7 @@ COMPARE={
  ('p',f'SnapBridge details come from Nikon’s help pages: <a href="{NIKON}downloading_pictures_as_they_are_taken_10.html">auto download</a>, <a href="{NIKON}downloading_selected_pictures_12.html">selected downloads</a>, <a href="{NIKON}remote_photography_with_live_view_17.html">remote photography</a> and <a href="{NIKON}compatible_cameras_44.html">compatible cameras</a>. Checked on 2 January 2027. Features vary by camera and version.'),
  ('h','SnapBridge suits you better if'),('ul',['You use an iPhone.','You mostly want small photos automatically and don’t mind picking originals by hand.','You need firmware updates or Nikon Imaging Cloud.']),
  ('h','AeroCam suits you better if'),('ul',['You want originals on your phone as you shoot, RAW included.','You want your phone as a monitor, or more shooting tools.','You sometimes forget your memory card.']),
- ('h','Can I install both?'),('p','Yes. Connect a camera with one app at a time. When moving from SnapBridge, delete the camera there first, then unpair it in the phone’s Bluetooth settings.')]),
+ ]),
 }
 # Cameras: group, models, tested. Groups follow AeroCamCore CameraModels.
 CAMS=[('newer','Z9 Z8 Z6III Zf Z70 Z50II Z5II ZR'),('earlier','Z6II Z7II Z6 Z7 Z5 Z50 Zfc Z30 D6 D780'),('btwifi','D850 D500 D7500 D5600'),('wifi','D750 D7200 D5500 D5300'),('btonly','D3500 D3400'),('nowifi','Df D7100 D3300')]
@@ -207,8 +209,8 @@ NEXT=['Z70'] # not in the Store version's list yet
 # g: group name, recommended way, other ways, remote shooting, guide, three steps
 _Z=['從 Google Play 安裝 AeroCam。','在首頁按右上角「＋」配對藍牙，再點 Wi‑Fi，選「相機 Wi‑Fi（一鍵連線）」。第一次要輸入相機的 Wi‑Fi 密碼。','拍一張，原檔就會傳到手機。']
 _E=['Install AeroCam from Google Play.','On Home, tap + at the top right to pair Bluetooth. Then tap Wi‑Fi and choose Camera Wi‑Fi (one tap). You enter the camera’s Wi‑Fi password the first time.','Take a photo. The original arrives on your phone.']
-_ZU=['從 Google Play 安裝 AeroCam。','打開相機，用可以傳資料的 USB 線接上手機，按「允許」。','打開相機相簿，選照片下載。']
-_EU=['Install AeroCam from Google Play.','Switch the camera on, connect it with a USB data cable and tap Allow.','Open the camera’s gallery and download the photos you want.']
+_ZO=['從 Google Play 安裝 AeroCam。','相機端用附的 USB 線或相容的資料線。插頭和手機不合時，加一個 OTG 轉接頭。接上後按「允許」。','打開相機相簿，選照片下載。']
+_EO=['Install AeroCam from Google Play.','Use the camera’s own USB cable or a compatible data cable. If the plug doesn’t fit your phone, add an OTG adapter. Connect and tap Allow.','Open the camera’s gallery and download the photos you want.']
 CAM_T={
 'zh-TW':dict(title='支援機型',lead='輸入機型，看建議的連線方式和步驟。',label='輸入相機型號',search='例如 Zf、D750',which='是哪一台？',none='清單裡沒有這台。可以先試 USB 線：Nikon 和其他廠牌的部分機型都能匯入照片。',
  tested='已用實機測試',untested='已列出，還沒用實機測試',way='建議用：',open='看詳細步驟',all='看全部機型',unsure='我不知道型號，幫我選接法',ask='相機選單裡有哪一個？',
@@ -219,10 +221,10 @@ CAM_T={
   'earlier':('較早的無線機型','藍牙配對＋一鍵 Wi‑Fi','手機熱點、同一個 Wi‑Fi、USB','USB','bluetooth',_Z),
   'btwifi':('有藍牙和 Wi‑Fi 的單眼','藍牙配對＋一鍵 Wi‑Fi','USB','依機型，請先試試看','bluetooth',_Z),
   'wifi':('只有 Wi‑Fi 的單眼','相機的 Wi‑Fi','USB，照片多時比較快','依機型，請先試試看','camera-menu-wifi',['從 Google Play 安裝 AeroCam。','在相機選單打開 Wi‑Fi。在 AeroCam 按右上角「＋」新增 Wi‑Fi 相機，再按「連線」。','打開相機相簿，選一張下載。']),
-  'btonly':('只有藍牙的單眼','USB 線','藍牙','依機型，請先試試看','usb',_ZU),
-  'nowifi':('機身沒有內建 Wi‑Fi','USB 線','選購的 WU‑1a 無線配接器還沒測試過','依機型，請先試試看','usb',_ZU)},
+  'btonly':('只有藍牙的單眼','USB 線','藍牙','依機型，請先試試看','usb',_ZO,'沒有 Wi‑Fi，只有藍牙。要下載原檔，建議先試 USB 線。'),
+  'nowifi':('機身沒有內建 Wi‑Fi','USB 線','選購的 WU‑1a 無線配接器還沒測試過','依機型，請先試試看','usb',_ZO,'機身沒有內建 Wi‑Fi，建議先試 USB 線。')},
  other='其他廠牌',otherT='Sony、Canon、富士等廠牌的部分機型，可以用 USB 線看照片、下載和備份。富士 X‑T50 和 Sony α6400 已經實測。自動傳輸和遠端拍攝只支援 Nikon。',
- check='連不上時，打開「[[nav_settings]]」裡的「[[camcheck_title]]」，把結果寄給我。',contactBtn='回報你的機型'),
+ check='連不上時，打開「[[nav_settings]]」裡的「[[camcheck_title]]」，把結果寄給我。',mean='你是指這台嗎？',notthese='都不是的話，可以先試 USB 線。',iphone='目前沒有 iPhone 版。AeroCam 只支援 Android 10 以上。',otherTitle='其他廠牌',otherTested='已用實機測試 USB 匯入',otherSome='部分機型可以用',otherOnly='只能用 USB 看照片、下載和備份，不支援自動傳輸和遠端拍攝。',otherSteps=['從 Google Play 安裝 AeroCam。','把相機的 USB 模式設成 MTP 或 PTP，用資料線接上手機，按「允許」。','打開相機相簿，選照片下載。'],otherHelp='連不上？看 USB 說明',contactBtn='回報你的機型'),
 'en':dict(title='Supported cameras',lead='Type your model to see the best way to connect and the steps.',label='Type your camera model',search='For example Zf or D750',which='Which one?',none='That one isn’t on the list. Try a USB cable first: some models from Nikon and other brands can import photos that way.',
  tested='Tested on a real camera',untested='Listed, not tested on a real camera yet',way='Best way: ',open='See the detailed steps',all='All cameras',unsure='I don’t know the model. Help me choose',ask='Which of these is in the camera’s menu?',
  kinds=[['newer','Connect to smart device'],['wifi','Only Wi‑Fi'],['nowifi','Neither']],others='Other ways',remote='Remote shooting',
@@ -232,22 +234,30 @@ CAM_T={
   'earlier':('Earlier wireless cameras','Bluetooth pairing + one‑tap Wi‑Fi','Phone hotspot, same Wi‑Fi, USB','USB','bluetooth',_E),
   'btwifi':('DSLRs with Bluetooth and Wi‑Fi','Bluetooth pairing + one‑tap Wi‑Fi','USB','Depends on the model, so try it first','bluetooth',_E),
   'wifi':('DSLRs with Wi‑Fi only','The camera’s Wi‑Fi','USB, faster for many photos','Depends on the model, so try it first','camera-menu-wifi',['Install AeroCam from Google Play.','Turn on Wi‑Fi in the camera’s menu. In AeroCam, tap + at the top right to add a Wi‑Fi camera, then tap Connect.','Open the camera’s gallery and download a photo.']),
-  'btonly':('DSLRs with Bluetooth only','USB cable','Bluetooth','Depends on the model, so try it first','usb',_EU),
-  'nowifi':('No built-in Wi‑Fi','USB cable','The optional WU‑1a wireless adapter hasn’t been tested','Depends on the model, so try it first','usb',_EU)},
+  'btonly':('DSLRs with Bluetooth only','USB cable','Bluetooth','Depends on the model, so try it first','usb',_EO,'This camera has Bluetooth but no Wi‑Fi. For originals, try a USB cable first.'),
+  'nowifi':('No built-in Wi‑Fi','USB cable','The optional WU‑1a wireless adapter hasn’t been tested','Depends on the model, so try it first','usb',_EO,'This camera has no built-in Wi‑Fi. Try a USB cable first.')},
  other='Other brands',otherT='Some Sony, Canon, Fujifilm and other cameras can be browsed, downloaded and backed up over USB. The Fujifilm X‑T50 and Sony α6400 have been tested. Auto-transfer and remote shooting are Nikon only.',
- check='If it won’t connect, open [[camcheck_title]] in [[nav_settings]] and send me the result.',contactBtn='Report your camera'),
+ check='If it won’t connect, open [[camcheck_title]] in [[nav_settings]] and send me the result.',mean='Did you mean this one?',notthese='None of these? Try a USB cable first.',iphone='There’s no iPhone version yet. AeroCam needs Android 10 or later.',otherTitle='Other brands',otherTested='USB import tested on a real camera',otherSome='Works with some models',otherOnly='USB only: browse, download and back up. Auto-transfer and remote shooting aren’t supported.',otherSteps=['Install AeroCam from Google Play.','Set the camera’s USB mode to MTP or PTP, connect it to the phone with a data cable and tap Allow.','Open the camera’s gallery and download the photos you want.'],otherHelp='Won’t connect? See USB help',contactBtn='Report your camera'),
 }
+# Other brands tested over USB, and how people type them
+OTHERS=[['Sony α6400',['a6400','α6400','ilce6400']],['Fujifilm X‑T50',['xt50']]]
+# After the last step of a guide: title, text, next guide
+AFTER={
+'zh-TW':{'bluetooth':('下一步：連上相機 Wi‑Fi，收原檔','還差一步。藍牙只收縮小的 JPEG，原檔要用 Wi‑Fi 傳。','camera-wifi'),'camera-wifi':('拍一張，確認收到了','連上後按一次快門，再到「[[nav_gallery]]」看照片有沒有進來。有的話就設定好了。',None)},
+'en':{'bluetooth':('Next: connect the camera’s Wi‑Fi for originals','One step to go. Bluetooth only brings small JPEGs. Originals travel over Wi‑Fi.','camera-wifi'),'camera-wifi':('Take a photo to check','Once connected, press the shutter and look in [[nav_gallery]]. If the photo is there, you’re all set.',None)},
+}
+USB_OLD={'zh-TW':'相機不是 USB‑C 的話（例如 D750、D3300），相機端用附的 USB 線或相容的資料線，再視手機接頭加 OTG 轉接頭。不是每種線和轉接頭都能用。','en':'If the camera doesn’t have USB‑C (the D750 or D3300, for example), use its own USB cable or a compatible data cable, plus an OTG adapter if your phone needs one. Not every cable and adapter works.'}
 # The home page. scenes: title, text, link text, picture, page
 HOME_T={
 'zh-TW':dict(title='用 Nikon 拍照，原檔自動傳到 Android 手機。',sub='支援的機型可透過 Wi‑Fi 或 USB 接收 JPEG、RAW。Android 10 以上。',cta='查我的相機',direct='直接下載',shot='同一張照片出現在 AeroCam 的手機相簿',
  findTitle='我的相機怎麼連？',sceneTitle='你想怎麼拍？',
- scenes=[['拍完自動收原檔','邊拍邊傳，在背景也會繼續收。','怎麼自動接收','home','features/#receive'],['在手機挑照片','看相機記憶卡，只下載想要的。','怎麼挑照片','roll','features/#card'],['用手機遠端拍攝','看即時畫面、調設定、按快門。依機型用 Wi‑Fi 或 USB。','怎麼遠端拍攝','remote','features/#remote']],
- startTitle='開始使用',free='全功能免費至 2027 年 2 月 28 日（含當日）。',stuck='連不上？看說明',version='目前版本 0.1.7，看更新內容',
+ scenes=[['拍完自動收原檔','邊拍邊傳，在背景也會繼續收。','怎麼自動接收','home','features/#receive','已在用 SnapBridge？看差別','snapbridge/'],['在手機挑照片','看相機記憶卡，只下載想要的。','怎麼挑照片','roll','features/#card'],['用手機遠端拍攝','看即時畫面、調設定、按快門。依機型用 Wi‑Fi 或 USB。','怎麼遠端拍攝','remote','features/#remote']],
+ startTitle='開始使用',free='全功能免費至 2027 年 2 月 28 日（含當日，台灣時間）。',stuck='連不上？看說明',version='目前版本 0.1.7，看更新內容',
  faq='常見問題',helpLead='連不上時，先查你的機型，照步驟再試一次。還是不行，再到下面寫信給我。',helpLink='查我的相機'),
 'en':dict(title='Shoot with Nikon. Get the original files automatically on Android.',sub='Supported cameras send JPEG and RAW over Wi‑Fi or USB. For Android 10 or later.',cta='Find my camera',direct='Download now',shot='The same photo in AeroCam’s gallery on the phone',
  findTitle='How do I connect my camera?',sceneTitle='How do you want to shoot?',
- scenes=[['Get originals as you shoot','Photos arrive while you shoot, even in the background.','How receiving works','home','features/#receive'],['Pick photos on your phone','Browse the camera’s card and download only what you want.','How picking works','roll','features/#card'],['Shoot from your phone','See the live view, change settings and press the shutter. Over Wi‑Fi or USB, depending on the camera.','How remote shooting works','remote','features/#remote']],
- startTitle='Get started',free='All features are free through 28 February 2027.',stuck='Can’t connect? Get help',version='Current version 0.1.7. See what’s new',
+ scenes=[['Get originals as you shoot','Photos arrive while you shoot, even in the background.','How receiving works','home','features/#receive','Using SnapBridge? Compare','snapbridge/'],['Pick photos on your phone','Browse the camera’s card and download only what you want.','How picking works','roll','features/#card'],['Shoot from your phone','See the live view, change settings and press the shutter. Over Wi‑Fi or USB, depending on the camera.','How remote shooting works','remote','features/#remote']],
+ startTitle='Get started',free='All features are free through 28 February 2027 (Taiwan time).',stuck='Can’t connect? Get help',version='Current version 0.1.7. See what’s new',
  faq='Common questions',helpLead='If it won’t connect, look up your model and try the steps again. Still stuck? Write to me below.',helpLink='Find my camera'),
 }
 # The guides page: group title, guides
