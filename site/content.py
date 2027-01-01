@@ -128,21 +128,6 @@ TOPICS=[
  ('p','Files already on the phone are skipped. If the connection drops, you can carry on the next time you connect the same camera.'),
  ('h','Deleting from the camera afterwards'),('p','The option only appears after a complete backup with no failures. AeroCam first checks the phone’s files match the camera’s, then asks you to confirm twice.'),
  ('note','Deleting can’t be undone. Keep another copy somewhere else first.')])}),
-('panorama-and-shake',{
-'zh-TW':('全景拼貼和搖搖樂（實驗功能）','拍好幾張，直接在手機上合成一張。',[
- ('p','兩個功能都在「[[nav_remote]] → [[shoot_button]]」裡。'),
- ('h','拼貼：拍一張更寬的照片'),('ol',['選格子，例如 3×3，再選重疊多少。建議 30%。','按「開始」，從左上角開始拍。畫面會顯示半透明的邊，讓你對準下一張。','拍完按「[[pano_finish]]」，再按「[[pano_stitch]]」。']),
- ('p','近處的東西、白牆和沒有雲的天空不容易接起來。'),
- ('h','搖搖樂：合成一張雜訊較少的照片'),('ol',['選 4 張或 8 張。','拿穩相機，按「開始」。','拍完會自動合成。']),
- ('p','適合光線暗、畫面不太會動的場景。走動的人可能會留下殘影。'),
- ('note','這兩個功能還在實驗階段。原本的照片都會留著，合成不理想也不會弄丟。')]),
-'en':('Panorama and Shake (experimental)','Take several photos and combine them on your phone.',[
- ('p','Both are under [[nav_remote]] → [[shoot_button]].'),
- ('h','Panorama: a wider picture'),('ol',['Choose a grid, such as 3×3, and how much the photos overlap. 30% is a good start.','Tap Start and begin at the top left. A see-through edge helps you line up the next photo.','When you’re done, tap [[pano_finish]], then [[pano_stitch]].']),
- ('p','Close objects, plain walls and cloudless sky are hard to join.'),
- ('h','Shake: one photo with less noise'),('ol',['Choose 4 or 8 photos.','Hold the camera steady and tap Start.','The photos are merged when the last one is in.']),
- ('p','Best in low light with little movement. People walking through can leave ghosts.'),
- ('note','Both are still experimental. Your original photos are kept, so a poor merge loses nothing.')])}),
 ('share',{
 'zh-TW':('用 QR Code 把照片給朋友','對方不用裝 App，也不用帳號。',[
  ('img','qr.jpg','QR Code 分享畫面'),
@@ -160,14 +145,14 @@ FEATURES={
 'zh-TW':('AeroCam 有哪些功能','從按下快門，到照片進手機、調整、分享。點你想做的事：',[
  ('receive','邊拍邊傳','按下快門，照片就到手機。可以在背景接收，螢幕關著也行。',['六種連線方式，斷線後會補收還沒傳完的照片','可以跳過這張、暫停，再恢復','RAW 可以只取裡面的全尺寸 JPEG','手機空間不足時先停下來，照片留在相機'],'roll.jpg',['choose-connection','raw-or-jpeg']),
  ('card','相機相簿','不用拔卡，直接在手機上看記憶卡。',['放大檢查對焦，再決定要不要下載','兩個卡槽都看得到','下載時可以切到其他分頁','部分機型關機時也能看，要先開啟「關機時上載」'],None,['camera-off','backup']),
- ('remote','遠端拍攝','手機就是相機的螢幕，也是遙控器。',['調快門、光圈、ISO、白平衡，點畫面對焦','峰值對焦、斑馬紋、直方圖、水平儀','B 門、間隔定時、包圍曝光、對焦位移','透過 Wi‑Fi 遠端拍攝，需要連接至電腦選單裡有「連線類型」的較新機型。其他機型請用 USB'],'remote.jpg',['panorama-and-shake','no-card']),
+ ('remote','遠端拍攝','手機就是相機的螢幕，也是遙控器。',['調快門、光圈、ISO、白平衡，點畫面對焦','峰值對焦、斑馬紋、直方圖、水平儀','B 門、間隔定時、包圍曝光、對焦位移','透過 Wi‑Fi 遠端拍攝，需要連接至電腦選單裡有「連線類型」的較新機型。其他機型請用 USB'],'remote.jpg',['no-card']),
  ('color','色調和編輯','用自己的照片試色調，滿意再寫進相機。',['預覽 .np3，寫入自訂 C1–C9','曝光、對比、亮部、暗部、裁切'],'np3.jpg',['styles']),
  ('share','分享','朋友掃 QR Code 就能拿到照片。',['可以加密碼，30 分鐘後自動停止','多張會打包成 zip'],'qr.jpg',['share']),
  ('daily','日常使用','設定好之後，就不太需要管它。',['拍的照片自動加上位置','多台相機都能管，點相機名稱就能切換','首頁看得到電量、鏡頭和記憶卡空間','深色、星空等介面主題，15 種語言'],None,['bluetooth'])]),
 'en':('What AeroCam can do','From pressing the shutter to a photo on your phone, adjusted and shared. Jump to what you need:',[
  ('receive','Transfer as you shoot','Press the shutter and the photo is on your phone. It works in the background, even with the screen off.',['Six ways to connect. Unfinished photos are picked up after a dropped connection','Skip a photo, pause and resume','Save just the full-size JPEG inside a RAW','Waits when the phone is full, and the photos stay on the camera'],'roll.jpg',['choose-connection','raw-or-jpeg']),
  ('card','Camera gallery','See the memory card on your phone without taking it out.',['Zoom in to check focus before you download','Both card slots','Switch tabs while photos download','Works with the camera off on some models, once Upload while off is turned on'],None,['camera-off','backup']),
- ('remote','Remote shooting','Your phone becomes the camera’s screen and its remote.',['Set shutter speed, aperture, ISO and white balance, and tap to focus','Focus peaking, zebras, histogram and level','Bulb, interval, bracketing and focus shift','Over Wi‑Fi it needs a newer camera with Connection type in its Connect to computer menu. For others, use USB'],'remote.jpg',['panorama-and-shake','no-card']),
+ ('remote','Remote shooting','Your phone becomes the camera’s screen and its remote.',['Set shutter speed, aperture, ISO and white balance, and tap to focus','Focus peaking, zebras, histogram and level','Bulb, interval, bracketing and focus shift','Over Wi‑Fi it needs a newer camera with Connection type in its Connect to computer menu. For others, use USB'],'remote.jpg',['no-card']),
  ('color','Color and editing','Try a style on your own photo, then put it in the camera.',['Preview .np3 files and write them to custom slots C1–C9','Exposure, contrast, highlights, shadows and crop'],'np3.jpg',['styles']),
  ('share','Sharing','Friends scan a QR code to get the photos.',['Optional code, and it stops by itself after 30 minutes','Several photos are packed into a zip'],'qr.jpg',['share']),
  ('daily','Every day','Once it’s set up, you can mostly forget about it.',['Photos get their location automatically','Keep several cameras and switch by tapping the name','Battery, lens and card space on Home','Dark, night-sky and other themes, in 15 languages'],None,['bluetooth'])]),
@@ -251,19 +236,19 @@ USB_OLD={'zh-TW':'相機不是 USB‑C 的話（例如 D750、D3300），相機�
 HOME_T={
 'zh-TW':dict(title='用 Nikon 拍照，原檔自動傳到 Android 手機。',sub='AeroCam 是 Nikon 相機的傳圖和遙控 App。邊拍邊收 JPEG、RAW，也能用手機挑照片、遠端拍攝。Android 10 以上，功能依機型不同。',cta='查我的相機',direct='直接下載',shot='同一張照片出現在 AeroCam 的手機相簿',
  findTitle='我的相機怎麼連？',sceneTitle='AeroCam 能做什麼？',allFeatures='看全部功能',
- does=[['套用色調','用自己的照片預覽 .np3，喜歡就寫進相機。','features/#color'],['QR Code 分享','朋友掃一下就能拿照片，不用裝 App。','features/#share'],['備份記憶卡','整張卡複製到手機，已有的照片會跳過。','guides/backup/'],['不插記憶卡拍照','照片直接存到手機。相機自己的 Wi‑Fi 不支援。','guides/no-card/'],['關機也能看照片','部分較新機型，要先打開「關機時上載」。','guides/camera-off/'],['更多拍攝方式','間隔定時、包圍曝光、B 門、對焦位移。','features/#remote'],['自動加上位置','用手機的 GPS 記錄照片在哪裡拍的。','features/#daily'],['全景和搖搖樂','多張照片在手機上合成一張。實驗功能。','guides/panorama-and-shake/']],
+ does=[['套用色調','用自己的照片預覽 .np3，喜歡就寫進相機。','features/#color'],['QR Code 分享','朋友掃一下就能拿照片，不用裝 App。','features/#share'],['備份記憶卡','整張卡複製到手機，已有的照片會跳過。','guides/backup/'],['不插記憶卡拍照','照片直接存到手機。相機自己的 Wi‑Fi 不支援。','guides/no-card/'],['關機也能看照片','部分較新機型，要先打開「關機時上載」。','guides/camera-off/'],['更多拍攝方式','間隔定時、包圍曝光、B 門、對焦位移。','features/#remote'],['自動加上位置','用手機的 GPS 記錄照片在哪裡拍的。','features/#daily'],['簡單修圖','調曝光、對比、亮部、暗部，也能裁切。','features/#color']],
  scenes=[['拍完自動收原檔','邊拍邊傳，在背景也會繼續收。','怎麼自動接收','home','features/#receive','已在用 SnapBridge？看差別','snapbridge/'],['在手機挑照片','看相機記憶卡，只下載想要的。','怎麼挑照片','roll','features/#card'],['用手機遠端拍攝','看即時畫面、調設定、按快門。依機型用 Wi‑Fi 或 USB。','怎麼遠端拍攝','remote','features/#remote']],
  startTitle='開始使用',free='全功能免費至 2027 年 2 月 28 日（含當日，台灣時間）。',stuck='連不上？看說明',version='目前版本 0.1.7，看更新內容',
  faq='常見問題',helpLead='連不上時，先查你的機型，照步驟再試一次。還是不行，再到下面寫信給我。',helpLink='查我的相機'),
 'en':dict(title='Shoot with Nikon. Get the original files automatically on Android.',sub='AeroCam is a transfer and remote control app for Nikon cameras. Receive JPEG and RAW as you shoot, pick photos and shoot from your phone. Android 10 or later. Features depend on the camera.',cta='Find my camera',direct='Download now',shot='The same photo in AeroCam’s gallery on the phone',
  findTitle='How do I connect my camera?',sceneTitle='What can AeroCam do?',allFeatures='See all features',
- does=[['Color styles','Preview .np3 files on your own photos, then write them to the camera.','features/#color'],['QR code sharing','Friends scan to get the photos. No app needed.','features/#share'],['Card backup','Copy a whole card to your phone. Photos already there are skipped.','guides/backup/'],['Shoot without a card','Photos go straight to your phone. Not over the camera’s own Wi‑Fi.','guides/no-card/'],['Browse with the camera off','Some newer models, once Upload while off is turned on.','guides/camera-off/'],['More ways to shoot','Interval, bracketing, bulb and focus shift.','features/#remote'],['Location added','Your phone’s GPS records where each photo was taken.','features/#daily'],['Panorama and Shake','Combine several photos into one on your phone. Experimental.','guides/panorama-and-shake/']],
+ does=[['Color styles','Preview .np3 files on your own photos, then write them to the camera.','features/#color'],['QR code sharing','Friends scan to get the photos. No app needed.','features/#share'],['Card backup','Copy a whole card to your phone. Photos already there are skipped.','guides/backup/'],['Shoot without a card','Photos go straight to your phone. Not over the camera’s own Wi‑Fi.','guides/no-card/'],['Browse with the camera off','Some newer models, once Upload while off is turned on.','guides/camera-off/'],['More ways to shoot','Interval, bracketing, bulb and focus shift.','features/#remote'],['Location added','Your phone’s GPS records where each photo was taken.','features/#daily'],['Quick edits','Adjust exposure, contrast, highlights and shadows, and crop.','features/#color']],
  scenes=[['Get originals as you shoot','Photos arrive while you shoot, even in the background.','How receiving works','home','features/#receive','Using SnapBridge? Compare','snapbridge/'],['Pick photos on your phone','Browse the camera’s card and download only what you want.','How picking works','roll','features/#card'],['Shoot from your phone','See the live view, change settings and press the shutter. Over Wi‑Fi or USB, depending on the camera.','How remote shooting works','remote','features/#remote']],
  startTitle='Get started',free='All features are free through 28 February 2027 (Taiwan time).',stuck='Can’t connect? Get help',version='Current version 0.1.7. See what’s new',
  faq='Common questions',helpLead='If it won’t connect, look up your model and try the steps again. Still stuck? Write to me below.',helpLink='Find my camera'),
 }
 # The guides page: group title, guides
 GROUPS={
-'zh-TW':[('第一次無線連線',['bluetooth','camera-wifi']),('其他接法',['camera-menu-wifi','hotspot','same-wifi','usb','ftp','choose-connection']),('傳圖和備份',['raw-or-jpeg','camera-off','backup']),('拍攝技巧',['no-card','styles','panorama-and-shake']),('分享',['share'])],
-'en':[('First wireless connection',['bluetooth','camera-wifi']),('Other ways to connect',['camera-menu-wifi','hotspot','same-wifi','usb','ftp','choose-connection']),('Transfers and backup',['raw-or-jpeg','camera-off','backup']),('Shooting',['no-card','styles','panorama-and-shake']),('Sharing',['share'])],
+'zh-TW':[('第一次無線連線',['bluetooth','camera-wifi']),('其他接法',['camera-menu-wifi','hotspot','same-wifi','usb','ftp','choose-connection']),('傳圖和備份',['raw-or-jpeg','camera-off','backup']),('拍攝技巧',['no-card','styles']),('分享',['share'])],
+'en':[('First wireless connection',['bluetooth','camera-wifi']),('Other ways to connect',['camera-menu-wifi','hotspot','same-wifi','usb','ftp','choose-connection']),('Transfers and backup',['raw-or-jpeg','camera-off','backup']),('Shooting',['no-card','styles']),('Sharing',['share'])],
 }

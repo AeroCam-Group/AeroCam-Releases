@@ -12,7 +12,7 @@
   b.type = 'button'; b.className = 'totop'; b.hidden = true; document.body.append(b);
   b.onclick = function () { window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); var l = document.querySelector('.logo'); if (l) l.focus({ preventScroll: true }); };
   function moved() {
-    b.hidden = window.scrollY < 700; if (!b.hidden) b.textContent = '↑ ' + (TOP[document.documentElement.lang] || TOP.en);
+    b.hidden = window.scrollY < 300; if (!b.hidden) b.textContent = '↑ ' + (TOP[document.documentElement.lang] || TOP.en);
     if (!tabs.length) return;
     // The tab of the section being read; the last one once the page can't scroll further.
     var here = tabs[0]; tabs.forEach(function (a) { if (document.getElementById(a.hash.slice(1)).getBoundingClientRect().top < 160) here = a; });

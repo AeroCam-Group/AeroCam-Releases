@@ -88,7 +88,7 @@ def card(l, slug, up, tag=''):
     t, d = title_of(l, slug)
     return f'<a class="gcard" href="{up}{l}/guides/{slug}/">' + (f'<i>{tag}</i>' if tag else '') + f'<b>{html.escape(t)}</b><span>{html.escape(d)}</span></a>'
 RELATED = {'bluetooth': ['camera-wifi'], 'camera-wifi': ['camera-off', 'raw-or-jpeg'], 'hotspot': ['raw-or-jpeg', 'no-card'], 'same-wifi': ['raw-or-jpeg', 'hotspot'], 'usb': ['backup', 'no-card'], 'ftp': ['choose-connection', 'hotspot'],
- 'choose-connection': ['bluetooth', 'camera-wifi'], 'camera-menu-wifi': ['usb', 'raw-or-jpeg'], 'raw-or-jpeg': ['hotspot', 'backup'], 'camera-off': ['camera-wifi', 'backup'], 'no-card': ['usb', 'hotspot'], 'styles': ['raw-or-jpeg', 'share'], 'backup': ['usb', 'raw-or-jpeg'], 'panorama-and-shake': ['hotspot', 'usb'], 'share': ['hotspot', 'raw-or-jpeg']}
+ 'choose-connection': ['bluetooth', 'camera-wifi'], 'camera-menu-wifi': ['usb', 'raw-or-jpeg'], 'raw-or-jpeg': ['hotspot', 'backup'], 'camera-off': ['camera-wifi', 'backup'], 'no-card': ['usb', 'hotspot'], 'styles': ['raw-or-jpeg', 'share'], 'backup': ['usb', 'raw-or-jpeg'], 'share': ['hotspot', 'raw-or-jpeg']}
 def related(l, slug, up): return f'<section class="sec"><h2>{UI[l]["related"]}</h2><div class="cards">' + ''.join(card(l, s, up) for s in RELATED[slug]) + '</div></section>'
 
 def size(f):  # webp width and height, so pictures keep their place while loading
