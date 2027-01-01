@@ -24,11 +24,11 @@ def page(l, path, title, desc, nav, body, script=''):
     """path: folder under the language, '' for none, ending in '/'."""
     up = '../' * (1 + path.count('/')); t = UI[l]
     url = lambda x: f'{BASE}{x}/{path}'
-    links = [('features', 'features/'), ('cameras', 'cameras/'), ('guides', 'guides/'), ('compare', 'snapbridge/')]
+    links = [('features', 'features/'), ('cameras', 'cameras/'), ('guides', 'guides/')]
     def item(k, p):
         cur = ' aria-current="page"' if k == nav else ''
         return f'<a href="{up}{l}/{p}"{cur}>{t[k]}</a>'
-    nv = ''.join(item(k, p) for k, p in links)
+    nv = ''.join(item(k, p) for k, p in links) + f'<a href="{up}help/?lang={l}">{t["help"]}</a>'
     alts = ''.join(f'<link rel="alternate" hreflang="{x}" href="{url(x)}">\n' for x in NAMES) + f'<link rel="alternate" hreflang="x-default" href="{url("en")}">'
     opts = ''.join(f'<option value="{up}{x}/{path}"{" selected" if x == l else ""}>{n}</option>' for x, n in NAMES.items())
     out = f'''<!doctype html>
@@ -41,7 +41,7 @@ def page(l, path, title, desc, nav, body, script=''):
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:image" content="{BASE}img/hero.jpg">
-<meta name="theme-color" content="#111110">
+<meta name="theme-color" content="#111315">
 <link rel="canonical" href="{url(l)}">
 {alts}
 <link rel="icon" type="image/png" href="{up}img/logo.png">
@@ -49,13 +49,14 @@ def page(l, path, title, desc, nav, body, script=''):
 <link rel="stylesheet" href="{up}site.css">
 </head>
 <body>
-<div class="wrap"><header class="site"><a class="logo" href="{up}?lang={l}"><img src="{up}img/logo.png" alt="" width="44" height="44"><b>Aero<span>Cam</span></b></a>
-<nav aria-label="Main">{nv}<a class="dl" href="{PLAY}">{t['download']}</a><label class="lang"><span class="sr">Language</span><select onchange="try{{localStorage.setItem('aerocam.lang',this.options[this.selectedIndex].value.indexOf('zh-TW')>=0?'zh-TW':'en')}}catch(e){{}}location.href=this.value">{opts}</select></label></nav></header></div>
+<div class="wrap"><header class="site"><a class="logo" href="{up}?lang={l}"><img src="{up}img/logo.png" alt="" width="40" height="40"><b>AeroCam</b></a><a class="mfind" href="{up}{l}/cameras/">{t['find']}</a><button type="button" class="mb" aria-expanded="false" aria-controls="menu">{t['menu']}</button>
+<nav id="menu" aria-label="Main">{nv}<a class="dl" href="{PLAY}">{t['download']}</a><label class="lang"><span class="sr">Language</span><select onchange="try{{localStorage.setItem('aerocam.lang',this.options[this.selectedIndex].value.indexOf('zh-TW')>=0?'zh-TW':'en')}}catch(e){{}}location.href=this.value">{opts}</select></label></nav></header></div>
 <main class="wrap">
 {body}
 <section class="getit"><img src="{up}img/play-qr.svg" alt="{QRT[l][1]}" width="148" height="148"><div><p class="muted">{t['free']}</p><p class="small">{QRT[l][0]}</p><a class="btn" href="{PLAY}">{t['get']}</a></div></section>
 </main>
-<footer class="site"><p>{t['foot']}</p><p><a href="{up}?lang={l}#contact">{t['contact']}</a> · <a href="{up}privacy.html">{t['privacy']}</a> · <a href="https://github.com/AeroCam-Group/AeroCam-Releases/blob/main/manual/zh-TW/README.md">{t['manual']}</a></p></footer>
+<footer class="site"><p class="links"><a href="{up}{l}/snapbridge/">{t['compare']}</a><a href="{up}updates/?lang={l}">{t['updates']}</a><a href="{up}help/?lang={l}#contact">{t['contact']}</a><a href="{up}privacy.html">{t['privacy']}</a><a href="https://github.com/AeroCam-Group/AeroCam-Releases/blob/main/manual/zh-TW/README.md">{t['manual']}</a></p><p>{t['foot']}</p></footer>
+<script src="{up}menu.js"></script>
 {script}</body>
 </html>
 '''
@@ -86,8 +87,8 @@ def title_of(l, slug):
 def card(l, slug, up, tag=''):
     t, d = title_of(l, slug)
     return f'<a class="gcard" href="{up}{l}/guides/{slug}/">' + (f'<i>{tag}</i>' if tag else '') + f'<b>{html.escape(t)}</b><span>{html.escape(d)}</span></a>'
-RELATED = {'bluetooth': ['camera-wifi', 'choose-connection'], 'camera-wifi': ['camera-off', 'bluetooth'], 'hotspot': ['raw-or-jpeg', 'no-card'], 'same-wifi': ['raw-or-jpeg', 'hotspot'], 'usb': ['backup', 'no-card'], 'ftp': ['choose-connection', 'hotspot'],
- 'choose-connection': ['bluetooth', 'camera-wifi'], 'raw-or-jpeg': ['hotspot', 'backup'], 'camera-off': ['camera-wifi', 'backup'], 'no-card': ['usb', 'hotspot'], 'styles': ['raw-or-jpeg', 'share'], 'backup': ['usb', 'raw-or-jpeg'], 'panorama-and-shake': ['hotspot', 'usb'], 'share': ['hotspot', 'raw-or-jpeg']}
+RELATED = {'bluetooth': ['camera-wifi'], 'camera-wifi': ['camera-off', 'raw-or-jpeg'], 'hotspot': ['raw-or-jpeg', 'no-card'], 'same-wifi': ['raw-or-jpeg', 'hotspot'], 'usb': ['backup', 'no-card'], 'ftp': ['choose-connection', 'hotspot'],
+ 'choose-connection': ['bluetooth', 'camera-wifi'], 'camera-menu-wifi': ['usb', 'raw-or-jpeg'], 'raw-or-jpeg': ['hotspot', 'backup'], 'camera-off': ['camera-wifi', 'backup'], 'no-card': ['usb', 'hotspot'], 'styles': ['raw-or-jpeg', 'share'], 'backup': ['usb', 'raw-or-jpeg'], 'panorama-and-shake': ['hotspot', 'usb'], 'share': ['hotspot', 'raw-or-jpeg']}
 def related(l, slug, up): return f'<section class="sec"><h2>{UI[l]["related"]}</h2><div class="cards">' + ''.join(card(l, s, up) for s in RELATED[slug]) + '</div></section>'
 
 def size(f):  # webp width and height, so pictures keep their place while loading
@@ -112,8 +113,9 @@ for l in NAMES:
         p = f'guides/{slug}/'; up = '../../../'; ti, de, bs = tt[l]
         page(l, p, ti, de, 'guides', crumb(l, p, (t['guides'], 'guides/'), (ti, '')) + head(ti, de) + blocks(l, bs, up) + related(l, slug, up))
     up = '../../'
-    page(l, 'guides/', t['guidesTitle'], t['guideDesc'], 'guides', crumb(l, 'guides/', (t['guides'], '')) + head(t['guidesTitle'], t['guidesLead']) +
-         f'<section class="sec"><h2>{t["conn"]}</h2><div class="cards">' + card(l, 'choose-connection', up) + ''.join(card(l, c[0], up, html.escape(app(l, c[1]))) for c in CONN) + f'</div></section><section class="sec"><h2>{t["topics"]}</h2><div class="cards">' + ''.join(card(l, s, up) for s, _ in TOPICS[1:]) + '</div></section>')
+    FIND = f'<script src="{up}home-extra.js"></script>\n<script src="{up}finder.js"></script>\n<script>AeroCamFinder(document.getElementById("finder"),"{l}","{up}")</script>\n'
+    page(l, 'guides/', t['guidesTitle'], t['guideDesc'], 'guides', crumb(l, 'guides/', (t['guides'], '')) + head(t['guidesTitle'], t['guidesLead']) + '<div class="finder slim" id="finder"></div>' +
+         ''.join(f'<section class="sec"><h2>{n}</h2><div class="cards">' + ''.join(card(l, g, up, str(i + 1) if k == 0 else '') for i, g in enumerate(gs)) + '</div></section>' for k, (n, gs) in enumerate(GROUPS[l])), FIND)
     ti, lead, fs = FEATURES[l]
     body = crumb(l, 'features/', (t['features'], '')) + head(ti, lead) + '<div class="jump" style="margin-bottom:36px">' + ''.join(f'<a class="chip" href="#{f[0]}">{f[1]}</a>' for f in fs) + '</div>'
     for i, n, d, pts, img, gs in fs:
@@ -123,22 +125,22 @@ for l in NAMES:
     ti, lead, bs = COMPARE[l]
     page(l, 'snapbridge/', ti, lead, 'compare', crumb(l, 'snapbridge/', (t['compare'], '')) + head(ti, lead) + blocks(l, bs, up))
     c = CAM_T[l]
-    body = crumb(l, 'cameras/', (t['cameras'], '')) + head(c['title'], c['lead']) + f'<div class="finder" id="finder"></div><p class="note" style="margin-top:20px">{c["honest"]} <a href="{up}?lang={l}#contact">{c["contactBtn"]}</a></p>'
+    colon = '：' if l == 'zh-TW' else ': '
+    body = crumb(l, 'cameras/', (t['cameras'], '')) + head(c['title'], c['lead']) + f'<div class="finder slim" id="finder"></div><p class="small read" id="all" style="margin-top:36px">{c["honest"]} <a href="{up}help/?lang={l}#contact">{c["contactBtn"]}</a></p>'
     for g, ms in CAMS:
-        n, how, rem, st = c['g'][g]
-        body += f'<section class="sec"><h2>{n}</h2><p class="muted">{" · ".join(ms.split())}</p><p class="small" style="margin-top:8px">{c["how"]}：{how}<br>{c["remote"]}：{rem}</p></section>'.replace('：', '：' if l == 'zh-TW' else ': ')
+        n, way, others, rem, gd, _ = c['g'][g]
+        body += f'<section class="sec"><h2>{n}</h2><p>{" · ".join(m + (" ✓" if m in TESTED else "") for m in ms.split())}</p><p class="small" style="margin-top:8px">{c["way"]}<a href="{up}{l}/guides/{gd}/">{way}</a><br>{c["others"]}{colon}{others}<br>{c["remote"]}{colon}{rem}</p></section>'
     body += f'<section class="sec"><h2>{c["other"]}</h2><p class="muted read">{c["otherT"]}</p><p class="muted read" style="margin-top:12px">{tx(l, c["check"])}</p></section>'
-    page(l, 'cameras/', c['title'], c['lead'], 'cameras', body, f'<script src="{up}home-extra.js"></script>\n<script src="{up}finder.js"></script>\n<script>AeroCamFinder(document.getElementById("finder"),"{l}","{up}")</script>\n')
+    page(l, 'cameras/', c['title'], c['lead'], 'cameras', body, FIND)
 
 # What the home page needs: the camera finder's data, the guide cards and the new sections' texts.
 X = {'models': [[m, g, m in TESTED, m in NEXT] for g, ms in CAMS for m in ms.split()]}
 X['news'] = json.load(open(os.path.join(HERE, 'whats-new.json'), encoding='utf-8'))
 for l in NAMES:
     c = CAM_T[l]
-    X[l] = {'nav': [[UI[l]['features'], 'features/'], [UI[l]['cameras'], 'cameras/'], [UI[l]['guides'], 'guides/'], [UI[l]['compare'], 'snapbridge/']],
-            'cam': {k: c[k] for k in ('search', 'none', 'tested', 'untested', 'how', 'remote', 'start', 'next')},
-            'g': {g: list(c['g'][g]) + [title_of(l, c['g'][g][3])[0]] for g in c['g']},
-            'guides': [[s, *title_of(l, s)] for s in ('bluetooth', 'camera-wifi', 'choose-connection', 'camera-off', 'no-card', 'raw-or-jpeg')], 't': HOME_T[l]}
+    X[l] = {'cam': {k: c[k] for k in ('label', 'search', 'which', 'none', 'tested', 'untested', 'way', 'open', 'all', 'unsure', 'ask', 'kinds', 'next')},
+            'g': {g: {'way': v[1], 'guide': v[4], 'steps': v[5]} for g, v in c['g'].items()},
+            't': {**HOME_T[l], **{k: UI[l][k] for k in ('features', 'cameras', 'guides', 'help', 'menu', 'find', 'updates', 'compare')}}}
 open(os.path.join(DOCS, 'home-extra.js'), 'w', encoding='utf-8').write('// Made by site/build.py\nwindow.AEROCAM_X = ' + json.dumps(X, ensure_ascii=False, separators=(',', ':')) + ';\n')
-open(os.path.join(DOCS, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{BASE}{u}</loc></url>\n' for u in ['', 'privacy.html'] + [f'{l}/{p}' for l, p in pages]) + '</urlset>\n')
+open(os.path.join(DOCS, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{BASE}{u}</loc></url>\n' for u in ['', 'help/', 'updates/', 'privacy.html'] + [f'{l}/{p}' for l, p in pages]) + '</urlset>\n')
 print(len(pages), 'pages')

@@ -195,7 +195,8 @@
   "styles_title": "Camera styles",
   "styles_write_to_camera": "Write to camera…",
   "tool_pano": "Panorama",
-  "tool_shake": "Shake"
+  "tool_shake": "Shake",
+  "home_add_wifi_camera": "Add Wi-Fi Camera (Manual IP / AP)"
  },
  "es": {
   "backup_short": "Copiar",
@@ -1086,6 +1087,7 @@
   "styles_title": "相機風格",
   "styles_write_to_camera": "寫入相機…",
   "tool_pano": "拼貼",
-  "tool_shake": "搖搖樂"
+  "tool_shake": "搖搖樂",
+  "home_add_wifi_camera": "新增 Wi-Fi 相機（手動 IP / 熱點）"
  }
 }

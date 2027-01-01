@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AeroCam updates</title>
+<meta name="description" content="What changed in each version of AeroCam.">
+<meta property="og:title" content="AeroCam updates">
+<meta property="og:description" content="What changed in each version of AeroCam.">
+<meta property="og:image" content="https://aerocam-group.github.io/AeroCam-Releases/img/hero.jpg">
+<meta name="theme-color" content="#111315">
+<link rel="icon" type="image/png" href="../img/logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<div id="app"></div>
+<noscript><p style="padding:24px">AeroCam: <a href="../zh-TW/guides/">繁體中文</a> · <a href="../en/guides/">English</a> · <a href="https://play.google.com/store/apps/details?id=com.arfamigo.aerocam">Google Play</a></p></noscript>
+<script src="../i18n.js"></script>
+<script src="../home-extra.js"></script>
+<script src="../menu.js"></script>
+<script src="../site.js"></script>
+<script>
+AeroCamPage('../', 'updates', function (c) {
+  var n = c.news, esc = c.esc;
+  return '<div class="wrap read"><div class="head"><h1>' + esc(n.title) + '</h1><p class="small">2026/12/27</p></div>' + c.map(n.groups, function (g) { return '<section class="sec"><h2>' + esc(g[0]) + '</h2><ul class="list">' + c.map(g[1], function (i) { return '<li>' + esc(i) + '</li>'; }) + '</ul></section>'; }) + '<p class="note">' + esc(n.note) + '</p></div>';
+});
+</script>
+</body>
+</html>

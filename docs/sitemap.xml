@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://aerocam-group.github.io/AeroCam-Releases/</loc></url>
+<url><loc>https://aerocam-group.github.io/AeroCam-Releases/help/</loc></url>
+<url><loc>https://aerocam-group.github.io/AeroCam-Releases/updates/</loc></url>
 <url><loc>https://aerocam-group.github.io/AeroCam-Releases/privacy.html</loc></url>
 <url><loc>https://aerocam-group.github.io/AeroCam-Releases/zh-TW/guides/bluetooth/</loc></url>
 <url><loc>https://aerocam-group.github.io/AeroCam-Releases/zh-TW/guides/camera-wifi/</loc></url>
@@ -9,6 +11,7 @@
 <url><loc>https://aerocam-group.github.io/AeroCam-Releases/zh-TW/guides/usb/</loc></url>
 <url><loc>https://aerocam-group.github.io/AeroCam-Releases/zh-TW/guides/ftp/</loc></url>
 <url><loc>https://aerocam-group.github.io/AeroCam-Releases/zh-TW/guides/choose-connection/</loc></url>
+<url><loc>https://aerocam-group.github.io/AeroCam-Releases/zh-TW/guides/camera-menu-wifi/</loc></url>
 <url><loc>https://aerocam-group.github.io/AeroCam-Releases/zh-TW/guides/raw-or-jpeg/</loc></url>
 <url><loc>https://aerocam-group.github.io/AeroCam-Releases/zh-TW/guides/camera-off/</loc></url>
 <url><loc>https://aerocam-group.github.io/AeroCam-Releases/zh-TW/guides/no-card/</loc></url>
@@ -27,6 +30,7 @@
 <url><loc>https://aerocam-group.github.io/AeroCam-Releases/en/guides/usb/</loc></url>
 <url><loc>https://aerocam-group.github.io/AeroCam-Releases/en/guides/ftp/</loc></url>
 <url><loc>https://aerocam-group.github.io/AeroCam-Releases/en/guides/choose-connection/</loc></url>
+<url><loc>https://aerocam-group.github.io/AeroCam-Releases/en/guides/camera-menu-wifi/</loc></url>
 <url><loc>https://aerocam-group.github.io/AeroCam-Releases/en/guides/raw-or-jpeg/</loc></url>
 <url><loc>https://aerocam-group.github.io/AeroCam-Releases/en/guides/camera-off/</loc></url>
 <url><loc>https://aerocam-group.github.io/AeroCam-Releases/en/guides/no-card/</loc></url>

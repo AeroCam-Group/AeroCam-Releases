@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AeroCam help</title>
+<meta name="description" content="Answers to common questions, USB help for other camera brands, and how to contact the developer.">
+<meta property="og:title" content="AeroCam help">
+<meta property="og:description" content="Answers to common questions, USB help for other camera brands, and how to contact the developer.">
+<meta property="og:image" content="https://aerocam-group.github.io/AeroCam-Releases/img/hero.jpg">
+<meta name="theme-color" content="#111315">
+<link rel="icon" type="image/png" href="../img/logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<div id="app"></div>
+<noscript><p style="padding:24px">AeroCam: <a href="../zh-TW/guides/">繁體中文</a> · <a href="../en/guides/">English</a> · <a href="https://play.google.com/store/apps/details?id=com.arfamigo.aerocam">Google Play</a></p></noscript>
+<script src="../i18n.js"></script>
+<script src="../home-extra.js"></script>
+<script src="../menu.js"></script>
+<script src="../site.js"></script>
+<script>
+(function () {
+  var MAIL = 'aerocam.lab@gmail.com', st = { kind: 0, model: '', version: '', phone: '', conn: 0, text: '' }, t;
+  function href() {
+    var L = t.lab, bug = st.kind === 0, body = [L.camera + ': ' + st.model];
+    if (bug) body.push(L.version + ': ' + st.version, L.conn + ': ' + t.conns[st.conn], L.phone + ': ' + st.phone);
+    body.push('', L.details + ':', st.text, ''); if (bug) body.push(L.log);
+    return { subject: t.subj[st.kind] + (st.model ? ' ' + st.model : ''), body: body.join('\n') };
+  }
+  function link() { var m = href(); document.getElementById('send').href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent(m.subject) + '&body=' + encodeURIComponent(m.body); document.getElementById('copy').textContent = t.kCopy; }
+  var render = AeroCamPage('../', 'help', function (c) {
+    t = c.t; var esc = c.esc, map = c.map, h = c.h, bug = st.kind === 0;
+    function field(id, label, hint) { return '<label class="f">' + esc(label) + '<input id="' + id + '" type="text" placeholder="' + hint + '" value="' + esc(st[id]) + '"></label>'; }
+    return '<div class="wrap read"><div class="head"><h1>' + esc(h.help) + '</h1><p>' + esc(h.helpLead) + '</p><p><a href="' + c.self('') + '#find">' + esc(h.helpLink) + '</a></p></div>' +
+      '<section id="faq" class="sec"><h2>' + esc(h.faq) + '</h2>' + map(t.faq, function (q) { return '<details><summary>' + esc(q[0]) + '</summary><p>' + esc(q[1]) + '</p></details>'; }) + '</section>' +
+      '<section id="usb" class="sec stack"><h2>' + esc(t.usbTitle) + '</h2><p class="muted">' + esc(t.usbText) + '</p><h3>' + esc(t.usbHelp) + '</h3><ol class="steps tight">' + map(t.usbSteps, function (s) { return '<li><p>' + esc(s) + '</p></li>'; }) + '</ol></section>' +
+      '<section id="contact" class="sec stack"><h2>' + esc(t.kTitle) + '</h2><p class="muted">' + esc(t.kP1) + '</p><p class="muted">' + esc(t.kP2) + '</p><form id="form" class="stack" novalidate><div class="jump" role="group" aria-label="' + esc(t.kKindLabel) + '">' +
+      map(t.kinds, function (k, i) { return '<button type="button" class="chip" data-kind="' + i + '" aria-pressed="' + (st.kind === i) + '">' + esc(k) + '</button>'; }) + '</div>' + field('model', bug ? t.kModel : t.kModelOpt, 'Zf, D750, Z6III…') +
+      (bug ? field('version', t.kVersion, '0.1.7') + field('phone', t.kPhone, 'Pixel 8, Android 15') + '<label class="f">' + esc(t.kConn) + '<select id="conn">' + map(t.conns, function (x, i) { return '<option value="' + i + '"' + (i === st.conn ? ' selected' : '') + '>' + esc(x) + '</option>'; }) + '</select></label>' : '') +
+      '<label class="f">' + esc(t.prompts[st.kind][0]) + '<textarea id="text" rows="5" placeholder="' + esc(t.prompts[st.kind][1]) + '">' + esc(st.text) + '</textarea></label>' + (bug ? '<p class="note">' + esc(t.kLog) + '</p>' : '') +
+      '<p class="cta"><a id="send" class="btn" href="#">' + esc(t.kSend) + '</a><button type="button" id="copy" class="btn2">' + esc(t.kCopy) + '</button></p><p class="small">' + esc(t.kNote) + '</p></form><p class="small">' + esc(t.kDirect) + ' <a href="mailto:' + MAIL + '">' + MAIL + '</a></p></section>' +
+      '<section id="about" class="sec stack"><h2>' + esc(t.aTitle) + '</h2><p class="muted">' + esc(t.aP1) + '</p></section><section id="privacy" class="sec stack"><h2>' + esc(t.pTitle) + '</h2><p class="muted">' + esc(t.pP1) + '</p><p class="muted">' + esc(t.pP2) + '</p></section></div>';
+  }, link);
+  var app = document.getElementById('app');
+  app.addEventListener('input', function (e) { if (['model', 'version', 'phone', 'text'].indexOf(e.target.id) >= 0) { st[e.target.id] = e.target.value; link(); } });
+  app.addEventListener('change', function (e) { if (e.target.id === 'conn') { st.conn = +e.target.value; link(); } });
+  app.addEventListener('submit', function (e) { e.preventDefault(); });
+  app.addEventListener('click', function (e) {
+    var k = e.target.closest('[data-kind]');
+    if (k) { st.kind = +k.getAttribute('data-kind'); render(); document.querySelector('[data-kind="' + st.kind + '"]').focus({ preventScroll: true }); return; }
+    if (e.target.id === 'copy' && navigator.clipboard) { var m = href(); navigator.clipboard.writeText('To: ' + MAIL + '\n' + m.subject + '\n\n' + m.body).then(function () { e.target.textContent = t.kCopied; }, function () {}); }
+  });
+})();
+</script>
+</body>
+</html>
